@@ -1,0 +1,24 @@
+{
+  "id": "7Q15",
+  "label": "7Q15",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q15 frg. 1 line 1": {
+      "en": "in the e",
+      "notes": "Fragmentary and uncertain transcription limits translation to visible lexical items. The third word 'ε' is incomplete and lacks context for a confident gloss.",
+      "source_hash": "559e9adfe06fe959965c354838e824a36fe2ade5a8c28e2490d3dbce5f375cc0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

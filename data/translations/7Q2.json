@@ -1,0 +1,24 @@
+{
+  "id": "7Q2",
+  "label": "7Q2",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q2 frg. 1, EpJer 43-44": {
+      "en": "Neither its cord was torn. All their deeds are false; how then should they be deemed gods or called gods?",
+      "notes": "Translation based on visible Greek transcription, assuming standard meanings for recognizable forms. Uncertainty in morphology and glosses is not reflected in the translation due to conservative approach.",
+      "source_hash": "7a509092aba5a3a004164eca33b2c0e24c811a331bff50e37c05207a66a4a699",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

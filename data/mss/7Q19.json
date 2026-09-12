@@ -1,0 +1,192 @@
+{
+  "id": "7Q19",
+  "label": "7Q19",
+  "name": "7Q19",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 6,
+  "line_count": 11,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 16,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q19/",
+  "lines_with_text": 11,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "block 1 recto",
+      "lines": [
+        {
+          "ref": "7Q19 block 1 recto line 1",
+          "text": "η",
+          "source_text": "]η̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q19 block 1 recto line 2",
+          "text": "ηλκ",
+          "source_text": "]ηλκ̣·[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q19 block 1 recto line 3",
+          "text": "κται ἀπὸ τοῦ",
+          "source_text": "]κται ἀπὸ το̣[ῦ",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q19 block 1 recto line 4",
+          "text": "τῆς κτίσεως",
+          "source_text": "τ]ῆς κτίσεω[ς",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q19 block 1 recto line 5",
+          "text": "ἐν ταῖς γραφαῖς",
+          "source_text": "]ἐν ταῖς γραφα[ῖς",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "block 1 edge",
+      "lines": [
+        {
+          "ref": "7Q19 block 1 edge line 6",
+          "text": "οαλ",
+          "source_text": "]ο̣α̣λ̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "block 1 verso",
+      "lines": [
+        {
+          "ref": "7Q19 block 1 verso line 1",
+          "text": "στ",
+          "source_text": "]·στ[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "block 2 recto",
+      "lines": [
+        {
+          "ref": "7Q19 block 2 recto line 1",
+          "text": "ε",
+          "source_text": "]ε̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q19 block 2 recto line 2",
+          "text": "ε",
+          "source_text": "]ε̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "block 3 recto",
+      "lines": [
+        {
+          "ref": "7Q19 block 3 recto line 1",
+          "text": "τον",
+          "source_text": "]το̣ν[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "block 3 verso",
+      "lines": [
+        {
+          "ref": "7Q19 block 3 verso line 1",
+          "text": "α",
+          "source_text": "]·α̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 146,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

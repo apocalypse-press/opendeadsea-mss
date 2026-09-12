@@ -1,0 +1,2667 @@
+{
+  "id": "4Q496",
+  "label": "4Q496",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 265,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q496 f105:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23699,
+      "source_hash": "0a7ca8f7721bf43a38c4ed4167a8ff6ad733035c8b2ab8620674d088bf525a49",
+      "source_evidence_sha256": "8322727aad15ecaafecfef1b19de1a614fdabf39b21520888e2133f0a3d81bdb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f105:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and punctuation marks. The visible characters (ε, ׃) and reconstructed placeholders offer no translatable lexical content.",
+      "line_id": 23700,
+      "source_hash": "1a5d24aa61f40ecbffec05267c16a8d11574feda797469e1c00e475b4f9a5e7a",
+      "source_evidence_sha256": "87e2a799c77471699d5721627d630bf3b2ca42524110d882d4e75f24f103e60b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f107:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain characters. The visible forms (ε, ] # בו#?, # [, ε) do not provide sufficient evidence for translation.",
+      "line_id": 23701,
+      "source_hash": "2634a976e13731482973c2a7b5931f9cfeb185f29b7800eab49e7e1c15ffab82",
+      "source_evidence_sha256": "e2c98fbc3dc6d6071ef6bb51fa9c7a5eb64a523890dcd91f16ad58dc0f366c0a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f107:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and reconstructions with no clear meaning. The visible characters (ε, ל, ׃) do not form coherent words or phrases in Hebrew. The lexical glosses are uncertain or unavailable.",
+      "line_id": 23702,
+      "source_hash": "58d3ea726fbed331bbe67246a7e02b662e21c79304a4d811b90d17ef66060161",
+      "source_evidence_sha256": "2f38b5b3825da35bbd672bd47eac6a29a9b5f77623743fd42691e0073d2a8191",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f108:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments of Greek letters (ε) and a damaged Hebrew letter (ר). No meaningful translation is possible.",
+      "line_id": 23703,
+      "source_hash": "7b08b2020f9d6a4a34f2dcab1e64c55acb8a02e0eadc63caf05f67be2a40ef14",
+      "source_evidence_sha256": "f6236afbccf0406d5006faafb9323ccdd4e96128e4e6404852c9f2e0c682a13c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f108:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only untranslatable fragments and punctuation.",
+      "line_id": 23704,
+      "source_hash": "135b26e7d12fa075ef5f71a2276011224e45074e2e85a957d736173448e222b9",
+      "source_evidence_sha256": "ea7f602e28c0f87356fc991156ea98fba494659df64244c7eddd78267424705a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All words are marked as uncertain or reconstructed, and no contextual evidence supports translation.",
+      "line_id": 23491,
+      "source_hash": "fba6bedbb05cddf13be6e333651b1a3eba94f09d21edfb7d8f41b21aeb2ed2bd",
+      "source_evidence_sha256": "cacfaef623522671d329674f632cae2c72968a6d102bb5c90576d3107c8dd3e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:2": {
+      "en": "a high official, signs, all the congregation",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed words. The phrase 'all the congregation' is supported by repeated phrase evidence, but the overall syntax is unclear. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 23492,
+      "source_hash": "117d0031182052788484bad2033acea92f36ed2a993a5c095249d04509742565",
+      "source_evidence_sha256": "72abb31239659fad40828c73028fef6b0a407ff6a6e87ba44f9da2562e276211",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:3": {
+      "en": "the sign of the chief the great in the head",
+      "notes": "Uncertain reconstruction and meaning due to damage and ambiguous lexical items. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 23493,
+      "source_hash": "5f9d38df1e5816a1d4d0e39546751a6f8c3602f9a0c4aa27841c8d7b9ba81397",
+      "source_evidence_sha256": "85f51e3058ebf821ecae4453fb4add28ffb2207fd5ae75cc4996cd17153210ab",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:4": {
+      "en": "people to the name of Israel and the chief and Aaron",
+      "notes": "Uncertain transcription and reconstruction throughout. 'Chief' is a tentative gloss for a damaged word. 'People to' is a repeated phrase with moderate support. 'The name of Israel' is a repeated phrase with strong support.",
+      "line_id": 23494,
+      "source_hash": "073b54234d8781270468be066246a3dbc1f250ac7e3d2fe91c1229a840989783",
+      "source_evidence_sha256": "7940beadaf43ef61eb7e6fc208465ec884d82a80a0e56c30d48fad4e584c2a3e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:5": {
+      "en": "to three the rods",
+      "notes": "Uncertainty in the transcription and reconstruction of the text, particularly in the second and fourth words, may affect the accuracy of the translation.",
+      "line_id": 23495,
+      "source_hash": "6442d84efd34d92faf4e159e5211152619f9d037711f948913d4b58ff163d6b2",
+      "source_evidence_sha256": "09ede8440028cf4c105efe4ee2fb9555d69d3581568f5c4ae63f6e22fcf0c65a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:6": {
+      "en": "the three rods",
+      "notes": "Uncertain reconstruction of 'Shem' and 'three'; final character 'ε' omitted as untranslatable.",
+      "line_id": 23496,
+      "source_hash": "30fd96dbc6098369b7e3929e2f0bf5a02d861f4d6957e1d943fb76fc410d02bc",
+      "source_evidence_sha256": "cecd8d9100334889d4e56144933dd6c135c6a79bab867f1046cb4cdaf107c806",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f10:7": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary and uncertain symbols, with no defensible lexical content surviving for translation.",
+      "line_id": 23497,
+      "source_hash": "9e35d6a5eb434ee6afda6ee6bdb8f0711b35bf6481343cb121058c59402b64bc",
+      "source_evidence_sha256": "3140c5901a59a48200eb141a45cee0aae89b60c742daee20635685d64d854778",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f111:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content.",
+      "line_id": 23705,
+      "source_hash": "8ad77928b1d41379f59fecea234ad7de5705da812ea8fa16894330346ad315e2",
+      "source_evidence_sha256": "ced9e2fd122952e4f9520895780240ffcb5b56a24f6374ca15c94c3409b5aebf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f111:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]שכ##[, ε, ׃) with no clear lexical or grammatical meaning. The reconstructed element ]שכ##[ is too fragmentary to interpret. No defensible English translation is possible.",
+      "line_id": 23706,
+      "source_hash": "15846611439ba81126f61418744e584cbeebeb8994ab567efbdf2e5553cb1ad0",
+      "source_evidence_sha256": "189765704c89c4e50133a2b027252db9241ed85e264ca3d2d4d6850323c1ce92",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f11:1": {
+      "en": "plague of god",
+      "notes": "Uncertain due to damaged transcription and ambiguous lexical items.",
+      "line_id": 23498,
+      "source_hash": "c521faf75c17aa0bebac173818795254839828ee58c4fb092ec57bd8a5e65242",
+      "source_evidence_sha256": "68551376b1281231ba6e9108c5ba38316e5a43c511183315632bad7a4b10ff0d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f11:2": {
+      "en": "and in returning them from the war of the enemy to come",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed word (ב#[ וא) with uncertainty. The phrase is fragmented, and the exact meaning of 'ב#[ וא' is unclear, but 'come' is the best available gloss.",
+      "line_id": 23499,
+      "source_hash": "68ea56e82485558202711e6b2d28ec9a053d21f148ca3508430a6007fa3c3b61",
+      "source_evidence_sha256": "8632e93053395364fa8edeffac3b750f8a0485ad7382461091993a6ce98fb0e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f11:3": {
+      "en": "and upon clarions the way of the return",
+      "notes": "Uncertain reconstruction of 'clarions' (חצ ]וצרו#?[ ת). Uncertain meaning of 'return' (משוב). Two untranslatable characters (ε) omitted.",
+      "line_id": 23500,
+      "source_hash": "32cb37a10427a22d92eb85f30d438a6b1ded8d67c0ff469d25f98bca7c500e78",
+      "source_evidence_sha256": "a656990e6ce4c465bc3cc9c91e88333f1b87f8b1dda011056ff425cc7b78bd6c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f11:4": {
+      "en": "in returning peace",
+      "notes": "The initial 'ε' and final 'ε׃' are untranslatable and likely errors or damage. The word 'מ ]שוב' is reconstructed as 'returning' based on the lemma 'מָשֹׁוב', though its gloss is uncertain. 'שלום' is clearly 'peace'.",
+      "line_id": 23501,
+      "source_hash": "0df9ebfe1514899ace38734871cbdf16a21f59d9fb44e102856e05a6621d2e2d",
+      "source_evidence_sha256": "20ea446aefe777efae608bf55671908e0f61dc3c36a8957c8353eee7a2c66f59",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f120:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain reconstructions, with no defensible English words surviving.",
+      "line_id": 23707,
+      "source_hash": "0a562e0e1f44e2bf7ab4c9987113fed79ad486a81e088328612f5229b43c7fa0",
+      "source_evidence_sha256": "80b2f9ab34436758eba8ad4262aa2ab5ed8b5a8fcd74181daf6dc182fd088250",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f120:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary and uncertain characters (ε, #, [) with no recoverable lexical content. No defensible English translation is possible.",
+      "line_id": 23708,
+      "source_hash": "9cd4d7c01f1f926c8443a3edf903d2cbc0ed50456391eddef879a2500cb6ec07",
+      "source_evidence_sha256": "aa01fb8db3910720e513f8ac68b00e6304ff6b460de40ef134f8959cc626a8fa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f120:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, including reconstructed and untranslatable characters. No defensible English words can be derived from the visible lexical items.",
+      "line_id": 23709,
+      "source_hash": "5bf20d76ed354071a4417257a5a83389c9aeb21540ea2f427c22526e0265b066",
+      "source_evidence_sha256": "750568721b2a306a0ee37d79ccba4f6933693d55d4a2c6f883351cbc50447daa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f121:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible.",
+      "line_id": 23710,
+      "source_hash": "c492124118c6b8c546533540199e7f6cab79a5587abc64185cd3d0a17a7ca7b9",
+      "source_evidence_sha256": "a90636b2747253c7f0357219a0f640b47002722233aab0b2c49716883fdf79ad",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f121:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible lexical items surviving for translation.",
+      "line_id": 23711,
+      "source_hash": "6b36b94430bffacf7f373d8edade5f49694a60d9ea036ea09675a2f59a681b82",
+      "source_evidence_sha256": "566e9e7229a247730cba8261450c7a5c9f372fa341cdf2cc8fa299a19ebde8e8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f122:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible lexical units due to extensive damage and uncertainty. All visible characters are either fragmentary (ε, ]ת) or punctuation (׃), with no recoverable semantic content.",
+      "line_id": 23712,
+      "source_hash": "87b99ee7382c6a67ea17a8cc30efcdcc7daf97de57356a22d0ba6d57e24536c8",
+      "source_evidence_sha256": "a3689f38b561cb06862bd46818e7a9591fd18beba5e49123459d22a607190ac4",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f12:1": {
+      "en": "in hating god",
+      "notes": "The transcription contains uncertain characters and an unknown element, limiting translation confidence.",
+      "line_id": 23502,
+      "source_hash": "4213bbebf55546b5ff5b7caa53d0a1c88d741608918663763e03d0785402be2b",
+      "source_evidence_sha256": "918228bbb031cd8c9f1f0a794fe04e82e27dba3fd0cea05a73e9283638c0382c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f12:2": {
+      "en": "orders of the war",
+      "notes": "The transcription includes untranslatable characters (ε) and an uncertain particle (ה##). The translation reflects recoverable words only.",
+      "line_id": 23503,
+      "source_hash": "1a7c537a2a48fe19e00f5b910a41473bce70c58742578da638dcc1cdda4b274d",
+      "source_evidence_sha256": "80babb503eff18980eee218d9c89351b16a2a3af101195cf176ab88c3ea3d2de",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f12:3": {
+      "en": "and upon clarions convocation",
+      "notes": "Uncertain reconstruction of 'clarions' due to damage. Two untranslatable characters omitted.",
+      "line_id": 23504,
+      "source_hash": "30f07cde0c12af85c4e242d2bdea6742f1a9484a0732150aee4213336009d88b",
+      "source_evidence_sha256": "2c11c634e99f2a20c48cfec1b8924b2c0a212c49469143f9dcc1fa2308e96163",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f12:4": {
+      "en": "the gates of war",
+      "notes": "The transcription includes uncertain characters (ε, #, ׃) and a potentially damaged word (מלח#מה##). The translation reflects recoverable words in order, omitting untranslatable elements.",
+      "line_id": 23505,
+      "source_hash": "36223e35bdaa60fc8b0cf88cc34954b25d769971e9ea674532a86adbbd34fd90",
+      "source_evidence_sha256": "667044c9936d18956ebe18a15263e6a2f30c44bab6983871a437121f690f56bb",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f13:1": {
+      "en": "They fight in the sons of Ishmael and Keturah",
+      "notes": "Uncertain reconstruction of damaged text; 'ε' characters omitted as untranslatable; 'יל ]חמו' translated as 'fight' based on morphology; 'ב[ נ ]י#?' reconstructed as 'sons of' with uncertainty; 'אשמעל' and 'ק[ טורה' identified as proper nouns Ishmael and Keturah.",
+      "line_id": 23506,
+      "source_hash": "5468beaf0bf6eb7bbb376fec1accc1e9b142c9340d5f000c06552c70f2fd8b17",
+      "source_evidence_sha256": "a0d9acdb20c8603fe4f72ed9fff2800c1928858e178952bfb5a60e1b0e8bf50c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f13:2": {
+      "en": "which after they divide the war",
+      "notes": "The transcription contains uncertain and damaged elements, including an unknown character 'ε' at the start and end, and a reconstructed word 'מ##לח##מ##[ ה' (war). The verb 'תחלק##' (divide) is uncertain, and the particle 'ה##' (the) is also uncertain. The phrase 'after they divide' is based on the visible morphology and lexical glosses, but the overall meaning remains ambiguous due to the damaged state of the text.",
+      "line_id": 23507,
+      "source_hash": "f1274fb0aa9386914d357e207fb756031a26382d0def807c7df44591068035a4",
+      "source_evidence_sha256": "78893138141f48c02ac39c9ebe49b73483d1893ef9009fa0e4e7e60a853adef0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f13:3": {
+      "en": "in their seats and in ten of the years",
+      "notes": "The transcription contains uncertain and damaged elements, including untranslatable characters (ε) and fragmented words. The phrase 'מוש ]בות##׳ם' is uncertain but interpreted as 'their seats' based on the lemma 'מֹושָׁב'. The particle 'ו#?' is translated as 'and' despite uncertainty. The number 'ע##שר##' is rendered as 'ten' with uncertainty. The final 'ε' is omitted as untranslatable. Reconstruction of '[ שנים' as 'years' is noted.",
+      "line_id": 23508,
+      "source_hash": "52becc0f1a95167e2723a410aa5397c5ec177b61b038c509ec7aa73b3c35f2d8",
+      "source_evidence_sha256": "2b7b733c60cdb3d5e8f65b4dfcc38bdaee52bb5bbefec8a7ec64688c9af81109",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f13:4": {
+      "en": "all the sons of Japheth in their seats",
+      "notes": "The phrase 'the sons of Japheth' is supported by repeated evidence. The preposition 'in' is a conservative rendering of the visible morphology. Uncertainty in the transcription is noted but does not affect the translation.",
+      "line_id": 23509,
+      "source_hash": "59d371bd31494c9d867279d06de165e333d12bafb074ef4c900497e2f9828060",
+      "source_evidence_sha256": "9e120faa48afe81735fb4717d1c70a0fe549b14185ea1317d9bb9d1a0bc75de6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f15:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23510,
+      "source_hash": "e29c36ba4b7d8831623ac5a9e0e0dcab8081ba92d7e4b04cf94bda2d67015bcc",
+      "source_evidence_sha256": "6a316c73451807e01da4658b05fe1f50344823f826c074c7248153a86f70a9c2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f15:2": {
+      "en": "In the war of God to the destruction of eternities",
+      "notes": "Uncertain reconstruction of 'destruction' and 'God'; damaged text with ambiguous lexical items.",
+      "line_id": 23511,
+      "source_hash": "9c0ad066f31cef65685a2cb484f978e89e92ce0cf0cd6a1d0c4adf750ee3b9ca",
+      "source_evidence_sha256": "3a66b85a7a2c3706084a306804d5aaa66ce992545f3bcbd21e3c6537a89c0ca2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f15:3": {
+      "en": "from remote and not",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged adjective 'remote' and a possible conjunction 'and'. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 23512,
+      "source_hash": "18ecc6c25af6be3fe2e0bb7377ed7f43fcb5158bbf10bfd7cb349dee7507d873",
+      "source_evidence_sha256": "a475dd33be16100f336eb6f0d879693f0bcad883b881642f2dcbafe6955448da",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f15:4": {
+      "en": "that holy ones",
+      "notes": "The transcription contains untranslatable characters (ε) and a damaged particle (כי ]א##ה). The adjective 'holy' is reconstructed from 'ק[ דושים'.",
+      "line_id": 23513,
+      "source_hash": "4b02d1b6ddae169294510823484f73cb1ab7c8793f1f86e1919f9c7b798ee5af",
+      "source_evidence_sha256": "cddda40663c077cd9d4de6ff14c1a6bdb46c3bb61344066ece0be3e33732e95d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f15:5": {
+      "en": "peoples of Abel",
+      "notes": "The transcription contains untranslatable characters (ε, ː) and a reconstructed form (הב ]ל[). The translation omits the untranslatable characters and retains the reconstructed form as 'Abel'.",
+      "line_id": 23514,
+      "source_hash": "1165e9d975c8ee2684d7e8a7bf1d6e5ea13ac49279a522f0145d2d1c74d38408",
+      "source_evidence_sha256": "7f0f5842fc0e5db593d84bbf3f9ce31e537a2d04eca3dd504a8cead85f373f8e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (epsilon) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either uncertain or lack meaningful glosses, leaving no defensible English translation possible.",
+      "line_id": 23515,
+      "source_hash": "0140e234096c6a56f48bf1ae33ecbfbe53f3f808fcdf9f7d59bc33842d7e0948",
+      "source_evidence_sha256": "8f0c94a431d3ba9e1ccbd5df99a9e745955ce268039fde92708f0c68d92bc526",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. Visible characters include a mix of Greek (ε) and Hebrew script, but no coherent lexical units survive. Reconstructed elements are speculative and lack sufficient evidence for translation.",
+      "line_id": 23516,
+      "source_hash": "1f87f3f769f8243673c778060321947d84991bd00ae61b5c8686408daa15b35a",
+      "source_evidence_sha256": "4e585b7d70ae90a0ccff62a595c1abe967ea130376bb058dfb65555664a48270",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no clear lexical or syntactic structure. The visible forms do not provide sufficient evidence for a defensible translation. All recoverable elements are either unknown or too fragmentary to convey meaningful content.",
+      "line_id": 23517,
+      "source_hash": "d0fc172abb617dd64d81b6d591d8e020c6d6a3d55a53f814bb341fc764267a1c",
+      "source_evidence_sha256": "a98e0acd5b586cbe4eeb5595c5bfb881e2ea8c19640776ae98a5381fb6b65192",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:4": {
+      "en": "they write the contribution to God",
+      "notes": "Uncertain transcription and reconstruction of 'write' and 'contribution'. The initial and final characters are untranslatable fragments.",
+      "line_id": 23518,
+      "source_hash": "f7c18a2630e0b8115597bf4c97cdafe2ec0adde6b5064a90b8030d09cfa99409",
+      "source_evidence_sha256": "cb7ed60bb37169483cd2af3fa4b5f8a0d68228355718ebfcdcacdf88b610b4b0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:5": {
+      "en": "and upon the sign of the thousand",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged characters and uncertain lemma assignments. The translation reflects recoverable words in order, preserving uncertainty in the notes. The final 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 23519,
+      "source_hash": "5b2c21c54783a3c1cd1febce89c193116345617ef4619d760806ad9d50b15dcf",
+      "source_evidence_sha256": "65342e53f6c6e55159f689eacfe455957691e01fbb398f037a10b9b8b20b6e4d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f16:6": {
+      "en": "to not the rest and the name",
+      "notes": "Uncertain reconstruction of 'ש ]א##ר##י#?[ ת' as 'rest' and 'א##ת##[' as 'and'. Two untranslatable characters (ε) and a punctuation mark (׃) omitted from translation.",
+      "line_id": 23520,
+      "source_hash": "42caa815b13d35f6da27cffe5e2a4d6e251d4b06d58c706ed9719a0b3d105101",
+      "source_evidence_sha256": "7856d94080d7ec941bd24d6b9b18655a84269ecfb1309094663d07afcdb37621",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f17:1": {
+      "en": "and upon",
+      "notes": "The transcription contains untranslatable characters and damage, with one reconstructed word. The translation reflects only the recoverable Hebrew conjunction 'and' and the preposition 'upon'.",
+      "line_id": 23521,
+      "source_hash": "8cab14a7af1d4fb1fe05171e9d9aba2fd1b51142a0b9e9b5537c33921d2f17fa",
+      "source_evidence_sha256": "1caeb3b024092861084ce0166e5d47e3112e0270a1d89da8c4526213f7b83f0f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f17:2": {
+      "en": "clarions in",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The word 'חצו ]צ##ר##ו#?ת##' is identified as 'חֲצֹצְרָה' (clarion) in the plural feminine form, but its readability is uncertain. The preposition 'ב##[' is reconstructed as 'בְּ' (in). Two additional untranslatable characters (ε) are present and omitted from the translation.",
+      "line_id": 23522,
+      "source_hash": "e89f03b2c29cc62311c459c964dee038477951d678183d6268c44a4d64a9e35c",
+      "source_evidence_sha256": "e3043ef36e717c39a203cfaee127b70c5b2438762fd6e82b46c97bdccee7209b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f17:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words due to extensive damage and uncertainty. All visible characters are either untranslatable fragments or reconstructions.",
+      "line_id": 23523,
+      "source_hash": "ca37eafb9c9a54e521c7d77d8bc8891c038849ef75edc3143d2b20cb50f159d6",
+      "source_evidence_sha256": "46e8492e840c960f375b78d6d0fb4e40504921ccbbdb30abc19eeee7533d0ed3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f17:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no clear lexical items surviving. The visible forms ε, ]ר##ות, ב, לו(# א #)[, and ː do not provide sufficient evidence for a defensible translation. The reconstructed lemma לֹא (not) is uncertain and cannot be confidently used. No recoverable text remains.",
+      "line_id": 23524,
+      "source_hash": "ff1a9f2cdd842fc386478e963e802e55731932dc453270c577ed9da0b1971c29",
+      "source_evidence_sha256": "5fabc24dc343a46ef54585b6a5e9d2faa1ac6584c1aedbdfb04270ef3d89e983",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f18:1": {
+      "en": "they write",
+      "notes": "The transcription is heavily damaged, with only the verb 'write' (כתב) in the third-person masculine plural imperfect form recoverable. The surrounding characters are uncertain or reconstructed, and no additional context is available to clarify the sentence structure or meaning.",
+      "line_id": 23525,
+      "source_hash": "feefde93a397ef53c427366a1d07f63adf517d867f8d676268fcb617907c9e90",
+      "source_evidence_sha256": "91d8e2e2be06f05fdbe56d935a23685891e8f88dde6262a66cda9672b92b4ee4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f18:2": {
+      "en": "to no rest",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged initial character (ε) and a reconstructed word (שרית). The translation reflects recoverable lexical items, but the fragment's meaning remains uncertain due to damage and ambiguity.",
+      "line_id": 23526,
+      "source_hash": "5bfd8eedbc01588862a5f965dd44c6621993322396ee55f8f83c9e210db2fe09",
+      "source_evidence_sha256": "4963c70a8654c277819ce0b9485eafe912172791484ba6b7b8732b4819ff7e83",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f18:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23527,
+      "source_hash": "5f6f2678dea4d9e78dddd65ee1da56a2202c93db5e095e6a05ef5fe695d90abd",
+      "source_evidence_sha256": "8e664717c29d8e4f00be9823b629f6f7a6b6ddf5457ac95820e61a4ab4c048dd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f19:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23528,
+      "source_hash": "ff46fb1d023ffceb14bbc90f6092a9371bb648a489d8b885c74dcd13a4a7bc99",
+      "source_evidence_sha256": "f7359bff59a90deff648126fe2d4f672b5bb532d6e0b7d563bb4e0db1d7fe3e6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f19:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23529,
+      "source_hash": "41a02098ced11a17e350d0f826a0285f52d1d27abba73e622bd5efdaf52b69b0",
+      "source_evidence_sha256": "1f0d7d21cff2a44f8ebf74cd153931a26429abc16cdb0321f1d9228027e29952",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f19:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ל##[, ׃) with no clear lexical or grammatical meaning. The reconstructed element ]ל##[ is speculative and lacks sufficient evidence for translation. No defensible English words can be derived from the surviving material.",
+      "line_id": 23530,
+      "source_hash": "82dac9c1689cb15e16630ea3b5c140e392fa916e16070693b015598238ac12e4",
+      "source_evidence_sha256": "5aaad3a97d70f4b23fc8a5fae744a020921bb6c3ba277b0feefef91230ce80f9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23447,
+      "source_hash": "186384c08a3cbb0fbf81d48e84ef61df6998aebf2b5fae6e6f85efcbdba8a776",
+      "source_evidence_sha256": "b6446ff25efe27f0e252b55c6dd7198a816d3cc0f70f5088366da7eb2efd6b84",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:10": {
+      "en": "in",
+      "notes": "The transcription contains a reconstructed fragment ]ב[ with the gloss 'in'. The preceding character ε is untranslatable and omitted. The translation reflects only the recoverable lexical item.",
+      "line_id": 23456,
+      "source_hash": "6cae931b93a2cc40037a3c5056f7f6a84ad27264e1e6acb473f22a1ad1fc7fe1",
+      "source_evidence_sha256": "1b2498707113340f9d1eeedf2acabd9996e81862fe598d0709634f5f49fdacc4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:11": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible lexical content, with only a Greek letter fragment, uncertain reconstructions, and punctuation marks. No meaningful translation is possible.",
+      "line_id": 23457,
+      "source_hash": "fc13f13439b98c7172ba483bc994a39d01c6f0917c87cffb4a2a109aca2a76ea",
+      "source_evidence_sha256": "c3b4b75b9ac4d9ef47af5409c6acd20327ee9327638ecaf4c81986d2f4a378a4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:2": {
+      "en": "and a shout of gods",
+      "notes": "The transcription contains an uncertain character and a damaged word. The translation reflects the visible morphology and lexical glosses, but the exact meaning of the phrase remains uncertain due to the damage and ambiguity in the source text.",
+      "line_id": 23448,
+      "source_hash": "4e01e958cd5ac0c1d700785ce017b9736a7309f0169c93142a4b3532618afa58",
+      "source_evidence_sha256": "12dabcb23c44a6ca07449ee34e79126db11484baea698a9d94466e9604ef83b0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:3": {
+      "en": "and in all their troubles",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The phrase 'with every trouble' is supported by repeated evidence, but 'and in all their troubles' aligns with the visible morphology and lexical glosses.",
+      "line_id": 23449,
+      "source_hash": "6c2e1d0a85c8172c125a831be0df2ef69ca9015b161592e2fae1ea118260d59b",
+      "source_evidence_sha256": "d09344b69a518f40788028b31d1e3b29b1c9ea31beb2003270a9d4b8e28c6250",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:4": {
+      "en": "war",
+      "notes": "The transcription contains an uncertain and damaged form, with the first character being a Greek letter epsilon (ε) likely representing a Hebrew prefix or error. The main recoverable word is 'מִלְחָמָה' (war), but the preceding character and damage markers indicate uncertainty. No contextual constraints or repeated phrases are available to clarify the sense.",
+      "line_id": 23450,
+      "source_hash": "265c92bbe2610cffb209b956969c0d575b0e3b65b15b9aeddfaa63b36a4cc2c7",
+      "source_evidence_sha256": "d94f4916781d80c43fd187bfba27275fdf8d6b129ca32fd2ce54bc567f44d997",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:5": {
+      "en": "and three put on",
+      "notes": "Uncertainty in transcription and lexical items. The first character 'ε' is omitted as it cannot be translated independently. The word 'שלו ]שה#' is translated as 'three' with uncertainty. The verb 'י?ת#אזרו' is translated as 'put on' with uncertainty.",
+      "line_id": 23451,
+      "source_hash": "baaac9e036436b89ae3a112c38fab9a1748d0f44c359117343657131fde54cf4",
+      "source_evidence_sha256": "e431df26887e6dd8aa6e8166c53df55ddc289e49c291b524a20aba75e19fbbb2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:6": {
+      "en": "be strong heart sons",
+      "notes": "Uncertain transcription and reconstruction. The first word is untranslatable due to damage, represented as 'ε'. The verb 'מאמ ]צ##ת##' is uncertain but likely indicates a feminine singular imperative 'be strong'. 'לבב##' is a singular masculine noun 'heart'. 'ב##[ ני' is a reconstructed plural masculine noun 'sons'.",
+      "line_id": 23452,
+      "source_hash": "a9e5552ac4e2166703fec6362517794913f653a02688f35650ce1aba6afe63c9",
+      "source_evidence_sha256": "41fdb8c5d76387cc649702d5d7b8bb5ee6165b8e3e93dc9e82d652e4e972a4e3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:7": {
+      "en": "dominion and to the whole",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The first character 'ε' is untranslatable and omitted. The word 'ממ ]של##ת׳ו' is tentatively identified as 'dominion' based on the lemma 'מֶמְשָׁלָה'. The particle 'ו#?' is translated as 'and' despite uncertainty. The particle 'ל##' is translated as 'to'. The final word 'כ##[ ול' is reconstructed as 'whole' based on the lemma 'כֹּל'.",
+      "line_id": 23453,
+      "source_hash": "3157227956ce49b83da6f41da9de82bec5052da6c578e2952ddec68e4f0a5b94",
+      "source_evidence_sha256": "b52b90c6c224c3969424dd307c8f7e209dd29b8bad821ce193fd59ea78a37d65",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:8": {
+      "en": "trustworthiness to destruction",
+      "notes": "The transcription includes an untranslatable character 'ε' and an uncertain word 'כלת##'. The translation reflects recoverable words in order, omitting the untranslatable character and noting the uncertainty.",
+      "line_id": 23454,
+      "source_hash": "53b81c157bde27c95b303dd4d1aca2171fb6daa552bfa81fd80cfb8b323cce61",
+      "source_evidence_sha256": "bb3f12f8863915226be16751c437a9a8a51932582caf06939491d6df6ad0667a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f1_2:9": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic lexical units. The visible characters are fragmentary and do not form translatable words. The supplied glosses are uncertain or unavailable.",
+      "line_id": 23455,
+      "source_hash": "1094fe009c752f3b1e994b7fc411e09f5af4e487eba24d2b21a3085f13cf5b73",
+      "source_evidence_sha256": "9e57db9badc215bde29d671fbd2fe8a7aa8fa21b5693fde0b338064c4a99600e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f20:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain reconstructions, leaving no defensible English words.",
+      "line_id": 23531,
+      "source_hash": "43d44dbfbdddaba525ae4c1dfb822cb0ea3b7963197c37ef350d3a46fd14ff5d",
+      "source_evidence_sha256": "efd9e9a70b10e6a1ce04596c62b4e14ea234f39dce2f09f4c750762420cfbcbc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f20:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions. The visible characters (ε, מ, ׃) do not form translatable lexical units. No contextual or semantic constraints provide recoverable meaning.",
+      "line_id": 23532,
+      "source_hash": "8958d95e0de913f160c7b14334ad47462a24ffe128ec7a15ae72e83912ca611c",
+      "source_evidence_sha256": "ff60a2ce9ddf0f14ddce271ba6ee22b7e0e7e09e8c2fd758549285f1c8376bf2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f21:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23533,
+      "source_hash": "b3cb164c68541617b540674c542e49c1bde1f3f17cb57817059aec07dccb88f6",
+      "source_evidence_sha256": "672bf24b24676db9d9590cc284700891ca4f6df64ddbbede1165e455bf967c00",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f21:2": {
+      "en": "and if only",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a Greek letter epsilon (ε) and a damaged Hebrew conjunction (ו#?). The translation reflects recoverable material, but the exact meaning remains unclear due to significant textual damage.",
+      "line_id": 23534,
+      "source_hash": "aa5bdf7b238d908e10a9211d77ed4f4bf9d7546e3b0f123c5f128dc6f99c9bc8",
+      "source_evidence_sha256": "6e9c439d18cfe710d34fda806781b225bd670c68dfe9df0a60e2c31ea240e71f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f21:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]א##י#?[, ε, ׃) with no clear lexical or grammatical content. The reconstructed element (]א##י#?[) is too fragmentary to interpret. No defensible English words can be derived from the visible material.",
+      "line_id": 23535,
+      "source_hash": "f7adcf6997def44e1c9d98923c971370af8d3ba0c5a4d1eddb2d6ec9de0ee589",
+      "source_evidence_sha256": "2d4afa85fb37191971e65daaaa9f3846d5701d1b626137f7f511b8900a2c2f37",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f22:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of untranslatable fragments (ε, ], #, [, ε) with no recoverable lexical content. All words are marked as unknown or uncertain, and no contextual or semantic constraints provide further guidance.",
+      "line_id": 23536,
+      "source_hash": "3f6d254f119ddbf5f08abb880bd5f18b226720ffd94aa20fb10ca69d99751294",
+      "source_evidence_sha256": "2d55a08500e2ab2921db6afff163ef0a617e05f172f1dc461768426075421491",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f22:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain characters. The phrase evidence 'wine for' is not supported by recoverable text. All visible forms are either unknown or too damaged to translate.",
+      "line_id": 23537,
+      "source_hash": "1ff2ddcdf9fb0706785e043862a545d99293a8fd71af5463a834df3767202b8b",
+      "source_evidence_sha256": "fb6ab2c746139fdfa7913dafe5f6d0dbf50f6576a8606c5143ee2c9041a68bb9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f22:3": {
+      "en": "and [no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with only the conjunction 'וְ' (and) being clearly identifiable. The remaining characters are either incomplete, reconstructed, or untranslatable, leaving no defensible English words beyond the conjunction.",
+      "line_id": 23538,
+      "source_hash": "87896ca0920cbc8ca368aac75e4d985dd34fda2383c11e16f9d95ce946d8d7ba",
+      "source_evidence_sha256": "1aef0a44ae194b1e128494a0a42c5cef7f1310bc6ec7ab3e70019fa891e96428",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f22:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain fragments, with no recoverable lexical items.",
+      "line_id": 23539,
+      "source_hash": "ec38ca42c3d6c20bcd12f771d418944df11dc2fd3ec44e7b4fc363a244269985",
+      "source_evidence_sha256": "5bbeacac2b26c49ed0242d1e5e8868a0578adbdd9030e20696c058c606a7f920",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f22:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only untranslatable fragments and punctuation.",
+      "line_id": 23540,
+      "source_hash": "03f671457ad30c29594b8fba031e353238947a0e20fcf596a5a2a34f3f160972",
+      "source_evidence_sha256": "444948646638028f1636eb40389332e585b3ad4fa29c7739bf761bf2e6142ec2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f23:1": {
+      "en": "and",
+      "notes": "The transcription is heavily damaged, with many uncertain characters. Only the conjunction 'and' (וְ) is recoverable with confidence. The remaining text is too fragmented to yield a defensible translation.",
+      "line_id": 23541,
+      "source_hash": "d67c940533b3db707b1199099f916a6483684baeffe459ac053fbf0aa751618d",
+      "source_evidence_sha256": "6ca003e3be04303dc3a8d1d4f3ae28650328a818c295fb0e4b1952dc6ad0a4ef",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f24:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23542,
+      "source_hash": "0ef743915f8a35fbc1b97e978ef10483db30a9b55c70794c633b0a648504ad91",
+      "source_evidence_sha256": "2860c153dbdd507e95f0ea3e48f9f4672d3fe1d482ca548b5eb726798f76c3d4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f24:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or reconstructed with high uncertainty.",
+      "line_id": 23544,
+      "source_hash": "7d43a4fe225997267e740a282879b2323a387b48868e1f06a42b558f77d2e035",
+      "source_evidence_sha256": "91be41f7b7375d21a068eec19dccdef19ba991b2a26a508c2b1c3cee460a7be8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f25:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain characters. All visible forms are either damaged, reconstructed, or unidentified.",
+      "line_id": 23545,
+      "source_hash": "194fa5fb9569f61df448cb40ec4d441c2b36d66328509365dec1bf6749b74b5b",
+      "source_evidence_sha256": "2537d149f3a7e97d92d054d74f9770c6da9211b3ba9fe797944e4191697f0dc5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f25:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain fragments, with no recoverable lexical items.",
+      "line_id": 23546,
+      "source_hash": "52ca989b3431b76be0786bd604b838944c8cacd7b55618ad84d0484d6f6193ec",
+      "source_evidence_sha256": "8bb9adbdcde87ee0b7ccefcde31a639d0a45a72c8843bb2512955465dac4059e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f25:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]מ#[, ε, ׃) with no clear lexical or grammatical meaning. The reconstructed element ]מ#[ is speculative, and no context or phrase evidence supports a translation. The final ׃ is a punctuation mark with no independent translatable value.",
+      "line_id": 23547,
+      "source_hash": "f6d5e28f26e89f786fe85f20bb8f4a36e49441a2a2620e492a693052b76bba84",
+      "source_evidence_sha256": "3fe81246c7b49a430362466bb30023d0b31ef6115f5e0ed14d5f19994bd8eba2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f26:1": {
+      "en": "bless",
+      "notes": "The translation is based on the reconstructed verb 'ברך_2' (bless / kneel), but the exact form and context are uncertain due to damage and unclear morphology. The surrounding characters (ε) are untranslatable and likely represent damage or editorial marks.",
+      "line_id": 23548,
+      "source_hash": "b6f637b8756f6a1e0e819a40ccf481de4f2ad38f2edae3c4cb53d2b2152c7c6c",
+      "source_evidence_sha256": "776005d33bcb0b8efbda7b117e3970825d27270b51b5a1960973005661c3ab46",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f26:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to translate independently.",
+      "line_id": 23549,
+      "source_hash": "99064d43ff831ee126bf35b32a227b360e7478e4a9e86f9fde57d7b836615a18",
+      "source_evidence_sha256": "20b4309096740ed440cf03f19cbd3fc031e553e991700e1e8d9c4f6176c91de5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f26:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic lexical units, only fragments and uncertain reconstructions.",
+      "line_id": 23550,
+      "source_hash": "caf21eea6a886f653359407e8284504cc95d0456950ebd06fe2538d2a84eaf6f",
+      "source_evidence_sha256": "7c9f1eb09e3d7c5a1694bb50ae3a4a16fd4ee7f855f3c3cb52f2f183167c055f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f27:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23551,
+      "source_hash": "13dce8ccc7a085489abdc684f9f2632380a7857a4d3f024121bfe3306255ba81",
+      "source_evidence_sha256": "64b225ee7f7260636adf3481595072abcb99abed9495a87ee042e97abdc8c5ac",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f27:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23552,
+      "source_hash": "3ff47d7809e43195fb1517018b2ea75d7d5d34acd770c398286131b2a44668f9",
+      "source_evidence_sha256": "87ef7ed81cb8e8f5d820bcbc82e135d74e48d96c4ab12233f6471d05b42d9e7f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f27:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or reconstructed with high uncertainty.",
+      "line_id": 23553,
+      "source_hash": "5b770b5b055a347dd5aae0185be0aecce2fec63cc230a91d2f5942772cacfced",
+      "source_evidence_sha256": "2675c1a2a4b9080c05e8b7e57f14affeba50927ac5fded9f5fd8ec776ec4f5b8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f27:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain characters, with no defensible English words surviving.",
+      "line_id": 23554,
+      "source_hash": "493b56c0d91ab2f7db0ec4819e1f35ac911dadd56afd2ae9152163d695520914",
+      "source_evidence_sha256": "8d9a495c4ffb912db98552a093883db0845264bdedcecdc31d659b64351e7a0c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f28:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ]מ#ח # [, ε) with no clear lexical or semantic content. The reconstructed and uncertain elements do not provide sufficient evidence for a defensible translation.",
+      "line_id": 23555,
+      "source_hash": "c565bcdb99647cf8c20a7be425ff8a407136bb3cc5ea1b3427e4c21f75caf860",
+      "source_evidence_sha256": "8cff2933442331ada7bcc6be07cc410ba4ec5f1ab751e30f1770ef79b8375fe6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f28:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23556,
+      "source_hash": "8bf3293119db5cf7ff61a246c6ef846c2fba1f749de735864cf4af9d3cb96650",
+      "source_evidence_sha256": "faad6138146ae90deca53b7f0f48ea38e99d2020ecb02dc3e1a20ce0d6a8aa62",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f28:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items or semantic constraints to support a translation. The visible forms are either incomplete or unidentifiable, leaving no defensible English words to recover.",
+      "line_id": 23557,
+      "source_hash": "2338996df8dd64cc1c44c1cce90bc2779395d78cca3af96c8ffe559dbf354efa",
+      "source_evidence_sha256": "c6418198f6c828a88a113c63db3a4af700f38c74128e0da31e619bfb8d07a0c8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f28:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain fragments, with no recoverable lexical items.",
+      "line_id": 23558,
+      "source_hash": "06a5e329ec05c2322df2fb661d54e1c763e774bad7e72317e93aa8be8168602b",
+      "source_evidence_sha256": "2cf2f19051d35ce21bfb22c401abe46df1671947a4825abdb7451a1649f2c24a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f28:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ]ת##[, ε, ׃) with no clear lexical or grammatical meaning. The reconstructed and uncertain elements provide no basis for defensible English wording.",
+      "line_id": 23559,
+      "source_hash": "9f35bd95e0ad07eecb2e4fc5876e52ad6604e7326b1c0f24c811db3bc980b297",
+      "source_evidence_sha256": "9af2cfa64307051fb5da7e29c4d5f96de0f346b2caff4d8c0c229d901a54c0c3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f29:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23560,
+      "source_hash": "d3172b61f6f2f24f3254d288136e69d6433d274dfeaf5808f2c4251ced76a793",
+      "source_evidence_sha256": "247f8e94f5207a8a984dd6647598ce38fa52eb7bbc9b224b06e6f961b1b5544f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f29:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ]ת, א[, ε, ׃) with no recoverable lexical content. The sole reconstructed element (א[) does not contribute to a defensible translation.",
+      "line_id": 23561,
+      "source_hash": "d23d82fc4e3e23eb3500c895fea69f27a7a4984d73e6653252cc68d357b18960",
+      "source_evidence_sha256": "ba4856ce4168033aee16bd37cd8047487a90a907e019571a5e3e0030aa233b10",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f30:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and damaged lexical units. No defensible English words survive.",
+      "line_id": 23562,
+      "source_hash": "4e8f5012f5aa90fc32b5f10c45a97b6bf0e55c2570ae360b339177c39dbf8ede",
+      "source_evidence_sha256": "b3b9d0389d5c6eb35c50cbfce460434029d12a1d6d52e195db5f4484e98ebca3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f30:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions. The visible characters (ε, ו, ב) do not form translatable lexical units. All supplied glosses are '?', indicating no trusted lexical meaning. No contextual constraints or repeated phrases support recoverable content.",
+      "line_id": 23563,
+      "source_hash": "00960b9a9f0d4c36d9c2985a28827eae064be4a09569585ee3bbee8a9fde2ca4",
+      "source_evidence_sha256": "304d70b001102e168885722ebd599728ff33ccbe19752e79218ae2bcbd14c62b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f30:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ]מא # [, ε) with no recoverable lexical content. The reconstructed and uncertain elements do not provide sufficient evidence for a defensible translation.",
+      "line_id": 23564,
+      "source_hash": "d077be51a4cdbd140b34922007893f6b4acd86033bca0ccbdaa7c1623f0426f3",
+      "source_evidence_sha256": "f5758b59241063c9012f470d4438fff7752880e156802a2949319bc8f8c927d1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f30:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only untranslatable fragments and punctuation.",
+      "line_id": 23565,
+      "source_hash": "cadf068ab383b09b050bffd0f15b619f298f7abf681e2174245fdd9b404a4f32",
+      "source_evidence_sha256": "54b59f5f2d302cdcc8f21d85131d1c639d7b5f260f42ba69e3d8529fb9b59ca1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to translate independently.",
+      "line_id": 23566,
+      "source_hash": "79761c31673c33a6291142fac1efad927aa2293a07ecb53ceefc80c1c1c6e0ed",
+      "source_evidence_sha256": "f5a5691ef10919c617261b51de53a7ae04a371f10e49705425695046bb2464b5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:2": {
+      "en": "and existence",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The visible 'ו#?' is translated as 'and' based on its morphology, but its certainty is flagged. 'יש # [' is reconstructed and uncertain, translated as 'existence' from its lexical gloss. The other characters (ε) are untranslatable and omitted.",
+      "line_id": 23567,
+      "source_hash": "5da01c3c1346b7f090b547930dcb6504595cd9b62d77354516aeda1ba9ee3ec9",
+      "source_evidence_sha256": "c99ae10b7d881ca19753f3b11ace4aaf8a644ee0e5bf93bb01550c8924c33c84",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:3": {
+      "en": "the heart",
+      "notes": "The transcription contains uncertain and reconstructed elements, including an unknown character 'ε' and a damaged 'לב'. The translation reflects the recoverable words 'ה' (the) and 'לב' (heart), with uncertainty noted.",
+      "line_id": 23568,
+      "source_hash": "80c43d3c7e33183e0e340d4cedcf8f547f52810254883aaf41d8b42c54ed3b5a",
+      "source_evidence_sha256": "9ac3daaba71241c5a279eda97204e57c793b166f356c03c4ea216246295bfc70",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:4": {
+      "en": "the sixth",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged numeral. The translation reflects the recoverable lexical items 'the' and 'sixth', with uncertainty noted.",
+      "line_id": 23569,
+      "source_hash": "59b7d236704b6069860dedcb80defa3761bd939009710f198eae3b41c3c5b565",
+      "source_evidence_sha256": "65e09ae6091c8d4d69958c329dbbaa84b52f2d8e05dccfcde9e6bba8595d3246",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain reconstructions, leaving no defensible English words.",
+      "line_id": 23570,
+      "source_hash": "06373ed4ee311f007ad88234f75ce63da4d981574a22f0a0ab727847d05a9010",
+      "source_evidence_sha256": "f8496665dd925d2cfa33dfe6850ee2a78b63b36b8b1a97614e42ea2f90f1c3be",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f31:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only Greek letters (ε) and a Hebrew punctuation mark (׃) without clear lexical or semantic value. No defensible English translation is possible.",
+      "line_id": 23571,
+      "source_hash": "ee57b51b54004670a158e5dd2b2be40da3981d885031af2bc5fab48277a25cbc",
+      "source_evidence_sha256": "325cceac4cab30e724dcb3c40eafcc3211a0ec0948cbce1304ca6a744d3b86d6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and reconstructions with no clear meaning.",
+      "line_id": 23572,
+      "source_hash": "b29ef16912d608b2972349677b1a0f638cf0296498f463a2076c36d101294948",
+      "source_evidence_sha256": "70012a9dfd948638cb8a5672f8012191fd473150301b398cc1c0b52910999c65",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:2": {
+      "en": "the second",
+      "notes": "Uncertain characters and reconstructions present in the source text. The initial and final 'ε' are omitted as they cannot be translated independently.",
+      "line_id": 23573,
+      "source_hash": "e4acf4b7eaa6946961a9d358845f4042ab15bf711c858489b4425db96189d69e",
+      "source_evidence_sha256": "346a804c68b9e2551a57561d507f4ca4657f3d7cc6b6a8ff1021e4b82ba8c033",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:3": {
+      "en": "and the war",
+      "notes": "Uncertain characters and fragments omitted. The transcription contains untranslatable characters (ε, #, ן) and uncertain forms (ו#?, ן#?), which are not reflected in the translation.",
+      "line_id": 23574,
+      "source_hash": "51d5c2d96a9650b48888a8c64ce2591f4c479ddf1d475a5d1ee2bdaf8393cb62",
+      "source_evidence_sha256": "198cf9e6b2488d983499a492a99ce247166be7aa022b3543d16712c5703caba7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:4": {
+      "en": "we have been guilty, which",
+      "notes": "The transcription is heavily damaged, with uncertain readings. The verb 'רשׁע' is translated based on its morphology and gloss, but the context is unclear. The relative particle 'אשׁר' is partially preserved, but its connection to the preceding verb is uncertain. The untranslatable characters 'ε' are omitted from the translation.",
+      "line_id": 23575,
+      "source_hash": "e802596e60ca9a615146d43b5293f6d05653304094ef71559de54527540f3784",
+      "source_evidence_sha256": "ec7a2890859bcf8f16237556eb7db83a92590828d00fc54ac15e574e4251a563",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two unidentifiable characters (ε) with no recoverable lexical content.",
+      "line_id": 23576,
+      "source_hash": "1b97de97d257d5b883734f3a82e50ba92d61633946c9c41246a6cee4723b857d",
+      "source_evidence_sha256": "92eaa3c42c7f1a3ed5bd12e8da746822ab79bec62478fa2aa9d474d5cdb6792b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f32:6": {
+      "en": "of war the",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The word 'מלחמ##ה' is identified as 'war' but is marked as uncertain. The particle 'ה' is translated as 'the'. The remaining elements are either unknown or reconstructed, leaving no recoverable text beyond 'of war the'.",
+      "line_id": 23577,
+      "source_hash": "40180703771bbe1458cc368181c1c831468e9895a3877a21d72dfabb4226cab9",
+      "source_evidence_sha256": "94b84d5407a635b622f50353eaae6e01ee48f61bc3fe0b58eaf8028c61e248a2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f33:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain fragments, with no recoverable lexical items.",
+      "line_id": 23578,
+      "source_hash": "1647515e448a226124ebc755c7941b7e11291a9c4804faa69b12bbe9ce3febfc",
+      "source_evidence_sha256": "48979c6210f757875c827ebf86bc0cae5455150d99cf7328c5f107b95aa50b3a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f33:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only damaged or untranslatable characters (ε, #, ׃).",
+      "line_id": 23579,
+      "source_hash": "1ad1e95dbcf33b2e1e4459c3170615d29cac04031dd6648723d12962ffa287f9",
+      "source_evidence_sha256": "8311a742b24124b6a6d8ba730ada1a8683ba11e6f9b523872931bd3b9b1a69a3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f34:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ו?ת##, ׃) with no clear lexical or grammatical meaning. The reconstructed and uncertain elements do not provide sufficient basis for translation. No defensible English words survive.",
+      "line_id": 23580,
+      "source_hash": "d563d86bd31d6d1590dfe6518ff7ae280beb9fc2f610a4d974aeb75d88efb9f8",
+      "source_evidence_sha256": "62a18ea5589f3eadfc145849469b0494e3ae488e4ae36975a377b63604bc3a77",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f35:1": {
+      "en": "they write",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged characters and unclear morphology. The verb 'write' is based on the lemma 'כתב' with uncertain morphology. The surrounding characters (ε) are untranslatable and omitted.",
+      "line_id": 23581,
+      "source_hash": "a2d9fe53a4eade717a873de7bd35dbbb6e27a3d9161efb9ca686059c22847642",
+      "source_evidence_sha256": "9f1299c4285d1c16f3b14d1a431a06de05af7fa05528dc80ef7ef4e3e02fedb9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f35:2": {
+      "en": "judgment to god",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged initial character and a partially recovered word. The phrase 'judgment to' is supported by repeated evidence, while 'god' is a direct translation of the visible lexical item 'אל'.",
+      "line_id": 23582,
+      "source_hash": "32a855616eb13f621206cd94e577219b744307ae2e7900ae610fc743a01ec197",
+      "source_evidence_sha256": "8421abaa961376c57072d29155f87f7c58f94df0361264ab75afa2dc11dfeea2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f35:3": {
+      "en": "to war they write",
+      "notes": "Uncertain transcription and reconstruction in 'מלחמ ]ה##' (war) and 'יכת#[ ובו' (they write). Two unrecoverable characters omitted.",
+      "line_id": 23583,
+      "source_hash": "ca6a66d85546e067df54228ecde4127978f56e0b2d74c35fd32be7fd5f17b106",
+      "source_evidence_sha256": "2f82724bf517c8a8fba0fb7687ad91737918824d0e234368edb741001159ab09",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f35:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and reconstructions with no defensible English equivalents.",
+      "line_id": 23584,
+      "source_hash": "7b6788b73c2e073e253786a1e501d87af27145337a883252999361d370247570",
+      "source_evidence_sha256": "2fcef5b71bc0816dff27a3b63aa1e92f2b0c37f335517b00395d4f6bd5df6ed2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f36:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of untranslatable fragments (ε, ], #, [, ε) with no recoverable lexical content. All words are marked as unknown or uncertain, and no contextual constraints or phrase evidence are available.",
+      "line_id": 23585,
+      "source_hash": "8c09ba3a33cb19d4c34ff1876f6265d156393f21d03c9782541518d0ebad7ef5",
+      "source_evidence_sha256": "ed9497ff98e5bb24724cd3c3f779c8a0bb46e46425bb3ee3dd2cfdee9f4a486b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f36:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and reconstructions with no clear meaning. The visible forms 'ε', 'מר', and '׃' do not provide sufficient evidence for a defensible English translation.",
+      "line_id": 23586,
+      "source_hash": "d5742fbdfc9c70d623b19319937845bf73d03b2b50c1691eb5a58585935e66d9",
+      "source_evidence_sha256": "8923ab725975730040bbc7207184323d935ecc0c6c7ef5f19859d28ec4fc4bfb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f37:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain reconstructions, with no defensible English words surviving.",
+      "line_id": 23587,
+      "source_hash": "a7040e482fb821525c754a0d868ab259de009cba2255bc6d5ec18fc2c1260761",
+      "source_evidence_sha256": "2686f3dc29c0144c4f24ee10bca1fd21586cae22b94f1768e656d1c9413d6ab5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f37:2": {
+      "en": "in all",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The visible particles 'in' (בְּ) and 'all' (כל) are translated, but the surrounding material is unclear and omitted. The final punctuation mark (׃) is not translated independently.",
+      "line_id": 23588,
+      "source_hash": "3204cda3eb259b63a4ce191956a68cb8f8e71f454ed15ca3c3cc8ec87ee9a27f",
+      "source_evidence_sha256": "50be8623580c1794cedb167a1fe1fcfd07259c1ff00cb3bd6f8a2862726fa4e6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f38:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23589,
+      "source_hash": "f3f59ae72711dc02ec0feec59b35489602b00eba1c51ac907eb3b2ef16d29699",
+      "source_evidence_sha256": "f9b5b5b6b906b2e2dd6a072c059fae7a57d8bd1ef183a3e4e61722ba18d60756",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f39:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and no defensible English words survive.",
+      "line_id": 23590,
+      "source_hash": "006090a0be787025375c4120711c46971f98a1c5c281f6eab4d6081e1bded5b2",
+      "source_evidence_sha256": "577d9ad5f7ae4f8b0324de13748f111ff23bdb0ea9b48a824276bf85c18d822b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23458,
+      "source_hash": "e6290b9fe114a6759d6cea7f09ac10968f2af8391981b9b1a840ae89f44d95c9",
+      "source_evidence_sha256": "1a002035eb400845d7574180259454ac216839e5a4b9ae9f614b287c283f53d5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary and uncertain characters (ε, #, []) with no recoverable lexical content. All words are marked as unknown or reconstructed with high uncertainty. No defensible English translation is possible.",
+      "line_id": 23459,
+      "source_hash": "43d720718381d80d6a7e61b0db06b5e359360479059be6bb2517e988d4c408ef",
+      "source_evidence_sha256": "6e5888a233196f8141a1f479763f1150ada16288878ecfb952a71b8c60448617",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:3": {
+      "en": "He goes out in great rage to fight the kings of the north",
+      "notes": "Uncertain elements include a damaged adjective (position 5), a reconstructed infinitive (position 7), and a damaged preposition (position 8). The phrase 'great rage' is supported by repeated evidence, and 'the kings of the north' is a high-confidence contextual rendering.",
+      "line_id": 23460,
+      "source_hash": "191de9b34c0711a464aa57e01a4c19aead30b3d2ae7f3edf07f841280632fd7f",
+      "source_evidence_sha256": "31c0f21633b700ed7022a15e4b2f83352828b86adcc091720b16a60eaa62a2e2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:4": {
+      "en": "to cut the horn of Israel and she time of salvation",
+      "notes": "Uncertain particles and damaged syntax preserved; 'she' is a tentative reconstruction of a damaged pronoun; 'time of salvation' is a literal translation of the final phrase, though its relationship to the preceding material is unclear.",
+      "line_id": 23461,
+      "source_hash": "4e0a9cb3cac4e857c9e1e08768f3357deb4ed5859b5d4f3c68bbf3a403dcfc58",
+      "source_evidence_sha256": "3518d81a2335c83a019257318fbcac09911e8c7343496d05049469a66d938b1b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:5": {
+      "en": "The lot of Belial and it was panic",
+      "notes": "Uncertain transcription and reconstruction in multiple words. Phrase evidence suggests 'it was panic' for the final two words.",
+      "line_id": 23462,
+      "source_hash": "78ceb8b20e7791aea032dbed5bcdacc999c30c61cca6146c3c3d98ee329f00b9",
+      "source_evidence_sha256": "7e9b5ee0f805f65b1ef58a0dc28ea28e7e7d158f32b68d3b19b4558d9bed1bf3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:6": {
+      "en": "and she turned aside the dominion of Kittim",
+      "notes": "Uncertainty in the transcription and reconstruction of some words, particularly the verb 'ס#רה##' and the noun 'מ##מ##ש##ל##ת##'. The term 'כתיים' is reconstructed and refers to Kittim, a known term in Hebrew texts.",
+      "line_id": 23463,
+      "source_hash": "6ac419bcd3d2bae7e086c27710de671f7856a321634158710680039dbae952f6",
+      "source_evidence_sha256": "1c0e7f4557f8d93aa300f24bdd0d024804e43f9f91a41b27f71b004a1bb25301",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:7": {
+      "en": "to the sons of darkness and the sons of justice",
+      "notes": "Uncertain readings and reconstructions present. Phrase evidence supports 'the son of Zadok' but is not adopted due to insufficient contextual constraints. Omitted untranslatable characters and uncertain particles.",
+      "line_id": 23464,
+      "source_hash": "fa9ad2e8c6215c79500e4c7e1ff3b88b971e887171638e9b1867fb98e15b624e",
+      "source_evidence_sha256": "f8e72fe9c831046cd46a3129df32d0e573392b38c7e29d88ff3905a8867ae552",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:8": {
+      "en": "all the appointed times of darkness",
+      "notes": "The phrase 'all the appointed times' is supported by repeated evidence. The final character and other fragments are untranslatable.",
+      "line_id": 23465,
+      "source_hash": "11a2a5f6ffcd069fc55f8e850633f6ad1c07f4e9eb5ca9c0023ca1283e89be84",
+      "source_evidence_sha256": "4ecbd6241a69ecd3217e4266b9b6de367ed8d4dcaaf6c82f207bd85677b5c99c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f3:9": {
+      "en": "weight and joy",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged characters and unclear morphology. The translation preserves recoverable words in order, omitting untranslatable fragments. Uncertainty in the source is noted but not signaled in the translation itself.",
+      "line_id": 23466,
+      "source_hash": "64c81e2aacf7379e2f53f7cde9e63e1536ef3ea2b4e9c807ea70304b1370ac8d",
+      "source_evidence_sha256": "10aa05873f5137aa0c60fc21e12e16c67f71f9726b0a7af5177e662f73da7b7a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f40:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment with no clear meaning. The visible forms do not provide sufficient evidence for a defensible English translation.",
+      "line_id": 23591,
+      "source_hash": "d50529b4584bce842bb65f5d86bfe0c4e5595dba0ab597dd34431f2278fc3f57",
+      "source_evidence_sha256": "5479fdb590316fad7d14ec4ea8d2c9289bba5c726a76b5fb40dda4a100f498e6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f40:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two unidentifiable characters (ε) with no recoverable lexical content.",
+      "line_id": 23592,
+      "source_hash": "71a5aae8ae4218787e81d06a876a49abd891c1c85311b620582edbc708d3ced1",
+      "source_evidence_sha256": "b5e615bdfded827f78e7d0340d305066088a448ab74746c633d647bc479f36af",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f40:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only untranslatable fragments and punctuation.",
+      "line_id": 23593,
+      "source_hash": "31fa1422f310d6d9400c750b38f3536c040fdcc9fa3db5a68f05729ff943e644",
+      "source_evidence_sha256": "68de2da1454f15f69e5467700904224aee2cb3677c8527e9e9a2826fd4981987",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f41:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to interpret.",
+      "line_id": 23594,
+      "source_hash": "fd8bec90bdf9fe7a4b8fc699d2dd31c3eda8e2a98ef37449b15a767993845443",
+      "source_evidence_sha256": "b0b65349e7c65b10252916f13dce3cee62d70e3cc528032e1d20e08d67bfe136",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f42:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible. The visible forms are either incomplete or untranslatable, and the reconstruction is speculative.",
+      "line_id": 23595,
+      "source_hash": "5611beebf0cb8fec8212f56021ab74aff05de210f0ae9a83d47bf2a3d77cc4c6",
+      "source_evidence_sha256": "babb23ad8bfbd6f7ab66652ec7da8934d63ece02067cdc5d0894bd19559141a1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f42:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no defensible English translation possible for the surviving fragments.",
+      "line_id": 23596,
+      "source_hash": "3a2ce50bbb2e75a7d52c97baa5aa701767d81683a97160599545643236b0a305",
+      "source_evidence_sha256": "d6120fee787f7df84c77f92b1e53750b3eebbe417fcaf6b8f357b259330adace",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f43:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible for any recoverable lexical item.",
+      "line_id": 23597,
+      "source_hash": "66cf6bf73c083d97049c7efd5db861324037a8f08e3115a69de5ea80062413ce",
+      "source_evidence_sha256": "743f15f4b099e4504c4d194e455078481dc0a046949f8cc83c48b6665969913e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f44:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with high uncertainty, leaving no defensible basis for translation.",
+      "line_id": 23598,
+      "source_hash": "cd0b2a06e17000e14bd6b42985dd22d7babf4f07090bdac711f8f9882e0cb2ee",
+      "source_evidence_sha256": "952d1e86a5e0c47e5e40a5655c7b79b3523569c7f8eec8700dd40586098ed188",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f44:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and a reconstructed term 'cloth' with high uncertainty. No defensible English words survive.",
+      "line_id": 23599,
+      "source_hash": "e667493020acd5a93c85e95b748dca42106c157666ded8a816cc6f7cf792f9d8",
+      "source_evidence_sha256": "70a0404189385c5171575e11d1be6a6a7db2c79934b410fa918dba7e4361fdfa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f44:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ו#?, ׃) with no clear lexical or grammatical recoverable content. The reconstructed 'and' is speculative and lacks sufficient evidence for translation.",
+      "line_id": 23600,
+      "source_hash": "fd640f4254fe9c93549c18b08825189510a123bbe2700976a811c4d0b41eb5a5",
+      "source_evidence_sha256": "f89f71f2a7152034db7b6f58ed11e8a7dbf272b4b8249b5f1df3a73f757f69ad",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f45:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments of letters and symbols. The visible forms (ε, ] # ד#[, ε) do not provide sufficient information for translation.",
+      "line_id": 23601,
+      "source_hash": "9eaf4d2fe148c0eb8b0b8e07866dc0bf1cce3ce39e1b406070467736c01265f1",
+      "source_evidence_sha256": "1471e830e16bf72e7fc7394df6cecc57ded4323de74a2ed9be8f0ab8fe5cea6c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f45:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items surviving. The reconstructed portion is too fragmentary to translate confidently.",
+      "line_id": 23602,
+      "source_hash": "41d55b502b45a6acaea99bc426ffc6d03b3ea321e50a3048c418bccb1da6ceec",
+      "source_evidence_sha256": "e37e6839f8319ec3412aff0fed1074213b086accdb90a152c8f44132fa68a53d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f45:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable Greek and Hebrew fragments, with only a reconstructed preposition 'in' (ב) surviving. All other elements are either unknown or untranslatable.",
+      "line_id": 23603,
+      "source_hash": "3abf2086852567692cae6899580e355f28ce029be904e047b8bcdc81d53c24e8",
+      "source_evidence_sha256": "c91696f0b191c897fe1798c21cdb279817b16d76559d27b31891dc3dd793c0fd",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f46:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, leaving no defensible English words.",
+      "line_id": 23604,
+      "source_hash": "daf0f3b5b53e64f071145d3a55e75a45c60432ff5d34fee2cfce674508db8ff5",
+      "source_evidence_sha256": "aa23b1e5d7e7107ca7b638698e0020ba5d6caeae9d8f77ff6e1da1628d93dd4d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f47:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items surviving. The reconstructed form ]ר##י#?ם##[ is too fragmented to translate confidently. The other characters (ε) are untranslatable placeholders or damage indicators.",
+      "line_id": 23605,
+      "source_hash": "b74b611b7ea8a7c9a542906f56115edb173332064248bd65a5638910290322d8",
+      "source_evidence_sha256": "10399e19f5393e52d2e6c68b034c9426f482844f44186512b529596da62bd245",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f47:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ד##ה##[, ׃) with no clear lexical or grammatical meaning. The reconstructed portion is speculative and lacks sufficient evidence for translation. No defensible English words can be derived from the surviving material.",
+      "line_id": 23606,
+      "source_hash": "02fb10150e3bfda16cd8b62fcfb5214e15ddfe6ab114ebd1f6c884ab2fcc2bb4",
+      "source_evidence_sha256": "2e3069fe1b6568746ad2ded6837f9e1425841651aaa183f3817c1c1ed7ac062f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f48:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to translate independently.",
+      "line_id": 23607,
+      "source_hash": "53ea9b3ffe6dd63a51e19c04c7da1c972dc6c65133384c546dc9063855d0c575",
+      "source_evidence_sha256": "40f11a41420ea2044a0a5e5eac98e0eef7a242825bdbdd17c7db50c51905db23",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f48:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain reconstructions, with no defensible English words surviving.",
+      "line_id": 23608,
+      "source_hash": "11570f8b4b4a8a2ac1c7c3cf54b9830cfb125341901382d305b5580ebd64e638",
+      "source_evidence_sha256": "5ecbdc4780bf150482124a9f1f78a4668ef2ecd380b4a992b7c78515aada616e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f49:1": {
+      "en": "thousands",
+      "notes": "The transcription contains untranslatable characters (ε) and a damaged numeral (א ]לפים). The translation reflects the recoverable numeral 'thousands' but omits the untranslatable elements. The final punctuation mark (׃) is not translated as it has no clear English equivalent.",
+      "line_id": 23609,
+      "source_hash": "9bee5dc334787483467e5f3f5ac05bdd778ac03d4358aabc325825099c70c03a",
+      "source_evidence_sha256": "9159d5d5276ec9ad9f49528cf4236220d4ca7de45e39d8e9a250ed0b83d74099",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f4:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only Greek letters (ε) and damaged symbols (#). No recoverable lexical items survive for translation.",
+      "line_id": 23467,
+      "source_hash": "d715a87a045897960a3a7faf3c1e0f7d2afcdeddbf41963934f204f98759971f",
+      "source_evidence_sha256": "a3b233f9c01713abc82b6f557d7027fcd74e3335a846b1349a4151676fcb495a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f4:2": {
+      "en": "She was arranging the war",
+      "notes": "The verb 'arrange' is uncertain due to damage in the transcription. The noun 'war' is reconstructed and uncertain. Two untranslatable characters are omitted.",
+      "line_id": 23468,
+      "source_hash": "8d73571b689e6e19547aab6058ea561498f6b90908276061e7a05ad441ca1ab7",
+      "source_evidence_sha256": "d8eb6cef5dc51dc8f6a44c8c06057925a9edbbcfa673d26387e93511a8ef40ab",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f4:3": {
+      "en": "and war",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The word 'מִלְחָמָה' (war) is partially reconstructed and uncertain. The particles and punctuation marks are not translated independently due to their fragmentary nature.",
+      "line_id": 23469,
+      "source_hash": "06ab48e517398c9fe041bdb2bff886ac132bca9779bf52c3b079ada715902398",
+      "source_evidence_sha256": "fd19779909708a98d8d7c2214719e56d48dc693182cca2078367c147edce592b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f50:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain characters. No meaningful translation is possible.",
+      "line_id": 23610,
+      "source_hash": "7291557ffb0c4ba18113f6b287a470faad4d4dc7d168f78d114897e6abf9b269",
+      "source_evidence_sha256": "7c28003a3a07e80e70db364fb7c10ef35d0ccb3807a19a9ea68324e9bf68ffa8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f50:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek and Hebrew characters with no defensible lexical content. All visible forms are either unknown or reconstructed with high uncertainty, leaving no basis for translation.",
+      "line_id": 23611,
+      "source_hash": "da32a5d2cdb5c951c654fc3225ddabda2678dda5ed7df46288f08b6f88cf29a8",
+      "source_evidence_sha256": "526df924ba035a70ccf43d026d577d5b2118530b8f25d97a0de0c2a0b8cbf408",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f51:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items surviving. The visible forms include fragmented Hebrew letters and Greek characters, but no coherent words or phrases can be confidently reconstructed. The sole reconstructed element is highly uncertain and lacks sufficient context for translation.",
+      "line_id": 23612,
+      "source_hash": "461c8b1271e893f281d77322384f5cf0e072415b04d049b1cf4fd5bc491adc5c",
+      "source_evidence_sha256": "e447b27c48fb07bf2188d5b0b0d34f24c8d32d71075a49cfc9f1f9a61e612359",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f52:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only untranslatable fragments (ε] #  #ε).",
+      "line_id": 23613,
+      "source_hash": "2691dafe22348db6cd3b8ee0acd1961b5736564f04ab71b2d560c987d3c56da1",
+      "source_evidence_sha256": "e75e124f5b25fc3d2b0d08ba4d1db685a0d492afd9e584a31562953c5aba2e15",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f52:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]כ##י#?, ε) with no clear lexical or grammatical recoverable content. The reconstructed element is too fragmentary to translate. No defensible English words survive.",
+      "line_id": 23614,
+      "source_hash": "6178c4cbd33c25177de0ba032bb3ea2f3636a4769d9b50cb5757408d312ed11c",
+      "source_evidence_sha256": "376744c4a1ef1f1898423e4ffadd9547d2f6e7ff2ea3a9c66fe540af2cede868",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f52:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]א##[, ׃) with no clear lexical or grammatical meaning. The reconstructed element ]א##[ is speculative, and no context or phrase evidence supports a translation. The sole punctuation mark (׃) cannot be translated independently.",
+      "line_id": 23615,
+      "source_hash": "8338dcb43268eda1f12871d7bc2755bce144935ea986057a0a0d007ea46be29b",
+      "source_evidence_sha256": "7692692a7e32a33ce3b23ca0079752866c9afb3843f2831dc6d13148fdcc4de2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f53:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible lexical items surviving for translation.",
+      "line_id": 23616,
+      "source_hash": "30853d1f705446c02196390ec64cf7a89f49c524a3ac3f71b137a6f038b9c475",
+      "source_evidence_sha256": "f3e72da12835010bb730657a66d481c21e7d373f972fec643617991048241e6f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f54:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible. The visible forms are either incomplete or untranslatable, and the reconstruction is speculative.",
+      "line_id": 23617,
+      "source_hash": "0c055048a321d6ab788ef8a1aea59a28edd76c4984f83803321131e3c9acf8d7",
+      "source_evidence_sha256": "75c3f32ca83bb4d868df0315b2646c6a2731ea7fef8fad48c3aa944b279e7b9e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f55:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains fragmented and uncertain characters (ε, ת, ה) with no clear lexical or semantic content. No defensible English translation can be derived from the visible material.",
+      "line_id": 23618,
+      "source_hash": "f7e9407e997894408f1585cd9c19cf8f3fc238a768c7fddac401ce2166a32923",
+      "source_evidence_sha256": "f588533ad405a0dea93fc3515a96bb6b5754695b9a142294ca40d44693008e92",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f55:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two unidentifiable characters (ε) with no recoverable lexical content.",
+      "line_id": 23619,
+      "source_hash": "e676447eb2563dc3b164fbd1c91dd7a06fbec882627aad8dabf68e8e0604840b",
+      "source_evidence_sha256": "95a6582c7bbeb76bd25e648c89df7b2b6df64d0ad95a817539528c134419a994",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f55:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only damaged or untranslatable characters (ε,  #, ׃).",
+      "line_id": 23620,
+      "source_hash": "c1fa7d3691c779e70b16658193066f475fb0256c260ce39fa208c672c8cea303",
+      "source_evidence_sha256": "1625e45c80c10e03f2d4a7025a92bad8b743f144afc22c8b69a2de1db20530f5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f56:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain symbols.",
+      "line_id": 23621,
+      "source_hash": "9e1ed0917e81e08a1312451e805c32a5076cb7dc227a33e68c8829fe5544891b",
+      "source_evidence_sha256": "07fa735e8231531226e9d0e46824c8e0b69b5d6debb8a04e77b2e5e60c68ee9a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f56:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and reconstructions with no clear meaning.",
+      "line_id": 23622,
+      "source_hash": "97507a6a848c8c13894f7819a20bce63071716e08e3fc79f214d835fe5cf2db1",
+      "source_evidence_sha256": "3b20571239eb5486f5a16e9068db164832cb2164c97df6a8e17b269fb59af477",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f56:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, with no defensible English words surviving.",
+      "line_id": 23623,
+      "source_hash": "5a064e56a319fafee3a26c24210f9d1ffebc1d9f78a3d2b9badbb93312c334f2",
+      "source_evidence_sha256": "06096c258cde026b9c4b49666d66d29e802a3014254abe3155a9a1da8293d2e0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f57:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23624,
+      "source_hash": "c9e12930b34b71353b01c6da1a4c2db5c12ef92f25fcd96b1a5ea3cd2f073381",
+      "source_evidence_sha256": "8ca253c223ead73640f6e0148bc6b81f0373d4076e2ea0b0ec4363fc19547e9a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f57:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ], #, ש[) with no recoverable lexical content. The relative particle (ש[) is incomplete and lacks context for translation.",
+      "line_id": 23625,
+      "source_hash": "a2da27fbeebcac1947ab5768ac185d261fccf6eed4680f0d149a284b4d60dab0",
+      "source_evidence_sha256": "0c2b9f36eaca13cb2e7d7785704b4f988389a2336372b412ca1d3ffd49c5af7b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f57:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain characters, with no recoverable lexical items that can be confidently rendered into English.",
+      "line_id": 23626,
+      "source_hash": "90e62e6706177af53ec9388fd5b84890d4ab3d3a3e12b39ac140fd222a7d055c",
+      "source_evidence_sha256": "230c64c102b1e157577f5a2f86be99c6ffe445cd84c0545b298288e6e3d2c448",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f57:4": {
+      "en": "the ten thousand",
+      "notes": "Uncertain reconstruction and unrecoverable characters present.",
+      "line_id": 23627,
+      "source_hash": "de14d033566742355f935d9d7f8c27ee79caf9bb0ef6667af2b42d9dec372e1b",
+      "source_evidence_sha256": "852a1fba11f4c7683f8e47db89b60bc474f9905115e02d43d9593ffb87231da2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f57:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only damaged or untranslatable characters (ε, #, ׃).",
+      "line_id": 23628,
+      "source_hash": "4cc9c683c16f756a22e1d38b5eeff01554627648bb6f38697b4529b93114c837",
+      "source_evidence_sha256": "d087668ad4600ba97d7d9c695d304d3f7c3b29bccde63020acf25c8a90c24702",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23629,
+      "source_hash": "3c4d991f953ebbcee78534dc7267c9273243ff57fd9b778c996b39a3d85608ed",
+      "source_evidence_sha256": "7e0a46ddbf19ea351651b38e6379b165e2d92c50bd41c1713b5dbe6b37f51a54",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23630,
+      "source_hash": "b3d47642b679d28f2ff38ffb6cf135c02a3cdf1e630b304ea85bf4978021d1de",
+      "source_evidence_sha256": "7f6e24df1b4b0ef48605361d560d33f69e63ad1e1e35a0bf2a528ece24eac213",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or reconstructed with high uncertainty.",
+      "line_id": 23631,
+      "source_hash": "8da3c4ded56cf97e891e1e338593ef4e0e24b4598cc8b5f71c93481b96bb5452",
+      "source_evidence_sha256": "93402d42e37d2b177c79fb896b60e50701c7d7780161973e9299f8f5ec13fa61",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two untranslatable Greek letters (epsilon) with no identifiable lexical or semantic content in Hebrew. No recoverable words or meaningful fragments survive.",
+      "line_id": 23632,
+      "source_hash": "6c62ca52248fb9873c884ad6ec0a504a6ceaa1fff7ad03c705646705cf928b29",
+      "source_evidence_sha256": "836b237ac5aabd35de4d6742753f38b36fc51a72666fdb81b5564fa4402d7652",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:5": {
+      "en": "and clarions",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The word 'חצו' is reconstructed as 'חֲצֹצְרָה' (clarion), but its integrity is uncertain. The particles 'ε' and 'ו?' are partially recoverable, with 'ו?' translated as 'and' based on its lexical gloss. The remaining elements are too damaged to translate confidently.",
+      "line_id": 23633,
+      "source_hash": "8a165fa139d901d9cc4afa9dfff17f401d187247de4b4f827a17ae8500833931",
+      "source_evidence_sha256": "93dfb7d10cf962cf41b5d4f351e50b434a06988051772fab02c8896986a0c7aa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or reconstructed with high uncertainty.",
+      "line_id": 23634,
+      "source_hash": "03a0208e24c8382b5fd8a53928dce8769f9fb946e065a17e44687d62e1514606",
+      "source_evidence_sha256": "7b3aac0f2595c11decd38050011d00557e63c00993eac79e2a922c19b7b426e4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:7": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with high uncertainty, leaving no defensible basis for translation.",
+      "line_id": 23635,
+      "source_hash": "b6782403aedbe69e512412b0846c76b95d0e1188d6a9173c6eb3fc6696e47025",
+      "source_evidence_sha256": "9e10167dc05379b21521511767c704ad134259dc5800fd3bd170207b0c35ab2a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:8": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two untranslatable Greek letters (epsilon) with no recoverable Hebrew or Aramaic content. No lexical or contextual evidence supports a defensible translation.",
+      "line_id": 23636,
+      "source_hash": "b18b193fd75b708e40b096ee4e98266d13018fc45cd41a9cbfad3f566707d3cc",
+      "source_evidence_sha256": "f41dbbf47c229df4b40846ab43962ce9e1db64986b1d489bbaba73d4220da7ad",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f58:9": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only untranslatable fragments and punctuation.",
+      "line_id": 23637,
+      "source_hash": "fbc9b3bd014049fe5ee34a6c14659191237cf221ddaccced6eb5d6bcdd49b579",
+      "source_evidence_sha256": "3153cf69300e28b7bf8f7584608f85aa887a36f94ec9244edd59de12ba2c0ed6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f59:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ] #  #  #, ר[, ε, ׃) with no clear lexical or grammatical meaning. The only reconstructed element (ר[) is incomplete and lacks context. No defensible English words can be derived from the available evidence.",
+      "line_id": 23638,
+      "source_hash": "68906ec53f7cddb75ad8c0721d6a625a20220e782e703ff5a4e72d55f1c81006",
+      "source_evidence_sha256": "134ea235c0e42053bcb434bf08f5dadbdcde3d90ff0a48884787dc67ab8f4a05",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:1": {
+      "en": "The war of six years will be arranged, they arrange it",
+      "notes": "Uncertain reconstruction of damaged text at positions 6 and 7. The phrase 'six years' is supported by repeated phrase evidence.",
+      "line_id": 23470,
+      "source_hash": "0b58db30f00b89260d0f0bd23c959ab90860d22a12fd9b4a55f0e500b6e9df62",
+      "source_evidence_sha256": "37676def7ab5cad09edb7ff26985c33456e1df6093d959160e31467dd3f9fa6c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:2": {
+      "en": "And the war of the divisions in nine and twenty",
+      "notes": "Uncertainty in transcription and reconstruction of several words, including the final 'ε' and the damaged 'מחלקו ]ת##', 'ב##', 'תשע##', 'ו#?', and 'ע##[ שרים'.",
+      "line_id": 23471,
+      "source_hash": "425d405ed37d585369ed9a187b6ee4ec2b370d4a6029213c8d9741ed5c264e1a",
+      "source_evidence_sha256": "4015e22d2f02e1d818c66ee019ce829db2c9868841c9fc6a73b1d9722a132626",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:3": {
+      "en": "They will fight in Aram Naharaim and in the second",
+      "notes": "Uncertain transcription and reconstruction in multiple words. The verb 'fight' is inferred from the lemma 'לחם_1' with uncertain morphology. The preposition 'in' is repeated with uncertain transcription. The noun 'Aram' is uncertain. The noun 'Naharaim' is reconstructed. The numeral 'second' is uncertain.",
+      "line_id": 23472,
+      "source_hash": "e147a8aad94d82223653557f95c54a839277b6b8cdecec41f6409e4cf305f023",
+      "source_evidence_sha256": "8d18fb4cb948665f8ed77b5d4c4117dabfebc617a9fabc2992ca04acb9f82bb6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:4": {
+      "en": "in Uz",
+      "notes": "The transcription is heavily damaged, with uncertain readings. The particle 'בְּ' (in) is partially preserved, and 'עוּץ' (Uz) is partially legible but uncertain. The initial character 'ε' is untranslatable and omitted.",
+      "line_id": 23473,
+      "source_hash": "1d040f0807ce5a51d395860fc778955f62205e50f4b6858edb0d3fb37fe64db5",
+      "source_evidence_sha256": "08f379ffd83458ed8d32e00509b9c061c88829b90fca52fa80c946b7e0605ddd",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:5": {
+      "en": "and in the fifth",
+      "notes": "The transcription contains uncertain and unrecoverable characters, including an unknown prefix and damaged suffix. The word 'חמי ]ש##י#?ת##' is identified as 'fifth' based on its lemma, but the suffix is uncertain. The prefix 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 23474,
+      "source_hash": "851831953aba8866feae14b0d1a4a7e2cbaff5ab17efc1d2308ec70c2f9b61c5",
+      "source_evidence_sha256": "6f269057b3e1432e2e2ef5fa873c359046f531482d3582dd0e221ac4c68bfac5",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f5_6:6": {
+      "en": "they will fight in all",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The phrase 'of bread' from repeated evidence is not supported by visible tokens. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 23475,
+      "source_hash": "5f5dfd557ffd9135507225902a495635e925a650f32469edf34e1add61b0fa2a",
+      "source_evidence_sha256": "c81d71a803992c6c4cb6244368c3e9399a53f0de0b8a9d95e9fa03d6238156a7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f60:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment with uncertain meaning. No defensible English words survive.",
+      "line_id": 23639,
+      "source_hash": "0663483a49dd9735d53fa1219d51083c54bb007a31c862c90febd35dfadd263f",
+      "source_evidence_sha256": "9fc40499e1675b77109f9b34ce361d28fb65da5fe9ba632726cb0d2ab11f46b6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f60:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain reconstructions, with no defensible English words surviving.",
+      "line_id": 23640,
+      "source_hash": "567068c56825843b2ca2493ab05d7baf1f2c250b2342e74726a55d8a5d980bcb",
+      "source_evidence_sha256": "fe5ddfa70b270a345ed88e088e4dd98cc3259d25e7928ab09b49ac4434655500",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f61:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible. The visible forms include Greek and Hebrew letters that cannot be independently translated or reconstructed into meaningful words.",
+      "line_id": 23641,
+      "source_hash": "940481380dc0e9df924ec056b88caf011a7c8620bb906d69013fe857fa6cd760",
+      "source_evidence_sha256": "b135be6702270e8c5ef95c2a6cbfa46c171669a6f8fdacf10e6ed1a2b3fc08c9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f62:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two unidentifiable Greek letters (epsilon) with no corresponding Hebrew or Aramaic lexical items. No defensible translation is possible.",
+      "line_id": 23642,
+      "source_hash": "1c5412b562907526505e5a7de06717984511af1bc922a38e7da12470d254df11",
+      "source_evidence_sha256": "0db5b9dc64cae111517de7d3a2c9ff2b6c8e2e8d7c8b8c823d90f1c3d3b78cd2",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f62:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]א##[, ׃) with no clear lexical or grammatical meaning. The reconstructed element ]א##[ is speculative, and no context or phrase evidence supports a translation. The sole punctuation mark (׃) cannot be translated independently.",
+      "line_id": 23643,
+      "source_hash": "3a4dbb84bf02c24970303b7ccff339ad0771459ff1556596e22e0dd97b352178",
+      "source_evidence_sha256": "933f494e7b46f261a001911bcbc0f33f95f448a3a573a6e980bec0fac89c6973",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f63:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments of letters and symbols. The visible forms (ε, ] # ב#[) do not provide sufficient evidence for translation. The reconstructed element (ב#) is highly uncertain and lacks context for meaningful interpretation.",
+      "line_id": 23644,
+      "source_hash": "1517fd8c5d094fd7364ab377d6914e396a2cc976635bd041172dfd29203b1576",
+      "source_evidence_sha256": "5a46f6d29353b263dfbc2d27e0eeff4c53b0f1bd6afb34244adc59bfd082a482",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f63:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and damaged fragments with no clear lexical meaning. No defensible English words survive.",
+      "line_id": 23645,
+      "source_hash": "ca5148aeace8696a655ba13bfba025b75638b83db9e72fb766ff6cdf2921d3dc",
+      "source_evidence_sha256": "82be3453c6bc24ea31eabce60a09ae126f4603e4d6198b25b32283769d121c16",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f64:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23646,
+      "source_hash": "a1618f9d9f886c33224926923d4c4f4fe468186b6851fbb05d40b3e98bf185ad",
+      "source_evidence_sha256": "de62d916af59f06633bb3b69ef0c17d86cff7b280f8ef03bd5975cc7a88538a3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f64:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ], #, ד, ׃) with no recoverable lexical content. No defensible English words survive.",
+      "line_id": 23647,
+      "source_hash": "6f9772c12d430711740ac3937104c8db4cb51e564e4a4415d062054777fdd983",
+      "source_evidence_sha256": "2bc7fa3193f343d8a91d832a0dbc4465ceeb030d2e71211faf6508df00fae932",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f65:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable characters (ε, #, brackets) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23648,
+      "source_hash": "36dfd4cfd49d5a342173ba6ba35cb4bf56c6f618bd7c8a87151e1b8c80e86681",
+      "source_evidence_sha256": "6c944d39c38ea7899f4239700b43ee3f8f35b237a3c29f38f0622f1ec7de175f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f65:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions. The visible characters (ε, ל##[, ׃) do not form translatable lexical units. The 'to' gloss for ל##[ is speculative and lacks supporting evidence.",
+      "line_id": 23649,
+      "source_hash": "ab9aa2a37e9d7de4579fbb4d83d85d5337896ebdb7120a74b71f5f831ec13564",
+      "source_evidence_sha256": "5bf6903ac7641e9f1a154aa981698c88bcb24234547a3322ed9c9cdcc3c46748",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f66:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and uncertain characters, with no recoverable lexical items.",
+      "line_id": 23650,
+      "source_hash": "cc1bc02d3a3e942d52cc7328a3eebf635d1c04998f5d6cab60ba362bb1a981b5",
+      "source_evidence_sha256": "35c7e938652d715514888e773a01ac77df9e7870d212a96d58405d70588b8514",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f68:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment with no clear meaning. No defensible English words survive.",
+      "line_id": 23651,
+      "source_hash": "7bf28eb35ea48eead0984334dd89ec5edb00071da4d64253d936a9c135bebc63",
+      "source_evidence_sha256": "c5be0c65bf3899914f75afd10e62975706caad2d3385f27dfcb8d3bd1b250be5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f68:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, leaving no defensible English words.",
+      "line_id": 23652,
+      "source_hash": "c8e8f750e23fb865612b3a6add64cde571957c411ffb6e5700011e1e26ef7a8c",
+      "source_evidence_sha256": "9b64e93c7c08f53f26eb68d60bac4b03c0a62a6eed12a26b4f0b2c7df1a5e411",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f69:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23653,
+      "source_hash": "4a1c0ea4e3c21332b791de0142bf00da0a891da1c0ad4e9056bf812a2ddb64e3",
+      "source_evidence_sha256": "1199857f1befaf4a9e9b3cabbf6e1320beab9681d9ef0e5b45e5721bcaf925e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f70:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23654,
+      "source_hash": "fc62cb005b41bcb8743194bc9f6dfdf4c99bf6a660fc01177c76f752b894fd53",
+      "source_evidence_sha256": "b55ebedee2bd7df55bef09dbd794683aa52700e3a4fafe85724d5e98a91b07e8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f70:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and untranslatable fragments, including Greek and Hebrew characters that cannot be independently translated. No defensible English words survive.",
+      "line_id": 23655,
+      "source_hash": "7a815a9af3c9653b9d69cdae9d37741f9b5a7272141c65d615db926696dd4b06",
+      "source_evidence_sha256": "8c6c55478fd9d840cc8de1ec9d58178e8cfb7d5a97c2b767ece87fe56951cea1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f71:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23656,
+      "source_hash": "876cbab9ff8343b4f08eb2232f287018182700ac936f93c136619255743c0334",
+      "source_evidence_sha256": "26f80bba5770c895b94ce29167f57b6b009e9fe3f0451fa2cc547821a8222443",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f72:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items surviving. The reconstructed form ]ר##ו#?[ is too fragmentary to translate confidently, and other elements (ε, ׃) offer no recoverable meaning.",
+      "line_id": 23657,
+      "source_hash": "6385059ef6891a20ccddafe0c73067b6a2701a1eb40f1530ab4ba0fb887690be",
+      "source_evidence_sha256": "9c0228c9b9ba2fc8f486b97f20da943278df66f2694144f051231101407fe4b3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f73:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain characters. The visible forms (ε, ר##, ׃) do not provide sufficient evidence for translation.",
+      "line_id": 23658,
+      "source_hash": "9e0a3771d482472bf1d542c321683f07be25f81dccb82a72f230513ac9fcbe9c",
+      "source_evidence_sha256": "9382b181ce731e2b6c2c17239c617b4c5d10c56b5993c1abd105fcacdf5388db",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f74:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ב##ג#?ו#? # [ε) with no clear lexical or grammatical meaning. The reconstructed and uncertain elements do not provide sufficient basis for translation. No defensible English words survive.",
+      "line_id": 23659,
+      "source_hash": "b6f1e56def928acc3d56fbea0021df0b6e2ea88123debcc95912da2a859f379a",
+      "source_evidence_sha256": "7aaba4b09fb9c00fd0e1fe551d104b2a40861a2c28ad27c6abce0cecddc3d38d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f74:2": {
+      "en": "to the Levites",
+      "notes": "Translation relies on repeated phrase evidence for 'the Levites' despite uncertainty in individual word glosses. The transcription is fragmentary, and some characters are untranslatable independently.",
+      "line_id": 23660,
+      "source_hash": "2f150284df07a973b45e91693e9634af239269e6d9385a694c988ffab91cafa7",
+      "source_evidence_sha256": "cefcd30ecb5087ac8487ba1c93596b0c1ec704d53e3a65c808642be723c90302",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f76:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23661,
+      "source_hash": "088d11c1127678b7ea4ffc1b18c817f94ba823608c174340dcb60c6e2e601d71",
+      "source_evidence_sha256": "ec21c1d1240237c0a81a06635fba1719d2d571bd03f2f97b035560c13f1ce4a0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f76:2": {
+      "en": "world",
+      "notes": "The transcription contains untranslatable characters (ε) and a punctuation mark (׃) that are omitted from the translation. The recoverable word 'תבל' is translated as 'world'.",
+      "line_id": 23662,
+      "source_hash": "3032d9d1b09df3cff40507be12570c0a72127ef8b67ecfd9342a2ae42b1f93cc",
+      "source_evidence_sha256": "6a3a6fe3e4deeb8f9fc69046eaceb8692c27fcd2a302157f2c6aba72b77f6287",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f77:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable characters (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23663,
+      "source_hash": "c5f55caabb62ca010ec6f20218a7a08601505c2a5fae4313072228c2e91f1ef8",
+      "source_evidence_sha256": "69d7b60ba5223560c93e4fa0cc30a78de7d0ac0d4631f12e83d75c30be25a705",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f77:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23664,
+      "source_hash": "7cdfc530dccd14d9cae0265a467e28711f08917a8d42a86dcc1a8f64dde70a14",
+      "source_evidence_sha256": "846754ca10bf18322d26c8eeeb9c0ae9c5a951cbeba89ffe4ea3b8e85ef30c8d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f78:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to interpret.",
+      "line_id": 23665,
+      "source_hash": "f6aa3a3aaf31c8993d18d64aa74366eb3a36cf19682080ed9f2cd1e0da329226",
+      "source_evidence_sha256": "86f193357206c2f4e7136ac4833c077527ab575e8f08b17e05f523d07f1360d7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f79:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23666,
+      "source_hash": "8ed204fb46e968e7ffd2aa093e28675300fd87fd0bb431244ea56f42d2e32fdd",
+      "source_evidence_sha256": "5f310eecfde4e61fcdd0012aa9af0369546e7f1e389b8e438f5e7e9edb154d4d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f79:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic lexical material, only untranslatable fragments and punctuation.",
+      "line_id": 23667,
+      "source_hash": "80d23406ef8e25c02c112a09e66aacef8c907629f9597e6ee9f26c6787452a3e",
+      "source_evidence_sha256": "aa5ed85d830e9803d104bb2454026c0825485b0132a82744d30e22a7c05da96a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f7:1": {
+      "en": "A censer of incense to the pleasure of God",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged characters and incomplete words. The translation reflects recoverable lexical items, but the exact phrasing and relationships are uncertain due to the fragmentary nature of the text.",
+      "line_id": 23476,
+      "source_hash": "2a9755dc32ed5cd2e748f9f011cc0949d29bc7e63cbcfac45bcc31ee2ed6d262",
+      "source_evidence_sha256": "dbb13b1cf36a4cfa1773601af7d0118318a9eac0fd40d5d30e35918334eddecb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f7:2": {
+      "en": "In the table of weight, all these",
+      "notes": "The transcription contains uncertain and reconstructed elements, including the lemma 'כָּבֹוד' (weight) and the particle 'אֵת_1'. The phrase 'all these' is supported by repeated phrase evidence. The initial 'ε' and final 'ε' are untranslatable and omitted.",
+      "line_id": 23477,
+      "source_hash": "0748963faaee7f1b09eb9a0648818eab62eaaf246f871b756cd17f28f6db3eb1",
+      "source_evidence_sha256": "4fb0344c8ad0b38ccab9c39bb89dd0644c48f9f2b59c9decb6385bdfd280f1b8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f7:3": {
+      "en": "the year of the remission and in three and thirty",
+      "notes": "Uncertain reconstruction of 'remitting' and 'and'; damaged characters and punctuation omitted.",
+      "line_id": 23478,
+      "source_hash": "7363ef420749d9f744ef72862f6c7a23ce7d944d12057b621ff68c0b644259dc",
+      "source_evidence_sha256": "866de711c08d19df43ba64d0bed82a2dc83c417128f60a33cd6e7dd6858dfe3c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f7:4": {
+      "en": "They were men the name",
+      "notes": "Translation is highly uncertain due to extensive damage and reconstruction. The phrase 'he was a man' is a repeated pattern but not directly supported here. The final 'name' is certain but its relationship to prior words is unclear.",
+      "line_id": 23479,
+      "source_hash": "d752f8ea95246f800ca5a73545db39534b9be90949aea0c1842d8b19b460a769",
+      "source_evidence_sha256": "1befa4f87ffd855005850f8f1c8c94f0912133511f5314484d9d054e6df3dcbd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f80:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions. The visible characters (ε, ו, ׃) do not form translatable lexical units. The reconstructed 'and' is speculative and lacks sufficient evidence for inclusion.",
+      "line_id": 23668,
+      "source_hash": "e5da5488e7fcffa307974ee3159e4367e938fa342047be6b7ccb8ba44f234747",
+      "source_evidence_sha256": "2da71191a9fc35b39601b6bb740f180e82a7d123e01024e9ffc60079b51dc969",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f81:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23669,
+      "source_hash": "63d96e4f938d190bf7eae25823858afe80a9d470ed17b668d4825d8bf9b58052",
+      "source_evidence_sha256": "268033b61f867a03cd80ac07f3a59f3006b35f949e7788f7687a6f6dd37b0434",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f81:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and damaged fragments with no recoverable lexical items. No defensible English words survive.",
+      "line_id": 23670,
+      "source_hash": "c7faa39f6d2b7912d5bd69226e924f91d130b97e4f25d381d95255c6a8c3e251",
+      "source_evidence_sha256": "0278bd85ef8942aa91ce1d0a7eaf68002ac9a4218ac05a02c257eac6483d78e2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f81:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible. The visible forms are fragmented and lack sufficient context for meaningful interpretation.",
+      "line_id": 23671,
+      "source_hash": "420cae81c5a77e58ae9b5c33a674c530407db74a5d75913f92ac0f4805287198",
+      "source_evidence_sha256": "a636b796b90599d656820fb9472caa660353f8ec178b1e1a39317d710f93743d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f82:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23672,
+      "source_hash": "e06dfa51f8c1f12adef3b666841646547e8d155d0afc47c2a2f1be346b1ab264",
+      "source_evidence_sha256": "f596c58f2dee42053a2e22513d641b4529ad144fecb14d07cab5e45e7a2fd68a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f82:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ש## # [, ε, ׃) with no clear lexical or grammatical meaning. The only recoverable element is a possible relative particle (<relative>), but it lacks context for translation. All other elements are either unknown or too damaged to interpret.",
+      "line_id": 23673,
+      "source_hash": "2636cb2782f1dc89a95c1c51c95f654a724704c7a776001f338551ebd5baff95",
+      "source_evidence_sha256": "3516ff4203aa311e1869f5944ef2ba15a9a68fb3c51844c3ba3ffa6a57fb5824",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f83:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible characters are either untranslatable or too damaged to interpret.",
+      "line_id": 23674,
+      "source_hash": "6ea9ece61940d84fbdd334d877c6f27e7958f24b745ae6daf72f59d188b359c5",
+      "source_evidence_sha256": "cc7576d6a87ebf5a6711c7db5248a16f2b18b6fbded6ac418b88f8ac7ee8cf83",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f83:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ח##מ #  # [, ε, ׃) with no clear lexical or grammatical meaning. The reconstructed and uncertain elements provide insufficient basis for translation. No defensible English words can be derived from the visible material.",
+      "line_id": 23675,
+      "source_hash": "27ec8eaa3cb82f7334ad2fe0ee309974c74c6ef79a764272459b863174c3ea3a",
+      "source_evidence_sha256": "913cd6255aef6b1fc485bff821e8377b72d7b13bf45f7e3483c65648c493363e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f84:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no defensible English translation possible for the surviving fragments.",
+      "line_id": 23676,
+      "source_hash": "dbe2fbc6054288ae7c84ce8eb0a7588cd85c9772a47b409dd43348c4c96edbf6",
+      "source_evidence_sha256": "e6e7df196ac0801c2aeeb9196d81da2e8361d984de6a7838433dc29d1be02952",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f85:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters (ε, ]ד##ש[, ׃) with no clear lexical or semantic recoverable content. The reconstructed element ]ד##ש[ is too fragmentary to translate. No defensible English words can be derived from the visible forms.",
+      "line_id": 23677,
+      "source_hash": "bf371a727c0506fdd680d8d74af9709b9d7e3b2dcf313ec9e57809b754ea3b0c",
+      "source_evidence_sha256": "dda889b7449f43adab5952b726e28729453064cc927339f11224100e921b9447",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f86:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either untranslatable or reconstructed with high uncertainty.",
+      "line_id": 23678,
+      "source_hash": "0885788c3724178a410b75bf56074ad431f92237836225a468b1e67b5fdad31d",
+      "source_evidence_sha256": "76ee2b5a3a8b26babb5eb4c12072f7da63a7e398bedc595b185c2eac687959d0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f87:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 23679,
+      "source_hash": "376dd7c365e28cfc73e8efd3446a0804647a9446dad072b90b66a83aba6f3241",
+      "source_evidence_sha256": "e3d1ebb9048c5a24860efdedcf13396a44c3db43701977dd61aaeb0499e0ba37",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f88:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only untranslatable fragments (ε] #ε).",
+      "line_id": 23680,
+      "source_hash": "c2cf4113a5e9fffc92857414c3232583254ee2f16bb59e88bad628e170745173",
+      "source_evidence_sha256": "57294e874a75def06b4c212f18c67f69f0100e91f939f4331790ad84a11ebd12",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f88:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items or semantic constraints to support a translation. The visible forms are either incomplete or unidentifiable, leaving no defensible English words to recover.",
+      "line_id": 23681,
+      "source_hash": "da404ec8772dab3abd85e64b685a257bed971d1f28d2c9c583122095e6d0010b",
+      "source_evidence_sha256": "0bae2d5e9f2e9fecceb145dc503f1671e15b189eb79c27fed515e1c80f187105",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f89:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain reconstructions, leaving no defensible English words.",
+      "line_id": 23682,
+      "source_hash": "87a352c8d3e6759108d4e620f01b329356afc5d1cc11a8035afe82a9e5a6c0a9",
+      "source_evidence_sha256": "f22627b0b5a9608d01d90941dec7c086d87074710cf7e2a1f96c0a545f8409f0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions.",
+      "line_id": 23480,
+      "source_hash": "a5e73109104f2d02685c89c8a6404ac2eff79f5df565d8d457b4019360ac5a8e",
+      "source_evidence_sha256": "fe017d0fb0c8ed784b3dedba8dbb8c9fe200b29c237de07897d314a091c4b46f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no defensible English translation possible for the visible lexical items.",
+      "line_id": 23481,
+      "source_hash": "d15fa4fd74cb24a21651f617d3ee25adb3ebea89913b2cd178535ec8a9ccc3ea",
+      "source_evidence_sha256": "e73bbec48ad660545fdcc221b38fee39f45c930d8c2f0ea7731269687ffb214d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:3": {
+      "en": "they write",
+      "notes": "The transcription is heavily damaged, with only the verb 'write' (כתב) in the third-person masculine plural imperfect form recoverable. The surrounding characters (ε, ]כ##תובות[ε, ת[) are either untranslatable or too fragmentary to provide context. The translation conservatively retains only the verifiable verb form.",
+      "line_id": 23482,
+      "source_hash": "7f2927b159d55773c80003d78c94d8858d3081b25991108c4772084313184efc",
+      "source_evidence_sha256": "b22b4ef520876efabea1222fe7aedc32ce4da26003a1904b68f57bad587448fe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two unidentifiable characters (ε) with no recoverable lexical content.",
+      "line_id": 23483,
+      "source_hash": "b0d4db62983cad6773d0a87e846e3e1f3e5ff4738eea6513e44843e390593575",
+      "source_evidence_sha256": "8866cf05d40578e9ffe32e69cc735963e8cdcc5efba702dde3b33d3a51bc9c4e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:5": {
+      "en": "the order of the war and clarions of their convocation",
+      "notes": "Uncertain reconstruction of 'war' (מלח ]מ##ה). Untranslated source character 'ε' at positions 1 and 8.",
+      "line_id": 23484,
+      "source_hash": "09c6cb4cc805545451d52cbdb4abc350b57dede641825821bd68d0f6729e3895",
+      "source_evidence_sha256": "fcb3aa4ab3a861691fa3ba1361bdf1403abfb5dbe09cc1baec176d0ef963c367",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:6": {
+      "en": "and clarions and the shouting of the pierced",
+      "notes": "Uncertain reconstruction of 'clarions'; untranslatable characters omitted.",
+      "line_id": 23485,
+      "source_hash": "5fdc60f79aa15ca62d697c2fc61f38c4f5ac8d39999c0f24af9b8a3b8975f688",
+      "source_evidence_sha256": "9702c5bc2ff81c3e400055ef4c418deed612c65120baa93ad1a830bd4bd17276",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:7": {
+      "en": "in the hurting of guilt an enemy",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed word (ר ]ש##עת#[ = 'guilt') with uncertainty. The phrase is fragmentary, and the exact relationship between 'hurting of guilt' and 'an enemy' is unclear.",
+      "line_id": 23486,
+      "source_hash": "4534b0676957083b4027ceb7bea29e1d7811b07ce19bb324ea734f7d63dc589e",
+      "source_evidence_sha256": "a628d9d65f593af4e8cb579d8cdbbb5b0db79203995ff3fd532793f409b6d399",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:8": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two untranslatable Greek letters (epsilon) with no identifiable lexical or semantic content in Hebrew.",
+      "line_id": 23487,
+      "source_hash": "dfe2b1a18c7c7b10a7e68729972d355332f3cae339fce9363d539317bc9298c4",
+      "source_evidence_sha256": "6028ef9d20f2f2527ea288ea91795d0cbb593e837c9ebc55836567d0f1d050f9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f8:9": {
+      "en": "they write his called out to god",
+      "notes": "Uncertain reconstruction and gloss for 'קרו#?['. Phrase evidence suggests 'called out to' but is not definitive. Two unrecoverable characters and one untranslatable punctuation mark omitted.",
+      "line_id": 23488,
+      "source_hash": "0977fe38bb5b71ed74e58442bc36bc3c98cd48fd75cb83a3a9db6ebd68f20692",
+      "source_evidence_sha256": "d9ba2d8bb829b12f52c1aa8802b3226c6c605a4bafe27c88aded7fbcc92de52f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f90:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty.",
+      "line_id": 23683,
+      "source_hash": "5e0f484651480d8fba62eec1f1397b944eaecc2f8a26f7e437744c10746248d2",
+      "source_evidence_sha256": "779531eb0b2f281fa9be3519caff1fe5cb7e5c5c52a9e14b414558a4aabee4a7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f90:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no defensible English translation possible for the surviving fragments.",
+      "line_id": 23684,
+      "source_hash": "9e27db97892f35550c3fbb7da190600ac5790baa1904bc8d10887f5b14a692e4",
+      "source_evidence_sha256": "c82dc9f8ab8e087ca6599447097e2efa4fa48269c42e99c57391645b0a08cd23",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f91:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical items surviving. The only potential word fragment, ']נ#?י#?', is too uncertain to translate confidently. All other elements are either unknown or untranslatable.",
+      "line_id": 23685,
+      "source_hash": "c1e4d2e74f1e6b982e38d8f06a7857750e828c51f5cd6755ddef465eea4093b1",
+      "source_evidence_sha256": "752ec0b67e1d03bbcdabff97a617b92cb736a07ff6a30d10f5c884d5162e526a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f92:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and reconstructions with no defensible English equivalents.",
+      "line_id": 23686,
+      "source_hash": "a005e866bbf992673d3f21425192fdd8ec4751bd28e2c9e322e792c478d31f42",
+      "source_evidence_sha256": "33e2a449870df7298328e9e179e0fa2b62026cfebf996eeb6ea05ecda617f249",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f95:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain characters. The visible forms (ε, ] # ד##, ε, ׃) do not provide sufficient evidence for translation.",
+      "line_id": 23687,
+      "source_hash": "3e55d3984368c7a7ee0e7485ecf0a51eb38218f5a979ca9fa2ac566695be44b8",
+      "source_evidence_sha256": "4d27f6142c67fa89e922a627cc90f291577c879c4a50714fbbd176517bedb80a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f96:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and fragments with no clear lexical or grammatical meaning. No defensible English words can be derived from the provided evidence.",
+      "line_id": 23688,
+      "source_hash": "41c8191360889afcdf0d73fe34253f0397e5de516bf8b9b0cc2447731e284f80",
+      "source_evidence_sha256": "644c748773ab36a0ef7b0b723cfebfdc2d703d20e2f784a31621e6bae30b70a3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f96:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments, including Greek and Hebrew characters that cannot be independently translated. The reconstructed and uncertain elements do not provide sufficient context for a defensible English translation.",
+      "line_id": 23689,
+      "source_hash": "a81e159659b302fa62c659d19b5dab9526eda5735d5268a85f56ceadfed454d7",
+      "source_evidence_sha256": "046cecf2fd9c950e5725194bebfabf936e88b27b44820d1b0bf340201f2bd188",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f97:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23690,
+      "source_hash": "bded47afda0da28bc81dd760c7b2b693b18e37e827126bdd150bde6e8bcac53d",
+      "source_evidence_sha256": "0ef3e09d0dc382c7ec00dbeb6e991f4cafd3bae5e7a33c78cb9e097a71bace13",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f97:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either incomplete, reconstructed, or lack trusted glosses.",
+      "line_id": 23691,
+      "source_hash": "81050280e18780aea1c90c592e0dde86bbb4e84c53379859c532024ee3c7c201",
+      "source_evidence_sha256": "2c40698688bf61c8e8e812268d8876d250941521ae6e199277f267775ee41432",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f97:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either incomplete or lack sufficient context for meaningful translation.",
+      "line_id": 23692,
+      "source_hash": "b2857ae77390feba3c4b8acecaef13d181d7a83d80ba9cd4bc30847559b277a2",
+      "source_evidence_sha256": "4800f1bd9d50c1c2cc6d5d29e7735574419d0e987f9e8390dbd62db073a322ef",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f97:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain reconstructions. The visible characters (ε, ל, ׃) do not form translatable lexical units. All words_in_order entries are marked as unknown or uncertain, with no trusted lexical glosses.",
+      "line_id": 23693,
+      "source_hash": "3b0f3e70516c8ec639752c1ba37e4976811c9fa8ecc6cea00be3275055240bf5",
+      "source_evidence_sha256": "ba5f2069ee364908bd78e52522f8453259938d8f8d4b6b0458953450b714a54f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f98:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English equivalents. All visible lexical items are either incomplete or lack trusted glosses, preventing meaningful translation.",
+      "line_id": 23694,
+      "source_hash": "26fc9e776d541b4790e6134f4ae3fe3342a42e0d31a602de05152f8e24d2585d",
+      "source_evidence_sha256": "8e9d3698d822a9e86e6696344d626b099e57d1b6a9600053c91cd990f2bf6c99",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f98:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, leaving no defensible English words.",
+      "line_id": 23695,
+      "source_hash": "717b4b0e9463578c7604452c172367b6f174000aa1b254a1dbad8c349b445c80",
+      "source_evidence_sha256": "5ec22f7b847be6b64dee5b961b2dc145c5f55a69c8dbcb196ade5ea28aff9869",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f98:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too damaged to translate independently.",
+      "line_id": 23696,
+      "source_hash": "d69766f80345fbe4dbf5e24c21a80f401ee058f904eee1fbca88cd2bc0f9e439",
+      "source_evidence_sha256": "6e272029f7a81866f40dcaaa970ce4e1b0628b47bc9ca1cc2e79cb635e6e0d13",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f99:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either unknown or reconstructed with uncertainty, leaving no defensible English translation.",
+      "line_id": 23697,
+      "source_hash": "7e2c7bc046cc324bbb21569017eb19ed645a14eb1d82a4548619db0a1d75772b",
+      "source_evidence_sha256": "ad5942de6420806f65f98888a77e901a4cef0bf18bb75a3c53fdeb9da2a8411b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f99:2": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains heavily damaged and uncertain fragments with no defensible English translation. Visible forms include incomplete characters and reconstructions, with no clear lexical or syntactic structure recoverable.",
+      "line_id": 23698,
+      "source_hash": "e643b6a6cc94edd21c1045007952e770bac9b15de9875446e2af3ad0ec8e4ab2",
+      "source_evidence_sha256": "9e9b65a1ad5770651b1bff0e3d42284c0cab8007681336cc080058ce5bc886c1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f9:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable characters (ε, #, brackets) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 23489,
+      "source_hash": "f798792e4d1a3cc2b4b496370565e47c2af1777e917c194a65c6dde4f977c6d9",
+      "source_evidence_sha256": "a5e435022d6f1f8212e5d835f6d2834c0520b421ccd018e6318817b5db36a6ba",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q496 f9:2": {
+      "en": "upon clarions",
+      "notes": "The transcription contains untranslatable characters (ε, ː) and a reconstructed word (חצו[ צרות). The final punctuation mark (׃) is omitted as it has no direct English equivalent.",
+      "line_id": 23490,
+      "source_hash": "5410adbb64bd1a398e666da480821b84489e42605b1862c8206085e8c3ce4c8a",
+      "source_evidence_sha256": "6fa924cdd27a3d9564c2f262b818b8be60677248d324a069731cd98f9e55a9d5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "id": "4Q561",
+  "label": "4Q561",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 40,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q561 f1i:1": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains heavily damaged and uncertain Aramaic text with no defensible English translation. Visible forms include possible fragments of 'blossom/Ziz', 'stand bail/evening/please/mix', 'not', and 'exalted/much', but no coherent phrase can be reconstructed.",
+      "line_id": 31264,
+      "source_hash": "f75e37310df00873412e00ebee7c91844071e2203a959df0862b34ff800c58ca",
+      "source_evidence_sha256": "9a79836d5d276cd9cb82ac24e5f8ffe454ee3ca49c82860fcdb463d94b918e43",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f1i:2": {
+      "en": "Between the Uri women, even the appointed one",
+      "notes": "Uncertainty in transcription and gloss for 'אכומן' and 'א#רין'; 'אפ׳ה' translated as 'even' based on context; 'נגיד' interpreted as 'appointed one' in this context.",
+      "line_id": 31265,
+      "source_hash": "d4971bb38642d61a60440c098fdbfec5560a58eeb93dcd27c5c22623a234f14a",
+      "source_evidence_sha256": "22edb72aa8fb1f254d5cabe72bf006379e94fb08d5211d0838453ded2fff479c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f1i:3": {
+      "en": "And beautiful, and teeth, and equal, and beard, and equal",
+      "notes": "Uncertain reconstruction and meaning for several words. The translation is based on visible morphology and context-free lexical glosses where available.",
+      "line_id": 31266,
+      "source_hash": "572128493a2f388460ca0f200bee7c894ad222efdb07412365cacf174e9f6d77",
+      "source_evidence_sha256": "f08b4b60bfa04da3907881c16aadfaa49bfed123bb86a97e6952f5c802096091",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f1i:5": {
+      "en": "Skinning, they become and between the blood to thick",
+      "notes": "Uncertain reconstruction and transcription damage throughout. The translation reflects recoverable lexical items in order, but the syntax is fragmented. The final 'ε' and '׃' are omitted as untranslatable. The verb 'מה ]דמ#ין' is uncertain and translated conservatively as 'blood' based on the lemma 'הדם'.",
+      "line_id": 31268,
+      "source_hash": "e6a7ae344c882539c7543d753afe395be10cebe2dc690ecaf6a0d93f4314c91a",
+      "source_evidence_sha256": "87ebb36a452120694682e6e68c2b4fc5c7b26c2aed89d4ba5bf0cb192149902a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f1ii:1": {
+      "en": "He becomes light",
+      "notes": "The second word is reconstructed and uncertain, with no trusted gloss available. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 31269,
+      "source_hash": "d215ce08b3b0a58406cbb63304e0d256e686069b0226641dbd77ddd50f46ed02",
+      "source_evidence_sha256": "baf9a441850cd2a33b6fe1e09f900688e1c100ebf46784d46b4371c455f8e387",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f1ii:2": {
+      "en": "and to",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and unknown elements. The visible 'ו' is translated as 'and', and the reconstructed 'ל' is translated as 'to'. Other elements (ε, ː, and additional ε) are untranslatable due to damage and uncertainty.",
+      "line_id": 31270,
+      "source_hash": "ab48c74b13d056f993f19712fa5965eafc0e41652ba5e8cfd717d3a29c4c8b4b",
+      "source_evidence_sha256": "f18fd2c9efd58d9bae652caff805c28d6dfb15369fadd02af24d5046a576fd71",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. The first word is a partially preserved conjunction 'and' (ו#?), but the following characters (מ## # [ε) are too damaged or incomplete to translate. One word is reconstructed, but its meaning is unknown. No contextual evidence supports a specific interpretation.",
+      "line_id": 31271,
+      "source_hash": "8fdcae77e51521e819e825fd1118773c26b1f074c9de00f0f6478d6b1d79fd77",
+      "source_evidence_sha256": "315017be88e680053ee5415cfd2cd0b59135ebbd96af3532de0d6abea85ff80f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:2": {
+      "en": "Who are like the Carites, and their thickness became, and palms",
+      "notes": "Uncertainty in transcription and gloss for 'אנ?י#?ן?' and 'כ#ר##י#?ן'. Reconstruction of '[( ו' noted.",
+      "line_id": 31272,
+      "source_hash": "667c8809af190f5fa3ed59a032e335c4f8b187c26c3664865d7798a4e620789a",
+      "source_evidence_sha256": "3b80e356c4e2637f252edc4d1aaef513f9e4786d06d595adef8073b7a67216da",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:3": {
+      "en": "Simple ones and their legs shall become between",
+      "notes": "The transcription includes an untranslatable character (ε) and a reconstructed conjunction (ו). The adjective 'פתין' is translated as 'simple ones' based on visible morphology. The suffix 'שקו׳הי' is rendered as 'their legs' per its gloss and morphology. The verb 'להוו+ין' is translated as 'shall become' using its lexical gloss and visible tense/person markers. The particle 'בין' is translated as 'between'.",
+      "line_id": 31273,
+      "source_hash": "e265209539b3e47d78aa6a40ee77f3c8989a42aee7d693e73f234776e91ecefd",
+      "source_evidence_sha256": "cabd3ed3abaf9e70901fecf6546e3272597f5fb06de20c3c171abb4b9905a629",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:4": {
+      "en": "to the thickness and palm of her foot become",
+      "notes": "Uncertain elements include 'עבי?ן?' (thickness), '[ ו ?]' (and), and 'רגלו#?[' (foot). The phrase 'the sole your foot' is not supported by the visible text. The final word 'פתי׳ה ]' has no trusted gloss.",
+      "line_id": 31274,
+      "source_hash": "83fee510d7a3942f29393c8eb1e41fbcfd11373acffa8896ea1c282ce87ace30",
+      "source_evidence_sha256": "261d6dedc1930fe539774fd35ef85c52d8a0f4fec95b0ad221d12732ab42605f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:5": {
+      "en": "And reporting to his foot",
+      "notes": "Uncertainty in the transcription and reconstruction of the verb 'נגד' (position 2) and the final character 'ε' (position 6). The phrase 'to his foot' is supported by repeated phrase evidence, but the exact meaning remains uncertain.",
+      "line_id": 31275,
+      "source_hash": "09a673a989452de2009b6877e148f0b828c7d2454827a0b607da404ecbc5d41e",
+      "source_evidence_sha256": "7e037c3a9ecd6c336f6520d7bc126e188d9583ca8366d192a6bfb5821ba80ce7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:6": {
+      "en": "And fingers three go out from",
+      "notes": "Uncertain reconstruction of 'three' and 'go out'; damaged or untranslatable characters omitted.",
+      "line_id": 31276,
+      "source_hash": "7c4fdd457707e76fc3ccc5d5fe2193a7846d5981808e0b68c9b44c13b787446f",
+      "source_evidence_sha256": "fa3acc14e3b46cbf3172b44f660b6db5b2e3ec405ecc63c2d84b88dc760df0fb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:7": {
+      "en": "ending their teeth",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed suffix (ש[ נו׳הי). The translation reflects recoverable material, with uncertainty noted.",
+      "line_id": 31277,
+      "source_hash": "dc96f9dee8d9d01d54bb01b0ca07e8715a109b6d272f78c0ac46d6106d43b9e3",
+      "source_evidence_sha256": "9314ea3df44a16ccd96139ce8123919dedd11afe5e7cd4ba6ebf71c6a56cfea1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f2:8": {
+      "en": "joy",
+      "notes": "The transcription is heavily damaged, with only the word 'joy' (חֶדְוָה) partially recoverable. The surrounding characters (ε, ː) are untranslatable and likely represent damage or editorial marks. The reconstruction of 'joy' is uncertain due to the fragmented state of the text.",
+      "line_id": 31278,
+      "source_hash": "5066846be6c0bc78d928af34cab9d4742a703dc95bc3d958aca4291c5b76a847",
+      "source_evidence_sha256": "8b6d40bf751967716f9357e3841e3f98b06255e4e4396c9afcf1d2479a190445",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Aramaic or Greek lexical units. All visible characters are either damaged, uncertain, or untranslatable fragments.",
+      "line_id": 31279,
+      "source_hash": "1968dd096f458671e8a014ff8f8e83362176d11a9b78ade8d1b0aff6e1babc55",
+      "source_evidence_sha256": "6497c791e0ffbe26d0e83e9e189f5af780803e511610fa060645e18811cd07a5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:2": {
+      "en": "which is filling excessive and forehead simple",
+      "notes": "Uncertain reconstruction of 'מלי' (filling) and 'יר' (excessive). The word 'תרגל' has no trusted gloss. The final 'ε' is untranslatable and omitted.",
+      "line_id": 31280,
+      "source_hash": "bc05bd790a2ff97da0aff4fddc3d5904f8a21e517d5dbde67f2d9ce251b69fae",
+      "source_evidence_sha256": "5223e929ffa5f174cef6b3bb7fbc969af32acc87a392d5369b1cfd6de2f8dc32",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:3": {
+      "en": "and not fitting even he would be",
+      "notes": "Uncertainty in transcription and gloss for 'אריך##' and 'א##פ##׳ה#'. Phrase evidence suggests 'long of anger(s)' for 'אריך##א##פ##׳ה#', but this is not adopted due to low support. Untranslated source characters omitted.",
+      "line_id": 31281,
+      "source_hash": "cf31299f70d2c3d3cb7a1015a7b4c4114af3edc62e9a6f9e08e357b2628e1b62",
+      "source_evidence_sha256": "f729f00e9b76aca17f62ffc555694a9c7ff0a382358c0f271cbeccd45f7360aa",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:4": {
+      "en": "And the hair, its beard, was black and his lips",
+      "notes": "Uncertain reconstruction of 'דקנ׳ה' and 'שח##[ ם'. The phrase 'שפתי׳ה' is partially preserved but its exact meaning is unclear.",
+      "line_id": 31282,
+      "source_hash": "26bf7d3453abb35d4d87b017c3f0a600748f2dc5893d1f3a11931defc0eab962",
+      "source_evidence_sha256": "7ba0a4fa9ab7088aea657e13eb0e312b7b7e69630146694ccf4c800925cc34e7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:5": {
+      "en": "They become between thicknesses to the thin ones of her hands",
+      "notes": "Uncertain reconstruction of ל#הוין, ל#[, and פתין ?  ]; no trusted gloss for דקן and פתין ?  ]; 'thin ones' is a tentative translation for דקן based on visible morphology.",
+      "line_id": 31283,
+      "source_hash": "2ad9f397d7504dddcb99103af6db0c7acf92d99a461351131d92c574fc9a3397",
+      "source_evidence_sha256": "6d394465f834b50b81c5d63605f56798e3b7a01991ffe994c933f75e60b84c0c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:6": {
+      "en": "And they, the small ones, become their fingers",
+      "notes": "The word 'קטי?נ?ן?' is reconstructed and uncertain, translated as 'small ones' based on the lemma 'קַטִּין'. The final 'ε' is an unknown character and omitted from the translation.",
+      "line_id": 31284,
+      "source_hash": "20e18ccc6d3815ac79fafc0fdec5a50495597443933b7b2081f41fc43e6790ff",
+      "source_evidence_sha256": "b74443673d37a6b3c6e775834b90407d3829948273dde809f8d86bcda6488c2b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:7": {
+      "en": "as the thickness of their nail",
+      "notes": "The final character 'ε' is untranslatable and omitted. The word 'טפרו׳ה#[ י' is reconstructed and uncertain, translated as 'nail' based on lexical gloss.",
+      "line_id": 31285,
+      "source_hash": "30e62457905db3cf93d328c2d96486dd3b780dcc2d0daeb4a66d9189bbd7202e",
+      "source_evidence_sha256": "1ce33fbb379797c87140e8e87d39fcb10ad1f78c5d4b3f613e9adb8bb7b0a7e0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:8": {
+      "en": "to his height and he will be",
+      "notes": "Uncertainty in transcription and reconstruction noted. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 31286,
+      "source_hash": "42335c61439c6108fdcf6103f799d2b7b5fe0039615fe4d57dfee3341cf29c5a",
+      "source_evidence_sha256": "512f43e51209a0dd71ad53852817874e7f87f7944f57502d07a465d9651372ed",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f3:9": {
+      "en": "and wind to in house",
+      "notes": "Uncertain reconstruction and damaged text limit coherence. 'Spirit [about] to' is a repeated phrase candidate for positions 3-4, but visible morphology and transcription do not support 'spirit' or a preposition 'about'. Retained context-free glosses and visible forms instead.",
+      "line_id": 31287,
+      "source_hash": "d09648f33e6c36e725463e32f178012632aadfaa184bf9facc5eeec9d7c3937d",
+      "source_evidence_sha256": "d5c7a8c430f1722b254e9a8a4c7e4fb19b9c41a8bdce63e34df7742e2bf79bf2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f4:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a damaged lexical unit. The visible form 'ε' and the reconstructed form ']מ##[ ו ]מי' do not provide sufficient evidence for a defensible English translation.",
+      "line_id": 31288,
+      "source_hash": "365ca29dc9bf59107be935b03f1ac3cfd18d85239b3606262b84e0c94f1afad0",
+      "source_evidence_sha256": "5821e06cdcc230b4cffd02157d0b8b33bbd8a19328835a948890254eb84f27b0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f4:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Aramaic or Greek words. The visible characters are either incomplete or untranslatable in this context.",
+      "line_id": 31289,
+      "source_hash": "87e8e91c63f5190a4e013117b75654d4cf1125716e10912fceefd13f9da5e9c1",
+      "source_evidence_sha256": "12f678b97eda3745019107607675b71cb28cd93cd5e4ae68bd69857e8f6f218d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f4:3": {
+      "en": "between the few to the exalted",
+      "notes": "Uncertain reconstruction and gloss for 'מעי ]ט##' and 'ש##[ גיא ]'. Greek character 'ε' omitted as it cannot be translated independently.",
+      "line_id": 31290,
+      "source_hash": "982f2accbe4053fdab9e2b74e13ff02c07b4793afdbdadf92e2572c7b638519b",
+      "source_evidence_sha256": "f8e6b87e39247bfef57abb05924c7839c1d4f3fce9924c8e809e14bbe28cadda",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f5:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible.",
+      "line_id": 31291,
+      "source_hash": "63b4fbee0384ab833249cf3cb41cd0e1cbb7d7b23b1e5d1879af953001d67cf4",
+      "source_evidence_sha256": "c0524e72188f8aedfc56792577eba353cc72fa180e160a42fdffe09bf009a5cf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f5:2": {
+      "en": "her shoulder",
+      "notes": "The final character 'ε' is untranslatable and omitted.",
+      "line_id": 31292,
+      "source_hash": "4748ba34f48fc1bed50500d65cf70b9317bcdd1b5fbdfd13b4efc7f93a55f24e",
+      "source_evidence_sha256": "c8625308f21dd0c94e076db8ce3a954566e51a3ff467e2570383f4d39134de36",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f5:3": {
+      "en": "they will become upon",
+      "notes": "The final character 'ε' is untranslatable and omitted. The preposition 'על' is reconstructed and marked as uncertain.",
+      "line_id": 31293,
+      "source_hash": "13521930487b8a40a03150f493407bd8e1bdbfc7ea42229cd1a1e4151efd4acf",
+      "source_evidence_sha256": "e8b337f7d1932909f6caff6e332f40d2c05a78a6bf4cd7135f3e5438e6f2ab1d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f5:4": {
+      "en": "and not many",
+      "notes": "The final characters 'ε׃' are untranslatable and omitted. The adjective 'רב' is reconstructed as 'many' based on the provided lemma and gloss.",
+      "line_id": 31294,
+      "source_hash": "c072bb94f02221c8d2feabd260bb6bc93a25382fa354e9d0cffea3fd253e95fa",
+      "source_evidence_sha256": "50a0cf021d7b3480786a8dfc2222f40c107fd708be1be9ecdcb834e8b727a994",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f6:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Aramaic or Greek lexical units. The characters 'ε' and ']ן' do not form a translatable word or phrase.",
+      "line_id": 31295,
+      "source_hash": "5b0c5220e011576c4727ccdae7cca29c5c4c55dcf36d6654a47ad3f378efbfaa",
+      "source_evidence_sha256": "8b8e5121a806d3fb265f7db844f52bf88c19303c20e3f7fe9eef52b89b186693",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f6:2": {
+      "en": "and become a wind",
+      "notes": "Uncertain transcription and gloss for the first word; phrase evidence suggests 'Yahweh a spirit' but is not strongly supported.",
+      "line_id": 31296,
+      "source_hash": "d174296c38bec3014d6a90ef65d5600f5550f976e139b11e7b43779ab20000b2",
+      "source_evidence_sha256": "855fdf4e4b8f3ce0668eb2e029912bbe680d22d9c258f1b433bf1a65f960420e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f6:3": {
+      "en": "pressure",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The word 'עקא' is translated as 'pressure' based on its lexical gloss.",
+      "line_id": 31297,
+      "source_hash": "df64324c140d622744e741c0da5e1a1f8d67dd3f8fdeafed19f3275e67639bfd",
+      "source_evidence_sha256": "6aa31828969a55cc465b423fb0008b9c92033f86ab759d25aa2939e44f2fd7a9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f6:4": {
+      "en": "man hairy from upon",
+      "notes": "Uncertain readings and damaged text limit confidence. The adjective 'hairy' is uncertain. The preposition 'from' is damaged. The final word 'upon' is uncertain and may not be a complete lexical unit. No recoverable sense for the initial character or the final punctuation mark.",
+      "line_id": 31298,
+      "source_hash": "9f92308441a88f5b03bf2cbb99abadf5d00ec4f8fca4a5bf304d9ae405e1984e",
+      "source_evidence_sha256": "ff6d9a738d1636967413a44095bebf34ab404e6f15e88f9914c7f67089924e90",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f7:1": {
+      "en": "and not",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged characters represented as 'ε' and a reconstructed 'לָא' (not). The translation reflects only the recoverable words 'וְ' (and) and 'לָא' (not), with uncertainty noted.",
+      "line_id": 31299,
+      "source_hash": "5792af6427ea0d3a4c7c34a06b49bd3f638dc6e415c3023439479871774e1dd9",
+      "source_evidence_sha256": "f27565076e01c9da4e3893d6d7281fabf57a519675c8880289dc9ff7c49343d8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f7:2": {
+      "en": "the hair of his head between to [no recoverable text]",
+      "notes": "Uncertain reconstruction and damaged text limit recoverable meaning. The phrase 'the hair of his head' is supported by repeated evidence. Other elements are uncertain or irretrievably damaged.",
+      "line_id": 31300,
+      "source_hash": "c47d43844664a963592ff52fae7a94224410d4092c2bf48c972b929898dc12c2",
+      "source_evidence_sha256": "3f6a1efbf848d3ca3010eb8353a3ac977bfe67492587de52c67940c544e56da3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f7:3": {
+      "en": "her eye one sharp and round he becomes",
+      "notes": "Uncertain reconstruction of 'one sharp' and 'he becomes'; no trusted gloss for 'ε', 'בררי', and 'סגלגל'; omitted untranslatable 'ε' at the end.",
+      "line_id": 31301,
+      "source_hash": "893128cad6e1209543d1ef0f2113cca58a1304d73b4196a917052182aeafe0ba",
+      "source_evidence_sha256": "1eb643f7fe700758923b6f55773106afee0ef123fb7a1c4f3f9e6b286652c921",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f7:4": {
+      "en": "it becomes to the hair of his head",
+      "notes": "Uncertain transcription and reconstruction in positions 2 and 4. Phrase evidence suggests 'to the gate' and 'the hair his head', but the translation follows the context-free gloss and visible morphology.",
+      "line_id": 31302,
+      "source_hash": "f468a665fb07f15549ae2a87ff17e154f51cc0d0e67eac44b891fbd4f0078d63",
+      "source_evidence_sha256": "db5dea1f63363d7e36da4f60f1347f145028ad35e050a6dd739bd13971df2f81",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f8:1": {
+      "en": "exalted",
+      "notes": "The transcription is heavily damaged, with only the word 'שגיאן?' (exalted / much) recoverable. The remaining characters '# [ε' are untranslatable and omitted. The translation reflects the visible lexical item, but the context and full meaning are uncertain.",
+      "line_id": 31303,
+      "source_hash": "7449668b448b41a975e216a22b3c3e3831dba8e1ac3b4f8f4f3df0b1536572e6",
+      "source_evidence_sha256": "d0e5007dbc37f5b0874b8ebc88aeec4115a3581e82dcf8768b85a8bfda2fc4f9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q561 f8:2": {
+      "en": "and [no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with only the conjunction 'and' (ו) clearly identifiable. The remaining text is reconstructed and uncertain, leaving no defensible English translation beyond the conjunction.",
+      "line_id": 31304,
+      "source_hash": "25aa3d10352cc5ab5b6fd183fde5526272fa7a362aac415bb8e7b5b82caf1728",
+      "source_evidence_sha256": "3bdd65221444df1edf79243b2ece4c36b8c5c99dff89c653f5538d4939a159db",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

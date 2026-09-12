@@ -1,0 +1,32 @@
+{
+  "id": "7Q11",
+  "label": "7Q11",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 2,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q11 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter omega (ω) followed by iota (ι), with no clear lexical or grammatical context. No defensible English translation can be derived from this minimal evidence.",
+      "source_hash": "a0b0fb9d1348178e92e8cbe006e3a7bb5eb24d626fdeb5f730e3ec5eeccf331f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q11 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter 'σι' with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "9558c658ad7165678ee4bc0272cf271999f6d82e1a4157db3cf2c8b1f7920ade",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

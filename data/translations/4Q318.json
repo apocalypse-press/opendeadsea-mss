@@ -1,0 +1,317 @@
+{
+  "id": "4Q318",
+  "label": "4Q318",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 30,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q318 4:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and damaged numerical forms without clear lexical meaning. The visible particles 'in' and 'and' lack context to form a coherent phrase. Reconstruction is speculative and omitted from translation.",
+      "line_id": 13104,
+      "source_hash": "153b9db06e338083cf80d9a574bbbadabe0b7f2d2c0b49b09711c3baf382d7a1",
+      "source_evidence_sha256": "0ae285e8da009fb5fc3a5ba1d74ac4da65020542d11b6a50cb554e9ac68918f5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 4:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and damaged numerical sequences without clear meaning. No defensible English words survive.",
+      "line_id": 13105,
+      "source_hash": "05c5634949e93d5ad99723aad14efb3a599f34b7c74ebe5521607b8ac6522c4e",
+      "source_evidence_sha256": "103d50230c078dff8f32fe603e15b237ec982f2f00a50c54e2b9728270e76c5c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 4:7": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, with no clear lexical or semantic content recoverable.",
+      "line_id": 13106,
+      "source_hash": "a960aab8acdec514dca3e04b7d5e68793ab09e1bc874807486ad2706c5835058",
+      "source_evidence_sha256": "98a6e6906dd70380a0c388bdcf5dc3cc4bec399a00b4754d9f157b3714452622",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 4:8": {
+      "en": "Virgin in twenty-nine and in thirty balances",
+      "notes": "The numbers 'twenty-nine' and 'thirty' are uncertain and based on the provided lemma. The particle 'א' is omitted as its meaning is unclear. The final 'א' and '׃' are omitted as they cannot be translated independently.",
+      "line_id": 13107,
+      "source_hash": "bee4b3bdd5cac8170f32421bb827f57f505eecd714809a9f4af665d855b688d2",
+      "source_evidence_sha256": "2d940acbb1f82ecf73a3f8431467d2176f515c5dd7772c2ffaedc2f136f60422",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 4:9": {
+      "en": "[Tishri] in one and in two scorpions in three and in four a bowman and in five and in six and in seven a goat in eight",
+      "notes": "The transcription is heavily damaged, with many repeated and uncertain elements. The translation reflects the visible lexical items, but the meaning remains unclear due to the fragmented state of the text. The numbers are represented as 'one', 'two', etc., based on the provided lemma information, but their significance is uncertain.",
+      "line_id": 13108,
+      "source_hash": "6fc90ce9c9b2d43341f8f70495375fb40ff6c8ef7d17279ac608eb39454d8048",
+      "source_evidence_sha256": "23e6cc085bf5b20da43dfe9a9c99c3f260e6f478eb7caca33ccc46235bbfdca0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:1": {
+      "en": "And in thirteen, and in [fourteen], a crab, and in fifteen, and in sixteen, a lion, and in seventeen, and in [eighteen]",
+      "notes": "Several words are uncertain or reconstructed. The numbers and their corresponding elements are speculative due to damage and unclear context.",
+      "line_id": 13109,
+      "source_hash": "6a00c7a56fa2ebe4217e00aab8b5aa59a38a5e128773c41eacfecdc28d19dc47",
+      "source_evidence_sha256": "1aeef5d3f3893b45a1618c20fa081dacb6fb77a9f67fe7999cc9d9682f1d398f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:2": {
+      "en": "virgin in nineteen and in twenty and in twenty-one balances in twenty-two and in twenty-three scorpion in twenty-four",
+      "notes": "Multiple numbers and particles are uncertain or reconstructed. The sequence appears to list items with numerical associations, but the exact meaning is unclear due to damage and uncertainty in the text.",
+      "line_id": 13110,
+      "source_hash": "d78657109e08914e2b5f4cea38ffcf1469854b9b35e131993744b788432a47c6",
+      "source_evidence_sha256": "1c8b62798de1b88ef7f25cd4b8671cdfb3e3628056d96a8b2e31641f0c4b1c9b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:3": {
+      "en": "And in twenty-five [bowman] in twenty-six and in twenty-seven and in twenty-eight [goat]",
+      "notes": "Several numbers are uncertain and reconstructed. The translation preserves the visible sequence but omits untranslatable fragments.",
+      "line_id": 13111,
+      "source_hash": "d49ebe2f45e7ce3524c9e368727fc670e7b1ec469a8be6e234ad6918e4f7c8cd",
+      "source_evidence_sha256": "3db680dbad5f06542a279b48609cd24c22b3fa2a829098c017460ae27e1e33a5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:5": {
+      "en": "A ram in five and in six and in seven a bull in eight and in nine twins in ten",
+      "notes": "Several numbers and particles are uncertain or reconstructed. The glosses for the numbers are unknown, and the particle 'א' is uncertain. The translation reflects the visible morphology and lexical items, but the exact meaning of some elements remains unclear.",
+      "line_id": 13113,
+      "source_hash": "b00f07c4dc2d653d1d5b8074b5b3693bd888ed373dad2b3e494f12be7d1d7165",
+      "source_evidence_sha256": "9a0db1b1d0944c827f56e2d6227444c4814f1f0c59bec091726b1a1be1372f84",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:6": {
+      "en": "And in eleven cancer and in twelve and in thirteen and in fourteen lion and in fifteen and in sixteen virgin",
+      "notes": "Several numbers and particles are reconstructed. The term 'סרטנ' is translated as 'cancer' based on visible morphology, but its meaning is uncertain. The particles 'א' and 'א ]' have no trusted gloss and are omitted from the translation.",
+      "line_id": 13114,
+      "source_hash": "bf473dcc8753dcaead4da9396bd693ae2e9c634fe418f4408a6212506ebb5f50",
+      "source_evidence_sha256": "ede09cf6641e0a15b8933785acee58e9506e1f82028b4a3d3e8ed573dbe0503c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:7": {
+      "en": "In seventeen and in eighteen balances in nineteen and in twenty and in twenty-one scorpion",
+      "notes": "Several numbers are unglossed. The final word is uncertain.",
+      "line_id": 13115,
+      "source_hash": "d6877b3b81b0356a84c32992c1e11424357ff7ae59553fb44bf15608c059cc26",
+      "source_evidence_sha256": "54ef5fdb7ba9401ff046ab96b95a794c765a16b4d23e19da8fde20912330597f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:8": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains heavily damaged and uncertain Aramaic text with no clear lexical glosses. Visible forms include particles, numerals, and fragments, but no coherent translation is possible.",
+      "line_id": 13116,
+      "source_hash": "4e2882f0722d1c51a0387be0d8ac4fe3b352fe69aa53f7509578aad090a86ebb",
+      "source_evidence_sha256": "5f78ef1ad55c6eaa8ab4007f9a2d69668697b7b6949655a5e62e6b9e3c9d411b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 7:9": {
+      "en": "Duwal in twenty-nine and in thirty Nun",
+      "notes": "The transcription contains significant damage and uncertainty, particularly in the numerical expressions. The translation reflects recoverable elements, but the exact meaning remains unclear due to the fragmentary state of the text.",
+      "line_id": 13117,
+      "source_hash": "7213cc71b8ae8f6ef46c90eb85418529ac2c7d9c9b7e8d47d632a69521e1bddd",
+      "source_evidence_sha256": "adb4c49c2ab936de9e323ffbf6925b447f34db9c8392c7ec7b0651cb5aa2ddb1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:1": {
+      "en": "Adar in one and in two ram in three and in four ox in five and in six and in seven twins",
+      "notes": "Several numbers are uncertain due to damage and lack of context. The terms 'ram', 'ox', and 'twins' are based on lexical glosses, but their exact meaning in this context is unclear.",
+      "line_id": 13118,
+      "source_hash": "3436d6b4ee0eb62435d4789b5c43988ac0f5cdd53b5802b8ca8d5903c134a96b",
+      "source_evidence_sha256": "88e3561819b9947bd05728dc0d8949008ad67fd10d0a35c8a816f0b32bb91d19",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:2": {
+      "en": "in eight in nine crab? [in ten and in eleven] lion in twelve and [in thirteen and in fourteen]",
+      "notes": "Several words are uncertain or reconstructed. The numbers 8-14 are represented by sequences of the letter aleph, which is unconventional. The word 'crab' is a guess based on the damaged transcription 'ס#ר##ט##נ#?'",
+      "line_id": 13119,
+      "source_hash": "2a46e2db2f306e2e6e550367bc55c902a4bc65004338231ba0c35fac3ed155f1",
+      "source_evidence_sha256": "b2ef50fbd16765e95d5324015276c40e3417de2b7f90bbc1c1428a4743ea2df7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:3": {
+      "en": "A virgin in fifteen and in sixteen balances in seventeen in eighteen a scorpion",
+      "notes": "The translation includes reconstructed and uncertain elements. The numbers 'fifteen', 'sixteen', 'seventeen', and 'eighteen' are represented by damaged numerical forms, and their exact interpretation is uncertain. The preposition 'in' is repeated multiple times, likely due to textual damage or abbreviation. The overall structure and meaning of the fragment remain unclear.",
+      "line_id": 13120,
+      "source_hash": "82b440799acd3ed8becd8f052d94e42ed3eb215ebe3be5bb40ec93261ead9dfb",
+      "source_evidence_sha256": "75eadb9807630686eeaf8fe2c5bc8f47c26c92462540c01ee1153ce96a12921b",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:4": {
+      "en": "In nineteen and in twenty bowman in twenty-one and in twenty-two and in twenty-three goat in twenty-four and in twenty-five",
+      "notes": "Several numbers and particles are uncertain or reconstructed. The translation follows the visible transcription and morphology where possible, retaining uncertainty in the notes.",
+      "line_id": 13121,
+      "source_hash": "60e0dc7331d9c4f8c71a6da001c3c4a93cd2f0cc8803f8d223a978d3e02be695",
+      "source_evidence_sha256": "5ca0c7b1feffc0051c4d9c6eb70ced873c428d0a2bead624cdedcf19994f4d94",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:5": {
+      "en": "and in twenty-six and in twenty-seven and in twenty-eight Nun in twenty-nine and in thirty",
+      "notes": "The transcription contains heavily damaged numerical sequences and uncertain particles. The translation preserves recoverable elements but omits untranslatable fragments. Uncertainty in particle usage and numerical integrity is inherent.",
+      "line_id": 13122,
+      "source_hash": "0cfd9d244b61361ed449b10aa2d84f47fecdceed5f6875113a638f74831caa84",
+      "source_evidence_sha256": "157c490a8e6c19716b70615eb1e52b6ff49c64bb68665cf86725cae33bf747ba",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:6": {
+      "en": "Ram if in ox he thunders upon",
+      "notes": "Uncertain meaning of 'מסבת' and Greek letter 'ε' omitted from translation. Reconstruction of 'על[' noted.",
+      "line_id": 13123,
+      "source_hash": "fbc640220519c0a396edf159fd2ef3b39b6278bedfb820cf4c896e59ece0f183",
+      "source_evidence_sha256": "d24310f4f12606803a1cae2bc23d400b21478d7c70216f4674de254906d5ccfa",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:7": {
+      "en": "And toil to the district and the sword in the dwelling of the king and in the district",
+      "notes": "Several words are uncertain or reconstructed, including 'toil' (עֲמַל), 'sword' (חֲרֵב), and the particle 'א'. The final character 'ε' is untranslatable and may be a scribal error or damage.",
+      "line_id": 13124,
+      "source_hash": "56534e74b575f6e3a0717ae58e3aa59546a1d9a6b27cf80768bf4cfb775fcff8",
+      "source_evidence_sha256": "f6cb48f8115485c4573c89cf145ef4ee43c59497b81bbabfdfb1d187cc86ba3e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:8": {
+      "en": "He becomes, and to the Arab, a palm, and they become spoilers of these in these.",
+      "notes": "The translation includes a reconstructed word (א[ לן) and uncertain glosses for some words (להוא, א, ]א, כפן). The sentence structure is fragmented, and the exact relationships between clauses are unclear.",
+      "line_id": 13125,
+      "source_hash": "64bbf3907862c4dd5d644c18ecc1dcc1dbf7b2cf9a220bedfa96703a011eba36",
+      "source_evidence_sha256": "b60f3ad61d22a63a84f7b9b0ad9cc6e03eb2cac838d6371e4238743242f6a912",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 8:9": {
+      "en": "If in twins, he thunders, a terror and an evil from foreigners",
+      "notes": "Uncertain elements include the meaning of 'תאומי' (twins) and 'דחלה' (terror), as well as the damaged final word 'מ[ε׃'.",
+      "line_id": 13126,
+      "source_hash": "c8e66dbacf31b97b837b9af1d569ea72806895e796384e9e0d227e09b21a2492",
+      "source_evidence_sha256": "4130f8fba80c1b240e792ad76cbf40a9188e994205c6c4354971f738d1ac1b6c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f1:1": {
+      "en": "in nine and in ten",
+      "notes": "The transcription contains untranslatable characters (ε) and a damaged sequence (א֜א֜ ]א֜א֜א֜א֜א֜א֜א֜). The numbers 'nine' and 'ten' are inferred from the lexical glosses of the numerical forms, though their exact representation is uncertain.",
+      "line_id": 13127,
+      "source_hash": "4971519d3af551a2b26293442e356389b464d6d16e850734033249fa9a016d9c",
+      "source_evidence_sha256": "879b6d456d51e383ed349d018e00151f3509aac6f1b7ec9cf8576400d3ed3153",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f2:1": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains untranslatable characters and incomplete numerical forms. No defensible English words survive.",
+      "line_id": 13128,
+      "source_hash": "6d8e17cca5b612d871213adc2fa7015aedd846c1bca9c542f7bc952896deb3f1",
+      "source_evidence_sha256": "5b0375dd56891216dcb6e6b11fd067a3d71b318c31428bdb0a496e6ef2c304b8",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f2:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment with no clear meaning. The visible forms 'ε' and ']ל[' do not provide sufficient information for a defensible translation.",
+      "line_id": 13129,
+      "source_hash": "484d64bfd3b5b2e36ccf8d9500d5e84688e131cd994624683890b4e9a82cb502",
+      "source_evidence_sha256": "9fb955d6e9aea8452456b2a77d7a3e4b5542df3201d4b44437a422baee751b46",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f3:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed numeral with no clear meaning. No defensible English words survive.",
+      "line_id": 13130,
+      "source_hash": "ac685c34fca00d248152a6287fb880958585ad2c62621212659d0c2d1c799edf",
+      "source_evidence_sha256": "48a4f58628da9959afcc2e0bf5f7310c71efeb63597a4c26b5e1d3e741915f7a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f4:1": {
+      "en": "in twenty",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed numeral (ך֜[). The word 'in' is translated from the particle 'בְּ', and 'twenty' from the numeral '20'. Uncertainty remains due to the untranslatable characters and reconstruction.",
+      "line_id": 13131,
+      "source_hash": "9bfb983a7fb3fc79524737f741e8e48a92bbd88aba178f15757397de5bcc4f74",
+      "source_evidence_sha256": "8cd06b4881b7b9cc637af9ef502dba28cdbc0e69d39a43e9ba7a939e80434408",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f4:2": {
+      "en": "in twenty three",
+      "notes": "The transcription contains uncertain and reconstructed elements, including the initial and final 'ε' and the numeral 'ך֜א֜א֜א֜['. The numeral is reconstructed as '23' based on the lemma provided.",
+      "line_id": 13132,
+      "source_hash": "9bef6c66ac285296360dde1e472824502fa715cdea540130a2fed9825174184b",
+      "source_evidence_sha256": "817e4dd48aa6e1d439a6ba5459bbff2caf501899187e740070e716bb8138f832",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f5:1": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains untranslatable characters and reconstructed fragments without sufficient context to determine a meaningful translation.",
+      "line_id": 13133,
+      "source_hash": "52ffd02f22d8a03744a3b3c0432cc344baf0e14bccdea23cfe6833ed28e76fe5",
+      "source_evidence_sha256": "e10bd5b23efbaca9d29dc92bcd5d8c1ee3930b88a61f8361a49b22d6c5b84177",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q318 f5:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters (εε׃) with no recoverable lexical content.",
+      "line_id": 13134,
+      "source_hash": "489c561951ca5a80d756a31c7f78cdf3a13c07cf17152cbf93152b1569b02895",
+      "source_evidence_sha256": "8d44110bd860af798143ae891fd0f16e588574d1578da61590202abd0417a679",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

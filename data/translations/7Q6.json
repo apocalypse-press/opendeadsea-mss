@@ -1,0 +1,48 @@
+{
+  "id": "7Q6",
+  "label": "7Q6",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 4,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q6 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single damaged Greek word 'ειτ' with no identifiable meaning or context. No defensible English translation is possible.",
+      "source_hash": "25362ac20b3052205aaae73343310437d509200d2e144379d55eec4b2af068a0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q6 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek character (λη) with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "390f19f0bce20378ecfcbda1176bdd8ce7d5940576968dbedb99eef637421e80",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q6 frg. 2 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter sequence 'τορ' with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "01f780de6b15f5d56afd0abeaad1a63afb8eebd76f5f74bc32032200e5b80ded",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q6 frg. 2 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription 'ονφ' does not provide sufficient information for a defensible translation. The word is marked as uncertain and has no trusted gloss or contextual evidence to support a meaningful English rendering.",
+      "source_hash": "760b90054a88b69a4e18b0f964fe3f37773d4a88d69b05673fcf3e2206713e3a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

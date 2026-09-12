@@ -1,0 +1,104 @@
+{
+  "id": "7Q19",
+  "label": "7Q19",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 11,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q19 block 1 recto line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter (eta) with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "d6349b3468b16bdf7302d42136fa13dc9c2a529d9501bcf5b95b1b5bc47ce9f4",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 recto line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single damaged Greek character (ηλκ) with no clear lexical or morphological identification. No defensible English translation can be derived from the available evidence.",
+      "source_hash": "1b5549f9ce84113bf9f8e61593716e5e2998ce1defba9e9ec5276c3fa554dd99",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 recto line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of uncertain and reconstructed Greek fragments (κται, ἀπὸ, τοῦ) with no trusted lexical glosses. No defensible English translation can be derived from the provided evidence.",
+      "source_hash": "13cc692b3ff0a82376f279f904f49b780eadddf7011db1e401ca991eaf3f9113",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 recto line 4": {
+      "en": "of the creation",
+      "notes": "The transcription is in Greek, with both words reconstructed. The first word 'τῆς' is a genitive article, and the second word 'κτίσεως' is the genitive singular of 'κτίσις', meaning 'creation'.",
+      "source_hash": "3a96623102651dd2d4acdcbeb0ce750a6bcbd64eea4382b296c4b78aff4ecdbe",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 recto line 5": {
+      "en": "in the writings",
+      "notes": "Translation based on visible transcription with no recoverable contextual constraints. All words are reconstructed with no uncertainty flags, but glosses are unavailable.",
+      "source_hash": "0fd2419816e59c465ad10953f1ec482804bd168a7dd5593e3e55d8a2e9dc8b29",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 edge line 6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription 'οαλ' in Greek is uncertain and lacks sufficient evidence for a defensible translation.",
+      "source_hash": "19f1e20f0d09f1db1af56cb86a0232e6be0f692c6539394b1a6fe07609eb396e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 1 verso line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of only two Greek letters (στ) without sufficient context or recoverable meaning.",
+      "source_hash": "7b717eab86e98e2909a2f68fbd06e1a58b25da339b391a0b8e70686eceab1d1c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 2 recto line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'ε' with no recoverable meaning or context.",
+      "source_hash": "38b75cabfa97b493e716139bd5de608947b98010fcb3e2fd0a577c267b11bee7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 2 recto line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The only visible character is a Greek letter epsilon (ε) with no clear lexical or contextual meaning in this fragment.",
+      "source_hash": "01f3ed75f46b1ba958da46af6e381942e7fba7fae8093b4c62688e1bab53a942",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 3 recto line 1": {
+      "en": "the",
+      "notes": "The Greek word 'τον' is a definite article, typically translated as 'the'. However, due to the uncertainty of the transcription and lack of context, this translation is tentative.",
+      "source_hash": "d706b50a2f926fc5d2f1320c3165fb17d1d4379b8f565c03a2fc22f528a8efd9",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q19 block 3 verso line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'α' with no recoverable meaning or context.",
+      "source_hash": "eb0678eb5450507cd3eb88dc93e6a56386ffb5957904b7e0d798edcdae1201df",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

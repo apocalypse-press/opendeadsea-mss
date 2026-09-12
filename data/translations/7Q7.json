@@ -1,0 +1,32 @@
+{
+  "id": "7Q7",
+  "label": "7Q7",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 2,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q7 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter 'κα' with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "434e108b39f3d0b2829d642a424868740128a8b2017f00b322fedaba2ad19988",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q7 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter or abbreviation (θα) with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "9db1d44f14f77e67935bf6ea210d87cc0651b350c15d8d18b9876c4d690b850f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

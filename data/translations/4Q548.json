@@ -1,0 +1,237 @@
+{
+  "id": "4Q548",
+  "label": "4Q548",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 22,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q548 f1i:15": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Aramaic or Greek lexical units. The visible characters (ε, ]ן) do not form a translatable word, and their presence is uncertain.",
+      "line_id": 30400,
+      "source_hash": "4618bb51fb7aa099809ee39ef351af9fb3348e2f311c74a97648fc9ee6a5581a",
+      "source_evidence_sha256": "4e45f1fea20c24efe8f80a07bc6f4c08021258bc09da7662b780554230ce4304",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1i:16": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter epsilon (ε) in an Aramaic context, with no recoverable lexical content.",
+      "line_id": 30401,
+      "source_hash": "117550a84e1d7542fb87f402c3e4fc3f3de1c9d9e69afbb97059ada974cba13e",
+      "source_evidence_sha256": "85b616387bfcdd9609d503a52763d09f2352fa18d86065c3d14358aa07817a34",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1i:17": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and uncertain elements, with no defensible English words surviving.",
+      "line_id": 30402,
+      "source_hash": "1a447d06a05d35f7842642653287d8b978704b3cac15fb0d3dc75398be63fb72",
+      "source_evidence_sha256": "b33591ca759f4223a860597473cda9b0c54b2684e2e238d25995ec66b82b2b5b",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:1": {
+      "en": "and tribes",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The visible form 'שבטי?ן[' is identified as the plural masculine noun 'tribes,' but the surrounding context is unclear. The particle 'ו?' is translated as 'and,' but its presence is uncertain. All other elements are untranslatable due to damage or lack of recoverable text.",
+      "line_id": 30403,
+      "source_hash": "617f75f6c1825cdfb0d9b3b54c5c668a188a6c6623a6947e6974222b80531c49",
+      "source_evidence_sha256": "bb657dc18bc0c9835eca6c72debe441f9d935ace0d1e39a1b875d58271fbbff2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:10": {
+      "en": "The clear ones were and all the sons of darkness and the dark ones were behold the sons of light",
+      "notes": "Uncertain reconstruction of 'ל#הוון[' and 'א##[ רו'. The lexical glosses for 'נהירין', 'א', and 'חשיכין' are unclear. The translation conservatively follows the visible morphology and provided glosses where possible.",
+      "line_id": 30412,
+      "source_hash": "a7fd7eb53e7d052e39b3fca7bcd9a2b9fa9782b7f33613e07a08fbeb297142db",
+      "source_evidence_sha256": "e1f17975d4b97d4b94b9b6eaa0d17357f8eae2080a6d2e055d83b4b3fd252bfe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:11": {
+      "en": "And in all their knowledge [the just ones] were and in [the sons] of darkness they will go",
+      "notes": "Uncertain elements include the verb 'were' (ה##וון), the noun 'sons' (ב#נ#?י?), and the verb 'go' (יתע##ד##ון). The phrase '[the just ones]' is a reconstruction. The particle 'א' and the character 'ε' are omitted due to lack of translatable content.",
+      "line_id": 30413,
+      "source_hash": "dae9dd330d01c184a63c962d694dafba562f710bf7153879deae1814b5d474f7",
+      "source_evidence_sha256": "5cab67ad7534df59fd78c6042c55edf6f61beb66e3e7f760f0ca0a8b41de69eb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:12": {
+      "en": "Behold, all foolish and wicked darkness, and all the wise men and obscure light.",
+      "notes": "Several words are reconstructed or uncertain: 'רש##[ יע' (wicked), 'חשי ]ך#' (darkness), 'כל##[' (all), 'נהיר[' (obscure). The phrase 'all the wise men' is supported by repeated evidence.",
+      "line_id": 30414,
+      "source_hash": "1f0bda9f60259b1d8501cd66ebcff9a741e06bfbb24c86d32c8c74309cdecc4f",
+      "source_evidence_sha256": "f9b0d32ee3f2e4364af1351d6e72799ac493b7ad2464d1a10573938ef822e6e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:14": {
+      "en": "And to destruction, they were preparing. In this day, a stream to the people, its brilliance, and he made known to those who",
+      "notes": "Several words are uncertain or damaged, including 'י?הכון' (position 5), 'תנה ]ר##' (position 11), 'נהי?ר##ות' (position 15), 'אחו?י?' (position 18), and 'ל##[ ׳הון' (position 19). The character 'ε' (position 21) is untranslatable and omitted. The phrase 'they bowed down to' is supported by repeated evidence but not fully licensed by the visible text.",
+      "line_id": 30416,
+      "source_hash": "8d597aecc6e42597b276ca42ad6563c7174814a48a8290941ef7010e4d7daf00",
+      "source_evidence_sha256": "e8e8cacd9aa4f96ca9f83f60c3e04265824ec9f9c950a63753f578830c5a8210",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:15": {
+      "en": "And they knew from darkness, behold the whole sons of light and the whole",
+      "notes": "Uncertain reconstruction and unknown characters present. The phrase is fragmented, and some words are partially recoverable. The translation conservatively reflects visible lexical items without adding assumed subjects or connectors.",
+      "line_id": 30417,
+      "source_hash": "8bdf1d8da960f434a6b4ebc78f168096178e908c7d488b8093e8a867149a39de",
+      "source_evidence_sha256": "262fd70e5723ae7710accb9e3ef7d35ce1718869c84f2fd935a2087a8b3bb1e3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:16": {
+      "en": "sons of darkness and all sons of light",
+      "notes": "The transcription contains untranslatable characters (ε, ː) and a damaged final particle (א[), which are omitted from the translation. The phrase structure is fragmented, but recoverable words are rendered in order.",
+      "line_id": 30418,
+      "source_hash": "8188c3127f11b6caf8ee87c0b049ec0a5a41bb6d5d1b1a197ab507fe375ac437",
+      "source_evidence_sha256": "0ad05bf43e182a0c6ca1b7124b8c28c29bf58745f4279401be5e136032c19be4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:2": {
+      "en": "You will not become their whole path",
+      "notes": "The translation is uncertain due to damaged and ambiguous lexical items. The phrase 'every path' is supported by repeated phrase evidence, but its application here is contextual. The word 'אס' is uncertain and omitted from the translation. The final 'ε' is untranslatable and omitted.",
+      "line_id": 30404,
+      "source_hash": "cdf84e429b92f347fe5d9e64ce087c205171c2f2052d04338228ffb80e642146",
+      "source_evidence_sha256": "25fc6b4b3d4bd394e40f8c2061e070c2055dc8170cc3e8887e95516bd49f3141",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:3": {
+      "en": "They will be far from their ears",
+      "notes": "The transcription contains untranslatable characters (ε) at the beginning and end, which are omitted. The term 'אסיאנ׳הון' is uncertain and interpreted as 'ears' based on context, but this is not fully confirmed.",
+      "line_id": 30405,
+      "source_hash": "c7b12dac9f01e5ccf1ba9fbfe62ebc4f8728a6eadcccbc018ae9328e65428e6d",
+      "source_evidence_sha256": "bbbe6c3d209e468549d0e85aefd691c5359f7a4d2e00557743e756a15179dc8f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:4": {
+      "en": "They will not escape from death and from destruction",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed word (א[ בדנ). The final 'א' and 'ε' are omitted from the translation as they cannot be independently translated.",
+      "line_id": 30406,
+      "source_hash": "9bfaf855ab0cfed91fc30f4777e329cf552e6d124d80aa07d7ba1bc21fa6a533",
+      "source_evidence_sha256": "c4b686e816b33948693196493af557c9163776ef6486788f382c2a6d90161af4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:5": {
+      "en": "Well-being to him and upon the sons of blessing and joy",
+      "notes": "Uncertain characters and reconstructions present in the source text. The phrase 'Yahweh on' is a high-confidence constraint for the sequence 'להוה ע ]לי׳כון', but it is not directly translated here due to the strict evidence precedence rules. The translation conservatively retains the visible lexical items without adding unlicensed content.",
+      "line_id": 30407,
+      "source_hash": "6b6a20a20c48ad4d28aaac8eca9e58ad11c0b4608a4c3dad4bdcde4c465e29c6",
+      "source_evidence_sha256": "2cb88ffd803c3784e6c6f61c6db91071620d73a224418930815f5203d0ff4c42",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:6": {
+      "en": "to all generations of Israel to all eternities",
+      "notes": "The initial and final epsilon characters are untranslatable and omitted. The phrase 'every generation' is supported by repeated evidence. 'Of Israel to all' is a contextual rendering with moderate support. 'Eternities' is a plural form, consistent with the morphology.",
+      "line_id": 30408,
+      "source_hash": "cfcae70846e2d10f00d6f3707a4164ef07ca4aeb5f4c673ee1df2ac2cb333e76",
+      "source_evidence_sha256": "abab9f06b6be1807a3c29f1ca9f4d154ffa85674071951bfd47a1de0ac9f4b4f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:7": {
+      "en": "Jealousy of the lord who is hot in the sons of charity not walking in [no recoverable text]",
+      "notes": "Uncertain reconstruction of 'מר ]א#׳י' and 'חר#א'. The gloss for 'קשט' is unknown, so the translation omits it. The final portion of the transcription is damaged, resulting in '[no recoverable text]'.",
+      "line_id": 30409,
+      "source_hash": "90843c10bf0a4ab5b916615d947b3f4e58bf16d184a2d9d65f62a693f592bad2",
+      "source_evidence_sha256": "7036c354537b598699de732aa3a0f6182e5eeb651453871f8a54326f4526b91e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:8": {
+      "en": "You will meet the whole in the name of the sons of falsehood and not of the sons of ?",
+      "notes": "Uncertainty in transcription and glosses for several words, including 'שקר' and 'קשט'. The final 'ε' is untranslatable and omitted. Reconstruction and uncertainty in 'ת#תק[ רון' and 'בנ?[ י'.",
+      "line_id": 30410,
+      "source_hash": "649b040e02e3d43366a1bda0881b9b14dd24dffe7d04259af098c215fcd08698",
+      "source_evidence_sha256": "5aa69f76c4912b6515ba0236a7e4a15f2bef6e8289f064c120d1ee01e6661255",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f1ii_2:9": {
+      "en": "I [who] bowed down to the path, she swelled, I [who] knew to the ornament, behold all sons of light",
+      "notes": "Uncertain reconstruction and glosses for several words, including 'bowed down' (חוה), 'path' (ארח), 'she swelled' (צבת), 'knew' (ידע), 'ornament' (קשט), and 'sons of light' (בני נהור). The phrase 'I [who] knew' is supported by repeated phrase evidence, but its contextual rendering is uncertain. The translation conservatively preserves the structure and recoverable words, but many details remain unclear.",
+      "line_id": 30411,
+      "source_hash": "787f5894eba289faf3fcce29bff8fa3c164fdd1fe481267019e241fc82de43d9",
+      "source_evidence_sha256": "eae4a9dd3102cfc50394a8bec0219c90da14abeed8548058399c41e6ada117aa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f3:1": {
+      "en": "standing",
+      "notes": "The translation is based on the recoverable verb 'ע#מדין' (stand). The remaining characters are uncertain or untranslatable, with 'ח##[' and 'ε' providing no defensible English words. The translation preserves the visible lexical item and omits unsupported content.",
+      "line_id": 30419,
+      "source_hash": "bdcaf396d01da757179ac8fdef25a9a2282d453be263032e4fdbc0f1c2fdb4a3",
+      "source_evidence_sha256": "b84b78055707a899a7a2d9c0fe11e949d3ff6ad254c92d30472701503904cf6f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f3:2": {
+      "en": "to the day of an appointed feast",
+      "notes": "The phrase 'day of an appointed feast' is supported by repeated phrase evidence. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 30420,
+      "source_hash": "160751d5e03e1aea30eddadd446b54c5bda43053279464cf1081a4fa1b96c4b4",
+      "source_evidence_sha256": "f14f05cb5cbb85511a6d2398f8ff7e10180e0ff193548edb41356563c2281ba2",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f3:3": {
+      "en": "Remedy she",
+      "notes": "The translation is highly uncertain due to damage and unclear lexical items. The first word is reconstructed and may not be accurate. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 30421,
+      "source_hash": "b3f13ce824b2270b13d26807388cb2c0d4c0a56546a42bd549871097cd2354f0",
+      "source_evidence_sha256": "8d402ebc3792504d6071644dab01fc7f656d8ec6587db7c531586be1a9aa658c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q548 f3:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no clear lexical or grammatical content surviving. The first character is a reconstructed Hebrew letter, the second is an unclear symbol, and the third is a punctuation mark. No meaningful translation is possible.",
+      "line_id": 30422,
+      "source_hash": "fd104799eb425fcd6310bd7193dc126cd507ec4ea4166fa56bd87dcc8a4b14cd",
+      "source_evidence_sha256": "ab5312b75b710c7e42836b4880b7b171518765a702b68c3e19e587f56b9d66dc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

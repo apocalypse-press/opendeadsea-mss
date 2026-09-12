@@ -1,0 +1,157 @@
+{
+  "id": "KhQ1",
+  "label": "KhQ1",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 14,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "KhQ1 1:1": {
+      "en": "in the second year",
+      "notes": "The transcription contains damaged or uncertain elements, including a partial preposition 'ל#' and an untranslatable character 'ε'. The phrase 'in the second year' is supported by repeated phrase evidence and visible morphology, but the exact relationship to the following text is unclear due to damage.",
+      "line_id": 36593,
+      "source_hash": "5f38883ff564ebe0be45c082d71830a5b64438c0e6725985e6bf1122849b6d9a",
+      "source_evidence_sha256": "42dff142f91ea2ec30473addcbffa725519d7c184e0464e2e9c8990527d1bf14",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:11": {
+      "en": "and the",
+      "notes": "The transcription is heavily damaged, with only the conjunction 'and' and the object marker 'the' recoverable. The remaining text is uncertain and cannot be translated with confidence.",
+      "line_id": 36603,
+      "source_hash": "a03c776619e039f4a1747955eafe07133a53824dfd00d7ad0518e9259ec77f06",
+      "source_evidence_sha256": "7695ef7028673a7d6c738eb1a48e456216d99f5e2f343e359ca5e56245bb2a4e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:12": {
+      "en": "and in the hand of",
+      "notes": "The transcription is damaged, with a reconstructed and uncertain portion. The phrase 'in the hand of' is supported by repeated phrase evidence, but the final element is incomplete and cannot be confidently translated.",
+      "line_id": 36604,
+      "source_hash": "e19db72fa96fe80f84e8dfa9e249f8d804d3cd34555f62ca34b5f5eefa7781cc",
+      "source_evidence_sha256": "99fe17958b332724fbe0f20386d6d96e4b6df13cae911162961bd41334d7f96b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:13": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription is heavily damaged and uncertain, with no defensible English translation possible for the visible fragments.",
+      "line_id": 36605,
+      "source_hash": "283b334bf897fcc2176effd1886d39b0231af5e31f124bdc2f98cf71090a5137",
+      "source_evidence_sha256": "c1916252817ec37a90561b16924fd6e48ed1d690bc443f215fe0c57e443ddac5",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:14": {
+      "en": "Mercy of the servant from",
+      "notes": "The transcription is damaged and partially reconstructed. The term 'חסדי' is uncertain, but 'mercy' is a plausible interpretation based on context. The fragment 'ח##[ ני' is reconstructed as 'חני' but remains uncertain. The character 'ε' is untranslatable and omitted. The preposition 'מִן' is clearly 'from'.",
+      "line_id": 36606,
+      "source_hash": "a6db3761aa3589a3fad18e86ebe21bd8c1ca7c2f0089a27f092632ffe039592d",
+      "source_evidence_sha256": "852b48abf64b540b977d4c9de3f432af63231739ce3d1d17b70ca465004a72ab",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:15": {
+      "en": "window",
+      "notes": "The transcription includes an uncertain character 'ε' and a punctuation mark '׃' which are not translated. The word 'חלון' is translated as 'window' based on its lexical gloss.",
+      "line_id": 36607,
+      "source_hash": "dd1e16fc5039e741c93df63a369607f5421a27fdb5d659c7dfa3120bd1910ec7",
+      "source_evidence_sha256": "d7913edc94ce4a84321b5f421b08309781e712f1ec3ab0c8241530d817467892",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:2": {
+      "en": "In Jericho he gave Khani a son",
+      "notes": "The transcription contains a reconstructed word (ב[ ן) and an unknown character (ε). The lexical glosses for 'ירחו' and 'חני' are uncertain, but context suggests 'Jericho' and a proper name, respectively.",
+      "line_id": 36594,
+      "source_hash": "6247c47747384b34196e084ea263afc9573623ed9110068dbe5736394172fc89",
+      "source_evidence_sha256": "9a3d218b154b2b4d705a3960b2e092290cc86889e53d5443dbe1a4c8e8b1c8a9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:3": {
+      "en": "to Eleazar son of Nahmani",
+      "notes": "The transcription is partially damaged, with a reconstructed term and an uncertain character (ε). The phrase 'to Eleazar son' is supported by repeated evidence, while 'Nahmani' is a reconstructed proper noun.",
+      "line_id": 36595,
+      "source_hash": "8290c0564ca6c6a78ed25f45b97b34245b718bd572843a7e8a17172376a297b7",
+      "source_evidence_sha256": "0fe7a2dda8cdb47e51b29164ab4bb7ebd599d0f34cbae45445adc460314889ca",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:4": {
+      "en": "the kindness from [no recoverable text]",
+      "notes": "The final characters are damaged and cannot be translated independently. The word 'חו?לנ[' is reconstructed and uncertain, so '[no recoverable text]' is used in its place.",
+      "line_id": 36596,
+      "source_hash": "d0cd85c4cc69ffb66e682663b95afc6c14702e210bddb58f3a4b6785c6180d6c",
+      "source_evidence_sha256": "6a4d2daf45f39657c8949da67792ae8d87d57e9390c087b319759b006637c6f3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:5": {
+      "en": "from the this day to eternity",
+      "notes": "Uncertain transcription and reconstruction in 'the this' and 'eternity'. The fragment 'ε' is untranslatable and omitted.",
+      "line_id": 36597,
+      "source_hash": "15497e84f7d6d33cb4e691428ad026a1a861418ce917c128b55b7b8eb3b085ff",
+      "source_evidence_sha256": "01bef8880f30b913e14b5b3f48dadce3b2ab68b1ffd882faafe93d792bd7b70a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:6": {
+      "en": "and the object marker of the boundaries of the house and",
+      "notes": "Uncertain gloss for 'תחומי#?' and damaged final character.",
+      "line_id": 36598,
+      "source_hash": "1851f2c21e142a3608a2573248d63684d2aa86c73ad698012b471156b05cefab",
+      "source_evidence_sha256": "53c4ad9e94dee5cb0ed1629d6d0a5bd33b3d68fa92cd1178becf4f6942ef3e68",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:7": {
+      "en": "and the figs the olives",
+      "notes": "Uncertain reconstruction of 'olives' due to damage in the source text.",
+      "line_id": 36599,
+      "source_hash": "99be5642640e97e93caf69fa42f3c8557c566e5134263ee8ca732d2afb813879",
+      "source_evidence_sha256": "ab23e274bd8d1a07db543194b41d6c9c497fc0be6225c58f90998f5f31b434e8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:8": {
+      "en": "And as filling to a gathering",
+      "notes": "Uncertainty in the transcription and reconstruction of 'מ##לות׳ו' and 'י?ח#ד#['. The final characters 'ε' and '׃' are omitted as they cannot be translated independently.",
+      "line_id": 36600,
+      "source_hash": "ff50a47ccd1a247fe38dc805d12d7fe4b159df5f8408a2f2a2f7d02706a40642",
+      "source_evidence_sha256": "2e10ea48cd3c560c9cb0f279c93e577aae770ea1c0424be7750c3886bfc9a53c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "KhQ1 1:9": {
+      "en": "and [no recoverable text]",
+      "notes": "The transcription is heavily damaged, with only the conjunction 'and' (וְ) partially recoverable. The remaining characters (ח##נ#?י#?ε) are too fragmented to yield a defensible translation. The uncertain lemma 'חני' has no trusted gloss, and the final character 'ε' is untranslatable in this context.",
+      "line_id": 36601,
+      "source_hash": "9dbaee0d490512434db9ba93b97a31e23b519aacdfc6d9ee08431e2f30218032",
+      "source_evidence_sha256": "c7bb40c9188ebdf6a50b5ca2b161b4c11bbd8d04f845b8590a4eaa40aa0e129a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

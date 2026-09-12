@@ -1,0 +1,91 @@
+{
+  "id": "7Q6",
+  "label": "7Q6",
+  "name": "7Q6",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 2,
+  "line_count": 4,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 4,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q6/",
+  "lines_with_text": 4,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q6 frg. 1 line 2",
+          "text": "ειτ",
+          "source_text": "]ε̣ιτ··[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q6 frg. 1 line 3",
+          "text": "λη",
+          "source_text": "]·λη̣··[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "frg. 2",
+      "lines": [
+        {
+          "ref": "7Q6 frg. 2 line 1",
+          "text": "τορ",
+          "source_text": "]το̣ρ̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q6 frg. 2 line 2",
+          "text": "ονφ",
+          "source_text": "]ονφ̣·[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

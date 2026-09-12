@@ -1,0 +1,187 @@
+{
+  "id": "4Q444",
+  "label": "4Q444",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 17,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q444 f1_4i+5:1": {
+      "en": "And I from fear of God in knowledge of trustworthiness and he opened mouth and from the spirit his holiness",
+      "notes": "Uncertain elements include the lemma 'אֵל_5' (position 5), the damaged particle 'מ#' (position 12), and the reconstructed unknown symbol '# [' (position 15). The Greek letter 'ε' (position 16) is omitted as it cannot be translated independently. Phrase evidence supports 'the spirit his holiness' and 'he opened mouth'.",
+      "line_id": 22028,
+      "source_hash": "45ed5739da0ae0280c9776e100095e415ec0bf61a1314c14f344256953f967eb",
+      "source_evidence_sha256": "8fb44cc09df841c697662edcccfc52afc8f21c35c89742e2dfac476a2e05f0fa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:10": {
+      "en": "just behold",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a possible 'behold' (אר##ו#?[) and an unknown character (ε). The translation reflects recoverable words in order, preserving uncertainty without speculative additions.",
+      "line_id": 22037,
+      "source_hash": "9f7cdfb8a17dedfdff36df93e475fe85035584e2f0586edf18f9818c553c978d",
+      "source_evidence_sha256": "8f0c0d3f852d79c97788561deaf17470ef4f21a4324453520e09af7277b10180",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:11": {
+      "en": "an abomination",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The word 'תועב#[ ה' is identified as 'תֹּועֵבָה' (abomination), but its reconstruction is uncertain. Other elements (ε, ] # ד##ת, ε, ׃) are either unknown or provide no recoverable text. The translation reflects only the identifiable lexical item.",
+      "line_id": 22038,
+      "source_hash": "648d6b47a57695b66e3f3b536d0d751318e2be114e08f86e9c4efbd452e0898c",
+      "source_evidence_sha256": "c2364e135a7a328518f11c4964287b3204deb1ef5edaee50f7a8d63ebcbab6e8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:2": {
+      "en": "Trustworthiness to all these And they will be to winds of strife in her structure of portions god",
+      "notes": "Uncertain transcription and reconstruction in multiple words. The phrase 'all these' is supported by repeated evidence but has low pattern support. The verb 'be' is translated conservatively without adding a subject. The word 'מבנית׳י' has no trusted gloss and is translated based on visible morphology. The final 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 22029,
+      "source_hash": "9f7839f98206dff88f24901658e40bbb569ed5d6d3cc7194c4b85c5449eb78c9",
+      "source_evidence_sha256": "a57f9d8cd6677c3ac2a3e5e23398b6adbd709b355cd753e26cfe50d49ea2e260",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:4": {
+      "en": "And you shall be strong in the portion of God and to fight against the spirits of guilt and not",
+      "notes": "The transcription contains uncertain and reconstructed elements, including the initial 'ε', the damaged ']ו?ה', and the uncertain 'לו#?א'. The final 'ε' and the reconstructed '#  # [' are omitted from the translation as they cannot be independently translated. The phrase 'ברוחירשעה' is translated as 'spirits of guilt' based on the provided glosses, though the exact meaning remains uncertain.",
+      "line_id": 22031,
+      "source_hash": "0ee0e434d094c083b703fb1142d6793f33091da1f6c4cf8075d369902ffc4c0c",
+      "source_evidence_sha256": "8c3bbaae82e80cfd784d06694db749bc25ee05ba09b7e5f8e8d058a4665fe332",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:5": {
+      "en": "to the claims, cursed",
+      "notes": "The transcription is heavily damaged, with several uncertain and reconstructed characters. The word 'ε' is untranslatable and omitted. ']ל##[' is reconstructed as 'to'. ']ת#' is uncertain and omitted. 'ד#יני׳ה' is translated as 'claims' based on the lemma 'דִּין'. The final word 'ארור' is translated as 'cursed'.",
+      "line_id": 22032,
+      "source_hash": "cedbe39e8321095f9d94c9a9213c6548906a4eaa0de0452af381bf4d289687e6",
+      "source_evidence_sha256": "81056ca6ccf688f01fd07683166c419135fd67ffd0a427b11ef7c73eea7f1c10",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:6": {
+      "en": "be sober the trustworthiness and the justice",
+      "notes": "Uncertainty in the transcription and gloss of 'ר#ו?ן?' and 'א##מ##ת' limits translation confidence.",
+      "line_id": 22033,
+      "source_hash": "768902aa088c29a6881bad4688500f9f60e083c7d19903ed581541562a8479f0",
+      "source_evidence_sha256": "1d322ba2e0ae1d9ac71c6b36146985d1d6e432a36fb4cd5aec048debdb3e9f02",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:7": {
+      "en": "until the completion of her dominion",
+      "notes": "The transcription contains uncertain and damaged elements, including an unknown Greek character (ε) and a partially preserved Hebrew word (]ה##). The translation focuses on recoverable words: 'until' (עד), 'completion' (תום), and 'her dominion' (ממשלת׳ה). The Greek character and uncertain Hebrew fragment are omitted from the translation. Uncertainty in the transcription is noted here.",
+      "line_id": 22034,
+      "source_hash": "676f928b40a119b59e14cd7d5f39fee83ae7a975057ee4cf5360ff495722adc1",
+      "source_evidence_sha256": "927403d6d55ca23cfb1816a869fdbcff35508acb85a8d2f5bc95f1e2cab9ef6b",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:8": {
+      "en": "bastards and wind of uncleanness",
+      "notes": "Uncertainty in transcription and lemma for 'מ ]מ##ז?רים' and 'ר#וח'; 'ו?' is uncertain but likely a conjunction; 'ε' is untranslatable and omitted.",
+      "line_id": 22035,
+      "source_hash": "f637207d366069c2a3365a649c3dfc8dcda52a81c3ac92c6278dc06594459722",
+      "source_evidence_sha256": "d4b5e4f74747f7ed6cacd3ca3635af5c7e8e4e3b21699171294dd81d999a6fa5",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f1_4i+5:9": {
+      "en": "and the thieves",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The word 'גנ?ב#[ ים' is reconstructed as 'thieves' based on the lemma 'גַּנָּב' (thief) and its plural form. The initial 'ε' and other fragments are untranslatable and omitted. Uncertainty remains due to damage.",
+      "line_id": 22036,
+      "source_hash": "c1d2c98056042d6e444c8eda164af153cf7dc8a52f09f45d00c88faaf1913fe7",
+      "source_evidence_sha256": "978155518fa61c176f1a79fbe1e524d199beebbb8c9ff048ea2a303eaba39b67",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f4ii:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription is heavily damaged and reconstructed, with no clear lexical items surviving. The visible characters do not form translatable words, and the context-free glosses are unhelpful. The fragment is too uncertain to propose any English wording beyond this placeholder.",
+      "line_id": 22043,
+      "source_hash": "fe1cbfb0545061bf115748483509115c562e7fceb47c49f82f81379f82c4c9a4",
+      "source_evidence_sha256": "3965e79a5905b3999b2a88c12aa1474bdae715863d37de0b3858de86e8cdcfde",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f4ii:2": {
+      "en": "flame",
+      "notes": "The transcription is heavily damaged, with only the word 'flame' recoverable. The second character 'ε' is untranslatable and omitted. The reconstruction of the first word is uncertain.",
+      "line_id": 22044,
+      "source_hash": "2b35fe85b07e03cccd42df9b2576e6fe09cc9c652f1d7221e461e726c4ed92de",
+      "source_evidence_sha256": "35691669142f4885388687313e4c4ea07c9776ea05b92baf045d818335199b9f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f4ii:3": {
+      "en": "in not",
+      "notes": "The transcription is damaged and uncertain, with a reconstructed word and an unknown character. The translation reflects the recoverable words 'in' and 'not', but the overall meaning is unclear due to the damage and uncertainty.",
+      "line_id": 22045,
+      "source_hash": "4348bf01e676b56577147e4379e6eb61b181ca43ba5eb2028d81e4488726ff66",
+      "source_evidence_sha256": "c7133cb094d4938c3cffd4c71a7890a5ea4aeb96a209e595cb4c0dbc7b425433",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f6:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε] # [ε) with no recoverable lexical content. All words are marked as unknown or reconstructed with uncertainty.",
+      "line_id": 22039,
+      "source_hash": "0a31e94b6ef512ae310c8613e4b055573336029e3e215701062990524ecd116e",
+      "source_evidence_sha256": "5e6c3e5d812f364f4eb822d6274ddeea2e1ad0225887d0f3ba02c4febdf585f0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f6:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or too fragmentary to interpret.",
+      "line_id": 22040,
+      "source_hash": "fbda46b5ad98c8f307d4c81a368a632e74b07a6fe670d61a75cf3e48f0556d97",
+      "source_evidence_sha256": "2f42e59f61ffcf07814eb62603a99689dd2237bddcd598dab4b2222ef75704da",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f6:3": {
+      "en": "cursed",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. Only the word 'ארורה' (cursed) is recoverable with confidence. The remaining fragments do not provide sufficient evidence for further translation.",
+      "line_id": 22041,
+      "source_hash": "8ac51c4e994eb4ca1458f0b4337ad1d48635c8be3c12dd02c5e68a0475cb6249",
+      "source_evidence_sha256": "114c70926b03024dc662cf02d9445e4a95f5819ecc496216bd9b82a9f222b158",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q444 f6:4": {
+      "en": "a hand winds trustworthiness",
+      "notes": "The translation is highly uncertain due to fragmented and ambiguous source material. The phrase 'that a spirit' is a repeated pattern but lacks direct evidence here. The final punctuation mark and uncertain characters are omitted from the translation.",
+      "line_id": 22042,
+      "source_hash": "d086922396cc5c2b50111f33ff6148dacaffcf1d882a5b891e5d7b32bb5bcbd2",
+      "source_evidence_sha256": "4f8c954af30ba091e46e22a8685266fe0217d20a98834cd8c4ed9df347f6e220",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

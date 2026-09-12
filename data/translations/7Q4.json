@@ -1,0 +1,64 @@
+{
+  "id": "7Q4",
+  "label": "7Q4",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 6,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q4 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The only surviving character is a Greek letter (eta) with no clear lexical or contextual meaning in this fragment.",
+      "source_hash": "05016979d4e105c1c4f1dea60807794049e10dd8017a7091f717cb439962b43f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q4 frg. 1 line 2": {
+      "en": "of the",
+      "notes": "The Greek word 'των' is a genitive plural article, typically translated as 'of the' in English. No uncertainty or reconstruction is present.",
+      "source_hash": "0646847549a36bb9044773863fd402cc1224a0a22760b6a4a0ab42b21d79b619",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q4 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The surviving Greek transcription 'νται' is too fragmentary to yield a defensible English translation.",
+      "source_hash": "bb8ce83e35256e52f992f0f911b9781ed3c9b351132a69243054f3908f5f4d6f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q4 frg. 1 line 4": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'πνευ' is too incomplete to yield a defensible translation. It likely represents a damaged form of a Greek word related to 'πνεῦμα' (spirit, wind), but the surviving characters do not provide sufficient evidence for a meaningful English rendering.",
+      "source_hash": "7680612c9e44a9536d9689034c8d5fe527938fef612d14b2bc2efd1d9a4ce247",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q4 frg. 1 line 5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription 'γιμο' is uncertain and lacks sufficient context or lexical evidence for a defensible translation.",
+      "source_hash": "cbb1b8d0a5910dc0658aabe4ed5a42fa79480ef780094d12184b502721dcf7b2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q4 frg. 2 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The Greek fragment 'οθε' lacks sufficient context or identifiable lexical meaning to produce a defensible translation.",
+      "source_hash": "40ccd1c66614dd080fecc66dae15857364efab8b861a5a7bac691a09da26322e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

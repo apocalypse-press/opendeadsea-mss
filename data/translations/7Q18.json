@@ -1,0 +1,24 @@
+{
+  "id": "7Q18",
+  "label": "7Q18",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q18 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The only visible character is a Greek letter epsilon (ε) with no clear lexical or contextual meaning in this fragment.",
+      "source_hash": "927a5cffbb805d7234e1b26f38283f2ec778934197104dd2c2cbbc482b7a7a35",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": "4Q255",
+  "label": "4Q255",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 24,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q255 f1:1": {
+      "en": "to life letter high official the gathering",
+      "notes": "Fragmentary and uncertain transcription with multiple damaged or unclear words. The translation reflects recoverable lexical items in order, but the exact meaning and syntax are uncertain. The word 'ε' and ']ם##' are not translated due to lack of clarity. 'ל#[ח ]י?׳ו?' is partially reconstructed as 'to life' with uncertainty. 'ספר' and 'סרכ' are translated as 'letter' and 'high official' respectively, but their context is unclear. 'ה' is translated as 'the'. 'יחד' is translated as 'gathering'.",
+      "line_id": 9587,
+      "source_hash": "da590fd8aa830710e81d7b6f601194446a718abe127db4aa06f267c3bb5c4ddd",
+      "source_evidence_sha256": "e7bd27facaf5833dbdc230e9d08e2488ee010c6746209b565af8834ba2ec41af",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f1:2": {
+      "en": "To inquire of God with all heart and all being to make",
+      "notes": "Uncertain reconstruction at the end of the line. The phrase 'with all heart' is supported by repeated evidence, while 'all being' is a plausible but less certain continuation.",
+      "line_id": 9588,
+      "source_hash": "fa8c239f5c4fe294882eff774f9aa5a827cf4d3fc30287d763c225f7dfb929ab",
+      "source_evidence_sha256": "f08f5f1b8ea88746f88698029cdccccc1be104816848b918a11d546ce16adad1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f1:3": {
+      "en": "the good and the right before his face as he commanded by the hand of Moses",
+      "notes": "Uncertain reconstruction of 'hand' (position 12) and 'Moses' (position 13). Phrase evidence supports 'by the hand of Moses' with high confidence.",
+      "line_id": 9589,
+      "source_hash": "c1298d3512b6235f1d18b43a91d4cdb9cab741320d266464240337fcaab5a14e",
+      "source_evidence_sha256": "d0e02c6d06c0682cd4188c156cc100ab1c1cb104694e27c496cba032857595f2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f1:4": {
+      "en": "And in the hand of all his servants, the prophets, and to love all which",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'you love all' is supported by repeated phrase evidence, but its inclusion is uncertain due to damage. The preposition 'to' is added for grammatical coherence but is not directly supported by the text.",
+      "line_id": 9590,
+      "source_hash": "72b24bae025d35880e9a7245e1d9b7d01c6278e040aeca4cf42ff18fb20a1fcf",
+      "source_evidence_sha256": "be7a2c8555ff0e6f4b9ab8102f5ca17d8957caf8834bc2bdef13780adcdcaa52",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f1:5": {
+      "en": "He examined to hate all that he rejected to be far from all",
+      "notes": "The translation reflects the visible morphology and lexical glosses, with uncertainty in the reconstruction of 'מא ]ס##' and 'ר#[ חוק'. The phrase is fragmented, and the translation conservatively preserves the recoverable elements without adding conjectured material.",
+      "line_id": 9591,
+      "source_hash": "195a288290515ae756968307016c1779789f0ecc657d9ea75d70781d6a4633e5",
+      "source_evidence_sha256": "000aa79698db09c1d2bdc8e9533530ff36d1c91fc721a9ac81f58ae773c47c47",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f1:6": {
+      "en": "Evil and to cling in all the work good and to make trustworthiness",
+      "notes": "The translation reflects all recoverable words in order, with uncertainty in the final conjunction and preposition. Phrase evidence supports 'in all the work' and 'all the work', but the former is chosen due to its higher pattern support and inclusion of the preposition. The final verb 'make' is reconstructed and uncertain, as indicated by the transcription and metadata.",
+      "line_id": 9592,
+      "source_hash": "506a144402edf8a0bffeb68860b9fdb91cd87358e46bca673bbfac15592f4d31",
+      "source_evidence_sha256": "930cbf136bd22a6efcacb21426e296ea761c6754430b0ecc44a3a13e19f8fc08",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:2": {
+      "en": "Their sins and in wind uprightness and humility he will cover sin and in humility",
+      "notes": "Several words are uncertain or reconstructed, including 'sins' (עונו?ת##׳ו), 'wind' (רוח#), 'uprightness' (ישר#), 'humility' (ע#נו[ ה), and 'sin' (חט##[ ת׳ו). The translation follows the visible transcription and morphology where possible, with notes on uncertainties.",
+      "line_id": 9594,
+      "source_hash": "ac00930e369f5b43ba61897669039a4d65cbe92123fc8eafc201526195eae3a6",
+      "source_evidence_sha256": "9c7c75dcc311a2b8cf48c8eb8ba8be29a7ee71ffedf390060c4fb9102f59235a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:3": {
+      "en": "His soul to all portions of God will be clean in the flesh to spatter upon him",
+      "notes": "Uncertain reconstruction of 'בש#[ ר׳ו' as 'flesh'; uncertain gloss for 'חוק##י' as 'portions'; phrase evidence supports 'he will spatter on' for 'הזות עלי׳ו'.",
+      "line_id": 9595,
+      "source_hash": "5ceff26546a14edb8a73775cf900a8e84aae55d71879fcc92ecd833b1f60a851",
+      "source_evidence_sha256": "7b63ac5cb03eca1b97630b2911e49af08766db679ef9d11981a25cf0f049f993",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:4": {
+      "en": "water of impurity and to be holy in water and and his foot he establishes",
+      "notes": "The phrase 'water of impurity' is supported by repeated phrase evidence. The verb 'be holy' is uncertain due to damage. The preposition 'in' and the following 'water' are uncertain. The noun 'foot' is reconstructed. The verb 'he establishes' is certain.",
+      "line_id": 9596,
+      "source_hash": "50fd3bf1fbc5023c436fc70ba9a9638b58ad0cbed13566fbc596890ea7bb7496",
+      "source_evidence_sha256": "8cd12ca98287c10ecb444d4e751aece973397f23f674e0da87090b0497c18a24",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:5": {
+      "en": "To walk blameless in all ways of God as he commanded",
+      "notes": "Uncertainty in transcription and reconstruction affects 'ways' (ד#ר#כ#י#?) and 'God' (א##ל##). The relative particle 'which' (אֲשֶׁר) is reconstructed. Phrase evidence supports 'walk blameless' and 'in all ways'.",
+      "line_id": 9597,
+      "source_hash": "7a84f1aabac796a0591ccf2d7a75b0eed5f12d7049429bf4cdaf3bd2cf76f35c",
+      "source_evidence_sha256": "14177de9e587407ec6717f3fa78431fa2d14e9066c91ea46eef3aecdc7ef1833",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:6": {
+      "en": "to appointments attestations and not to turn aside from right-hand side",
+      "notes": "Uncertain reconstruction of 'not' (ל##[ א). Uncertain gloss for 'turn aside' (ס##ו#?ר##). Uncertain gloss for 'right-hand side' (י(# מ #)י?ן).",
+      "line_id": 9598,
+      "source_hash": "94ba42a65536b60045653ce15f4bdedfeb23102a62e0220979421b972a03e6a9",
+      "source_evidence_sha256": "8b143776c00f7bcf938af023b89227ac0927cd03ff3d8e04b7b096dfdce2045b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:7": {
+      "en": "And the left-hand side and there is no marching upon one of all his words",
+      "notes": "Uncertain transcription and reconstruction in positions 1, 2, 4, 6, 7. Phrase evidence supports 'one of all' and 'all the words'.",
+      "line_id": 9599,
+      "source_hash": "98fca3e4247ef0acfd7f5ab86db0ec173ffe1021fd0e64fc9f28f8de422266c6",
+      "source_evidence_sha256": "55eb04b7cb5c32a731e52cb6327b6389be48ffd4d34354ed998044b459b87cda",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:8": {
+      "en": "Then he desired in the atonements of incense and it was to the covenant",
+      "notes": "Significant uncertainty due to damage and reconstruction. The verb 'desired' (רצה) is uncertain. The preposition 'in' (ב) and the noun 'atonements' (כיפורים) are damaged. The conjunction 'and' (ו) is incomplete. The verb 'was' (היה) is uncertain. The preposition 'to' (ל) is reconstructed. The noun 'covenant' (ברית) is certain but the preceding text is damaged.",
+      "line_id": 9600,
+      "source_hash": "c8f789650f05c2a27edc37e85cc79275a4112895fa2accfc7a14e17163baa2c7",
+      "source_evidence_sha256": "7609e61fc5242ee9bbfca85959e3436e1b8a9142c2d113e20d37bbdd851dfcbf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 f2:9": {
+      "en": "a gathering of eternities",
+      "notes": "The transcription is heavily damaged and reconstructed, with uncertain readings. The final characters 'ε׃' are untranslatable and omitted.",
+      "line_id": 9601,
+      "source_hash": "34b5b5747278b20b5eb9808225f82a6cde641e6f79aa28c29670d1aea028993c",
+      "source_evidence_sha256": "f0724a35c017a8924062f48b8ae9fc77923772b0ce4cbc7081fa9276d9902b7d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fA:1": {
+      "en": "multitude",
+      "notes": "The transcription contains uncertain and reconstructed elements, including an unknown character 'ε' and a damaged final character ']פ##'. The word 'רוב' is reconstructed and uncertain, but its gloss 'multitude' is retained as the most context-free option.",
+      "line_id": 9602,
+      "source_hash": "581067fcf7c411935d4d07a884cdd55473d49246aed2fa72a8a1ff8e58ebc3f2",
+      "source_evidence_sha256": "b16598533eb41312a4d2cb023f02df466662017a7a28128735f417069f8858c0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fA:2": {
+      "en": "ways of a man",
+      "notes": "Uncertain due to damaged transcription and ambiguous phrase evidence.",
+      "line_id": 9603,
+      "source_hash": "209cd6803a86ec229b23ca6979a1ab30ac5c398e082cf2c23680f4f1d90b2732",
+      "source_evidence_sha256": "83b84f9b3f5f0fd0d0977afd843b10bafd503e24a3212b2a8b176609d27d104f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fA:3": {
+      "en": "to prosper evil",
+      "notes": "The initial 'ε' is untranslatable and omitted. The verb 'השכיל' is in the infinitive construct form, indicating purpose or result.",
+      "line_id": 9604,
+      "source_hash": "df4a35c6e0f2eb9a1a07256d7f6244a675c0279e7eb1abf627fb5ff6c0085a9d",
+      "source_evidence_sha256": "6ed3514f27cfd6ac72bfdea75b4b4cef538708dc85963d6ff26d1b9be08c2bbe",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fA:4": {
+      "en": "the whole wind the sons of a man",
+      "notes": "Uncertainty in transcription and glossing affects 'ε', 'ה##', 'כ##ל#', 'ר##וח##ו#?ת##', and 'בנ#?י'. Phrase evidence suggests 'every wind' and 'the son of Joash', but the latter is not supported by the visible text. Translation retains all recoverable words in order, with natural English syntax.",
+      "line_id": 9605,
+      "source_hash": "cc133159f6a2cab5daac0e80cbfda96ad7e2de4560f157a0abb3dd3050866299",
+      "source_evidence_sha256": "a48e20eb815eaae536667bab2f11dbcb4f2384ecaa34d09b4c38f0417294843a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fA:5": {
+      "en": "light and darkness",
+      "notes": "The transcription contains uncertain and reconstructed elements, including damaged or unclear characters. The translation reflects only the recoverable lexical items 'light' and 'darkness', connected by 'and'. All other elements are omitted due to uncertainty or lack of defensible translation.",
+      "line_id": 9606,
+      "source_hash": "129f287b6ccddd4ab5b0c09d7ed977ef825bc568eb4daaac1f264be6b8e1f814",
+      "source_evidence_sha256": "1c7676e03d0bde846966d8735b7f99c5703bd128c3ca0edb3722e3516f697fc8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fB:1": {
+      "en": "to [no recoverable text]",
+      "notes": "The second and third lexical units are damaged beyond recovery, with the second being a reconstruction and the third lacking any identifiable content. The translation preserves the recoverable preposition 'to' and indicates the loss of the remaining text.",
+      "line_id": 9607,
+      "source_hash": "680bd45c5ef3c7b856e72fa14f8cf620af156f09a9bc3f876dd78d37e55b302e",
+      "source_evidence_sha256": "85821257dc3cfcd3eae64610a5e03641d5370c59a81290be8fc3949d64a8226d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fB:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible.",
+      "line_id": 9608,
+      "source_hash": "75bc51732cded2943542c6ee13b5cc6f511359c798fbf180bc156089734e57a4",
+      "source_evidence_sha256": "637b64c28337a634492c82b777b48f44515317a18310b2f7a97f6f603819fedf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fB:3": {
+      "en": "to [no recoverable text]",
+      "notes": "The second and third lexical items are damaged or uncertain, with no trusted gloss available. The translation reflects the recoverable preposition 'to' and signals the loss of the remaining text.",
+      "line_id": 9609,
+      "source_hash": "7793d6c302fa47d7c6b3f6d926ee1db0b9fff72aaeb49fc6e267c28cd58ecd98",
+      "source_evidence_sha256": "ab3f0be2f313209005f0a724581885c059e23127f77192c6f312665ee86a9bef",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fB:4": {
+      "en": "spread out",
+      "notes": "The final character 'ε' is untranslatable and omitted.",
+      "line_id": 9610,
+      "source_hash": "b1a516adf4ccd20bef2648817b7a7d4d649a202edb2ceeba55d16cfe8a971b98",
+      "source_evidence_sha256": "b4eb0efaeef80e9b3c022719741f1400ec74d143d5cc3eda5c40508633e50d37",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q255 fB:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with only a reconstructed preposition 'to' and untranslatable fragments. No defensible English words survive.",
+      "line_id": 9611,
+      "source_hash": "e02a9649f8696d9fc0c50448833425c9e93260196b9b496c886ebaed3dc4a5a2",
+      "source_evidence_sha256": "a4768327556f50633776bedc11ed5decd9399a888b78ff7b0e4fc87489607090",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

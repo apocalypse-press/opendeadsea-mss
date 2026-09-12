@@ -1,0 +1,427 @@
+{
+  "id": "4Q54",
+  "label": "4Q54",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 41,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q54 f1:1": {
+      "en": "and capitals upon the two pillars even from the top from the side the belly to Eber",
+      "notes": "The initial character ε is untranslatable and omitted. The phrase 'the two the pillars' is supported by repeated evidence, but 'the' is redundant in English and omitted for fluency. The relative particle 'which' is implied by context but not explicitly recoverable, so it is omitted.",
+      "line_id": 45290,
+      "source_hash": "4dec7572e6625b68d57337238d07e5d8811f83f6a1bf396d7059a2a5825dc79d",
+      "source_evidence_sha256": "e905c70a36766436d26a12b8f165cb1f0922b8b28e04534b53f0e6b9924794df",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f1:2": {
+      "en": "A net and the pomegranates two hundred rows surrounding the capitals of the second and he raised the pillars to the porch",
+      "notes": "Uncertain reconstruction of 'עמו?ד#י?ם##[' as 'pillars' and 'אלם' as 'porch'. Phrase evidence supports 'the pomegranates two hundred' and 'capitals of the second'.",
+      "line_id": 45291,
+      "source_hash": "10959556924e4838c02e47d0f7fcd56f6e31f7e21b88651e449f94a534bd0c76",
+      "source_evidence_sha256": "73e9b918855f1715d4b2da02d3db040ac3edf2be41da137deab6133b60b08870",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f1:3": {
+      "en": "The palace and he raised the right-hand pillar and he called its name Jakin and he raised the left-hand pillar",
+      "notes": "Uncertain reconstruction of damaged text in 'the left-hand pillar' and following verb.",
+      "line_id": 45292,
+      "source_hash": "358c7914b7df5ff8b9a9f22720dd97300883bcce404ffdfb0a0cf97f64f7cc79",
+      "source_evidence_sha256": "cb00515e14ea9b643ddf3c96b9fc20cae94faa4a14c2da3675112d5e690b9c1f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f2i:1": {
+      "en": "Three were turning northward, and three were turning westward, and three were turning southward, and three were turning eastward, and the sea.",
+      "notes": "The text repeats a pattern of 'three turning' in different directions, ending with a reference to the sea. The phrase evidence strongly supports the contextual renderings for each directional turn. The final 'and the sea' is a literal translation of the surviving words, though its connection to the preceding turns is unclear.",
+      "line_id": 45293,
+      "source_hash": "054c7ccc8ef9b4fed42aef668a0a147bf9e9bceae53990a92aab5699fe109c19",
+      "source_evidence_sha256": "9a4701376343ac84b5e800f88daf2bf5ea73a26ac42e2fd27870bbb5fe7de36c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f2i:2": {
+      "en": "upon them from above and their back house and thickness span and lip as work of lip of a cup blossom of a lily",
+      "notes": "Uncertain reconstruction at position 16. Phrase evidence supports the sequence 'work of the lip of a cup blossom of a lily' but the translation maintains word order.",
+      "line_id": 45294,
+      "source_hash": "b4f107f79dcc0eae241fb53c1e88b60488dff87d4bb98b3dd0a833e60d5ee9cf",
+      "source_evidence_sha256": "8189ecb00fce8fd7b73805fbdbc8d40e909397a8afa79203587ff0b0162d3d10",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f2i:3": {
+      "en": "Thousands, a daughter will comprehend. And he made the stands ten, bronze four.",
+      "notes": "The phrase 'a daughter will comprehend' is a reconstruction based on the provided words. The phrase 'the stands ten' and 'bronze four' are supported by repeated phrase evidence. Uncertainty exists around the word 'מכנו' due to damage, but it is translated as 'stands' based on contextual evidence.",
+      "line_id": 45295,
+      "source_hash": "0a577ad99ba2fc3909fa1917926d4678c98355c43526767708765ad8e19f942f",
+      "source_evidence_sha256": "6fb49599b2e5826792136d02410c9c232ded1c0d6cfa30f1168d2b789214560e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f2ii:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no clear lexical or grammatical structure recoverable. The visible characters do not form a translatable unit, and the reconstruction is speculative.",
+      "line_id": 45296,
+      "source_hash": "85efe8e725920da1005ba7351215517d6ce6bb1e7885c4009fc60ccc4d16d76c",
+      "source_evidence_sha256": "e0f854f863269b05761150a6908a9c744745dd7c0474a7b5845e49aa23f97eb5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f3_4:1": {
+      "en": "And cherubs and upon the cross-bars thus from above and from under to lions and to cattle to wreaths of the deed of descent and four",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'to wreaths of the deed of descent' is uncertain due to damage and reconstruction in the source text.",
+      "line_id": 45297,
+      "source_hash": "3ebd77c2c3f31c83a80cb1a9cb7b65f420d48a6b8f604d6767117b5e21f5fd55",
+      "source_evidence_sha256": "9d820cb9fa58f7ea890df17827abb07586b0dc2351ecc2a27b20f691b37a1674",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f3_4:2": {
+      "en": "Wheels of bronze to the stand the one and axletrees of bronze and the four feet to its shoulders from the under part of the basin",
+      "notes": "Reconstructed text in positions 1 and 14. Phrase evidence applied to positions 4-6 and 11-12.",
+      "line_id": 45298,
+      "source_hash": "62f5555167f21f84efa5fddf087a5fca6da802a5b0af1bcbbcedc1c3e8b8ef78",
+      "source_evidence_sha256": "3c12106d345abcb231a3970286fff9248aebef53590175bdb6c88d84ff4a4ab4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f3_4:3": {
+      "en": "the shoulders poured from Eber of each wreath and from the mouth to the capital and",
+      "notes": "Uncertain reconstruction and damage in multiple positions. Phrase evidence partially supports 'of each wreaths' and 'side of each' but lacks sufficient context for definitive translation. Surviving text is fragmented and does not form complete clauses.",
+      "line_id": 45299,
+      "source_hash": "ae94623e89fe6fe30bd32162eda3384e083f5d6a48525e1c42e620741cc85bdc",
+      "source_evidence_sha256": "051c581443fcd7ebcb7a45023e65d50a2e8762ac4bba1ad859b1553dd99a4f52",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:1": {
+      "en": "The deed thus: one cubit and half of the cubit, and even upon the mouths of the carvings and their bulwarks are squared, not",
+      "notes": "The phrase 'half of the cubit' is supported by repeated phrase evidence. The translation conservatively follows the visible morphology and lexical glosses, preserving the structure and content of the source text.",
+      "line_id": 45300,
+      "source_hash": "4f7f86d6c4f20b1d8c9da8ee7133242c18bc938a7e7d5d65656fa67f726f48a7",
+      "source_evidence_sha256": "3312c602be6dea54cc9adc40901194c4e39253db4896318bb53eb253adcbaf30",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:10": {
+      "en": "The places and he gave the places five upon the shoulder of the house from the right-hand side and five upon the shoulder of the house",
+      "notes": "The phrase 'five upon the shoulder of the house' is a repeated pattern with high support, reflecting the dominant contextual rendering of positions 17-19 and 19-21. The object marker 'א[ ת' is reconstructed and translated as 'the' for fluency, though its exact function is uncertain. The final ']' indicates a lacuna, but the repeated pattern allows for a coherent translation.",
+      "line_id": 45309,
+      "source_hash": "92c5f911e0579dc0f99d18988ba929eb53faab493f2143c1e528f8e5483242ee",
+      "source_evidence_sha256": "e355509372d8a9e1f6994ea5b879eac7712ac8497910d99b41530b6023d8ef05",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:11": {
+      "en": "From the left-hand side and the sea he put from the shoulder of the house, the right-hand eastward from the front of the south, and he made Hiram",
+      "notes": "Uncertain reconstruction of את#[. Lacuna after חירום ].",
+      "line_id": 45310,
+      "source_hash": "0e50f9d5677059a68423cfdbbbb55747a22ef56174d6813e7c99e3def50dda86",
+      "source_evidence_sha256": "35c97c9e3ccb84b269a659e2c6e21e83e559f56c6b6b23339093982847981c4d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:12": {
+      "en": "the pots and the basins and he finished Hiram to do all the work which",
+      "notes": "Uncertain reconstruction of סיר#[ ות. Lexical gloss unavailable for יעים and חירם. Phrase evidence supports 'all the work' and 'he finished Hiram to' but lacks direct contextual disambiguation for other segments.",
+      "line_id": 45311,
+      "source_hash": "0d63e345b37b74bc140808fd747b62d7d7a7929969408737ce6d2e374005a5c5",
+      "source_evidence_sha256": "e6c6627cc53e6c0e04decb3922305ff86243fa2023d9d88996cfa545502a149a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:13": {
+      "en": "He made for king Solomon the house of Yahweh two pillars and the bowls of the capitals which were upon the top of the pillars two",
+      "notes": "Uncertain reconstruction of 'king' (מ##[ לך).",
+      "line_id": 45312,
+      "source_hash": "aa08073c76485c44814146f77a9cb78c593cdb6ed5f0cf37e97dedda03f85ec6",
+      "source_evidence_sha256": "b5a4a6690a5505e7d58d65480d41092da5ad1ccaefdf18d686c9e285b008fd22",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:14": {
+      "en": "And the two nets to cover the two basins of the capitals that are upon the heads of the pillars",
+      "notes": "Reconstructed and uncertain elements are present in the transcription.",
+      "line_id": 45313,
+      "source_hash": "dc69b240bf9182aab9cd0dd5bb96b554f1e1d608ba39b10158a41548a6e274f0",
+      "source_evidence_sha256": "349c8fd2ea3932808748c628561f98c50482fcdb5a60d416eb23d1f495007858",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:15": {
+      "en": "And the pomegranates four hundred to the two nets two rows pomegranates to the network one",
+      "notes": "Uncertain reconstruction of 'pomegranates' at position 4. Phrase evidence supports 'the networks two' and 'network (the) one' but does not license a possessive relationship in English. No defensible translation for the final punctuation mark.",
+      "line_id": 45314,
+      "source_hash": "6f4a27674f22f31daa0f2e11bb2c4f7b7a0bdf923880fe9cba93d040b8967765",
+      "source_evidence_sha256": "e75e62f3f6fa3903bc5594a6de033d0232f8c01f0754e056c26baa91571c80da",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:2": {
+      "en": "Round [and four wheels from under its frames and hands of the wheels in a place and height of the one wheel]",
+      "notes": "The transcription is damaged and partially reconstructed, with uncertain readings. The translation reflects the recoverable text, but the exact meaning remains unclear due to the fragmentary nature of the source.",
+      "line_id": 45301,
+      "source_hash": "77c2128d7579b83d964699f1cea431917271119f921494542db95c7ee7ae9afd",
+      "source_evidence_sha256": "80abb0b7d958b97ddf52d13eca92605615ed611d9b224b7cea6cc2f99434165e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:3": {
+      "en": "A cubit and half of the cubit, and the work of the wheels like the work of the wheel of the chariot, their hands and their sides",
+      "notes": "The phrase 'half of (the) cubit' is supported by repeated phrase evidence. The translation preserves the grammatical structure and semantic relationships of the source text.",
+      "line_id": 45302,
+      "source_hash": "fcfccb93448b740f7aa0c74ef358b64cfb4a5c325960fac1505d281c68aa5019",
+      "source_evidence_sha256": "a483cd6f20225ad5b56a1d0eb64a307fd1612ded031bfc82ad114a7cdc826ff2",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:5": {
+      "en": "From the machine shoulder. And in the head of the machine half the cubit height round surrounding and upon the head of the machine",
+      "notes": "Uncertain reconstruction of 'shoulder' (position 4). Uncertain reconstruction of 'head' (position 8). Phrase evidence supports 'the top of the stand' for positions 19-21, 'the cubit height' for positions 12-14, and 'half of (the) cubit' for positions 11-13.",
+      "line_id": 45304,
+      "source_hash": "587041cd59b317d249faed79717ac49fe9769cf427820f76ba40c496a8b87827",
+      "source_evidence_sha256": "632025328621803082bcb318b58123b13373a86ebb4e1fce6779d735d0d31a67",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:6": {
+      "en": "Her hands and her bulwark from and he opened upon the tablets her hands and upon her bulwark cherubs",
+      "notes": "Uncertain reconstruction of 'from' (position 4). The translation preserves all recoverable words in order, including repeated phrases.",
+      "line_id": 45305,
+      "source_hash": "94a4bbc329e866073ad76472c36826d316f03b5f92b4b9bf3efaf8ce1b435240",
+      "source_evidence_sha256": "8ad9a877fec2a500619c8f578dd31117bf7ab6fb0de74aceec556297bcd35c5b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:7": {
+      "en": "Lions and palm-ornaments from the nakedness of a man and wreaths surrounding. As this he has done the ten the stands casting one",
+      "notes": "The translation follows the recoverable text order. 'Lions' (אריות) is plural masculine, 'palm-ornaments' (תמרות) is plural feminine, and 'nakedness' (מער) is singular masculine. The phrase 'from the nakedness of a man' (ממערא[ יש) combines preposition 'from' (מ) with 'nakedness' and the reconstructed 'man' (א[ יש). 'Wreaths surrounding' (ליות סביבות) uses the plural feminine noun 'wreaths' (ליות) with the participle 'surrounding' (סביב). The clause 'As this he has done' (כזאת עשה) includes the demonstrative 'this' (זאת) and the third-person singular perfect verb 'he has done' (עשה). The phrase 'the ten the stands' (את עשר המכונות) is supported by repeated phrase evidence, though its meaning is unclear. 'Casting one' (מוצק אחד) combines the singular masculine noun 'casting' (מוצק) with the numeral 'one' (אחד). The translation preserves all recoverable elements but notes uncertainty in the phrase 'the ten the stands' due to ambiguous contextual support.",
+      "line_id": 45306,
+      "source_hash": "4d7393c7277ea7fe7810608dfaa73bfb369ed1ce4c5eda9db7838c16c7829e24",
+      "source_evidence_sha256": "d0de8349a4e1b60f7b81f374476ded4baf5f2c94761a0faa4d53b55793f030ac",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:8": {
+      "en": "One measured stretch and a shape one to all and he made ten basins of bronze forty bath",
+      "notes": "Uncertain reconstruction at position 7; uncertain word at position 4; no trusted gloss for position 14.",
+      "line_id": 45307,
+      "source_hash": "9d7e08eb6c227302e4780d81645fc9eb4b87b62be1c3966defe6dd6e142812bd",
+      "source_evidence_sha256": "d4f512143d81e56bf37e3a29cb638c3a91a54ce894cea2b9042deb99d103c212",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f5:9": {
+      "en": "He can comprehend the one basin, four in the cubit, the basin the one, the one basin upon the one place to ten",
+      "notes": "Uncertain reconstruction of 'four' (א#רב[ ע) and its contextual fit. Phrase evidence suggests 'one four' but with low confidence. The sequence 'the basin the one, the one basin' appears repetitive but is retained for fidelity. 'Place' (מכונה) is a context-free gloss; its precise meaning here is unclear.",
+      "line_id": 45308,
+      "source_hash": "07421838f307b360d740673d8bd3b9886fb4dc41fef46883415e496935d243f7",
+      "source_evidence_sha256": "537a0df7bba8720e49583e330618360b447f9621e579bcb57b7e78a728c78bca",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:1": {
+      "en": "The silver and the gold and the articles he put in the treasuries of the house of Yahweh",
+      "notes": "Translation follows high-confidence phrase evidence for 'in the treasuries of the house' and 'the house of Yahweh'. The verb 'put' is supported by repeated phrase evidence for 'articles he put' and 'he put in the treasuries'. The translation conservatively retains all recoverable words and their order, with no added subjects or connectors.",
+      "line_id": 45315,
+      "source_hash": "e2e7ef7b9f8db79ad218f27c62947a9724855a3938806a3120a84b63557bf73d",
+      "source_evidence_sha256": "f5d765043cec7759aab77932525a87ec4cb1965d92daa13b7be119ac36ac7468",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:10": {
+      "en": "The cherubs upon the ark and upon its poles from above. And they were long the poles and they were visible the heads of the poles from the holy place.",
+      "notes": "The translation follows the visible transcription and morphology. Phrase evidence supports 'they were long the poles' and 'the heads of the poles'. The final clause combines 'they were visible the heads' with 'from the holy place' to maintain source order and relationships.",
+      "line_id": 45324,
+      "source_hash": "7d5c0ca5324f2a736ccf40764f1c538696ab876353682b7a4c47eb246665207b",
+      "source_evidence_sha256": "c3089e3dc838a9d543cb8672d30a6bddb63d057fd87b1691c3542f5421ee0e0f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:11": {
+      "en": "Upon the face of the Debir and they were not visible to the outside, and they were there until this day. There is nothing in the ark only the two tablets of the stones.",
+      "notes": "The phrase 'they were not visible to the' is a high-confidence reconstruction based on repeated phrase evidence. The term 'Debir' is retained as a proper noun. The phrase 'there is nothing in the ark only the two' reflects the uncertain but visible morphology of the source. The phrase 'tablets of the stones' is a high-confidence reconstruction based on repeated phrase evidence.",
+      "line_id": 45325,
+      "source_hash": "8ef62c10bfd3efb258b8b239450a8290bb72561f53ed61bd602b16c659a97a1e",
+      "source_evidence_sha256": "cf1e2ce4f5360d70bd7d58f7e97411012226e051fd47f968a168966e76ef85cf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:2": {
+      "en": "Then he assembled Solomon with the elders of Israel with all the chiefs of the tribes the leaders of the fathers to the sons of Israel",
+      "notes": "Uncertain reconstruction of 'chiefs' and 'leaders' due to damaged text.",
+      "line_id": 45316,
+      "source_hash": "de42ad80f910e688ffc3a1233bb2034d5e2410689e24b7f899da6989909958d4",
+      "source_evidence_sha256": "a53e61f0b909fcaf68dee68321526340c03d104ebd5cd72ef8f97999768961c6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:3": {
+      "en": "To the king Solomon Jerusalem to bring up the ark of the covenant of Yahweh from the city of David that is Zion And they assembled",
+      "notes": "The translation follows high-confidence repeated phrase evidence for key sequences. The final verb 'assembled' is a wayyiqtol form with a third-person plural subject, but no explicit subject is recoverable from the source; the English rendering preserves this ambiguity. The transcription contains two reconstructed characters and no marked uncertainties.",
+      "line_id": 45317,
+      "source_hash": "0c53c2776146537631c8da99a3e725fb7af9fba5c2c64353fac8b11b5fe148b1",
+      "source_evidence_sha256": "22ebf04a215364e90eb3e29030eb84246d489fdf6415f593a19e55e0903e66a0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:4": {
+      "en": "To the king Solomon, all the men of Israel in the month, the seventh, and they came all",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence supporting 'the king Solomon,' 'every (the) man of Israel,' and 'month (the) seventh.' The verb 'came' is translated based on the visible form and morphology. The particle 'to' is translated from the reconstructed form '[ אל.' No uncertainty is indicated in the source, but the translation conservatively omits unsupported connectors and possessives.",
+      "line_id": 45318,
+      "source_hash": "66865ccae64a6981a4da31c1ef203808c2b683ad829bd5586774dbd81ace256f",
+      "source_evidence_sha256": "dc5aeea5e2aecf1a2a149aafdd9834cf8d53904174a8130473227a57dc6124cd",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:5": {
+      "en": "The elders of Israel and the priests lifted the ark and they brought up the ark of Yahweh and the tent of meeting",
+      "notes": "Uncertain reconstruction of damaged verb in position 12. Reconstructed text in positions 1 and 18.",
+      "line_id": 45319,
+      "source_hash": "e3d57a171ddde3314ca27d5b7d006037ab8e2e97d84d7f37ced39c32f401f0fa",
+      "source_evidence_sha256": "2aaef544d77a2793b58394a5d2b18bbde1d3ddb0fee5652a29e72e3af27b6124",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:6": {
+      "en": "And all the holy articles that were in the tent, and they brought them up, the priests and the Levites. And the king Solomon and [all the congregation]",
+      "notes": "Uncertain reconstruction of 'priests' and 'all the congregation'. Phrase evidence supports 'the king Solomon' and 'all the congregation'.",
+      "line_id": 45320,
+      "source_hash": "1055671fd9f7f0ad6aa09862d2cdd3ba129f72bae6b8ae9ae3925a1082178ef5",
+      "source_evidence_sha256": "4797493c8d2bd1f2e136d211659971f81ee272e06ab3115ae2c90d039a867b83",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:7": {
+      "en": "Israel the appointed upon him and to the face of the ark slaughtering sheep and cattle which not counted and not",
+      "notes": "Uncertain reconstruction of 'ישראל' and 'עלי׳ו'. Phrase evidence suggests 'Eli (et)' for positions 4-5, but context prefers 'upon him'. Positions 7-9 supported as 'front the ark' but 'to the face of the ark' retains visible morphology. Final 'ולא' translated as 'and not' due to lack of recoverable text.",
+      "line_id": 45321,
+      "source_hash": "0f497a0930f390c0ac244455363b2243b1e61188f7a18f0b4e2e82c1ee1a9f2c",
+      "source_evidence_sha256": "cb5bf9541a49a4c7f1137e9f24cf6934aa9d8bd84e423b529f04f17860e98480",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:8": {
+      "en": "They were numbered from the multitude, and the priests brought the ark of the covenant of Yahweh to its place, to the innermost room of the house to the holy place.",
+      "notes": "Source contains reconstructed or uncertain text.",
+      "line_id": 45322,
+      "source_hash": "859e2bd7992922a589fde67e41a1961c4f6d47b6f809536beee8e5f6dc602f10",
+      "source_evidence_sha256": "85c87ee1a62ceab562ca1804cfbe9cb0d5205fddde09226c3046db528f62338d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f6:9": {
+      "en": "the holy places to under the wings of the cherubim that the cherubim spreading out wings to the place of the ark and they block",
+      "notes": "Uncertain reconstruction at position 11. Position 8 contains an untranslatable source character.",
+      "line_id": 45323,
+      "source_hash": "bed772339281404155a46645a7937fd1a0541e6090f1f6114e45735beae3665b",
+      "source_evidence_sha256": "b04b590790963b77f5f1ff0c188a2bfa8d2351c639a6bf0427ce0a7594f1ea09",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f7:1": {
+      "en": "of Israel to build a house to be name there and not I examined in man to be ruler over people Israel",
+      "notes": "Uncertain reconstruction of 'people' (position 18).",
+      "line_id": 45326,
+      "source_hash": "90ad1da9cf000f7e7205d2d4353a17d57e19cc200d6b1de3a0e979450aaddecb",
+      "source_evidence_sha256": "cfb6d0f68ff6542622ff7ac5496a6998b311e38ee4835800ad27a4e1cfaf0603",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f7:2": {
+      "en": "And I have chosen in Jerusalem to be name there and I have chosen in David to be over people over",
+      "notes": "The translation follows the visible morphology and phrase evidence, retaining the repetition of 'I have chosen' and the prepositional phrases. The phrase 'to be name' is supported by phrase evidence, though its meaning is unclear. The final 'over' is incomplete due to the damaged text, and its full intended meaning is uncertain.",
+      "line_id": 45327,
+      "source_hash": "64b53c52e462bad95a9f863e0cdc7fece137200f1b4af5b3b12f99e8343376b1",
+      "source_evidence_sha256": "764cdb54880db43c92a4765839672fdb78519d5f314170159a75bc65916812b4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f7:3": {
+      "en": "With the heart of David, father, to build a house for the name of Yahweh, the God of Israel. And he said, Yahweh to David, father.",
+      "notes": "The translation follows high-confidence phrase evidence for 'with the heart of David,' 'to build a house,' 'the name of Yahweh,' 'the God of Israel,' and 'Yahweh to David, father.' The sequence preserves recoverable tokens and their order, omitting unsupported connectors or subjects. No uncertainty is signaled in the translation itself.",
+      "line_id": 45328,
+      "source_hash": "e11bf0ac553b59da9c738183551495213f9f1b542d7d523374ddd1eac1e467b9",
+      "source_evidence_sha256": "9c82cc30971abe41f24b0981d770563927e6418207431ea94a413fb5c245530e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f8:1": {
+      "en": "priests",
+      "notes": "The transcription is heavily damaged, with only the reconstructed plural form of 'priest' (כֹּהֵן) recoverable. The surrounding characters (ε) are untranslatable and likely represent damage or editorial marks. The uncertainty in the reconstruction is noted.",
+      "line_id": 45329,
+      "source_hash": "b07d25e6ff545ac8468e75113596458a1858a3f085b6232f8b51163f990d73e8",
+      "source_evidence_sha256": "d64a4eea300c48c04c5e3eacfa5bd51c388cfa468518ee350d1d0e992786b6e4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f8:2": {
+      "en": "which [whole",
+      "notes": "Translation reflects damaged and uncertain text with missing elements. The relative particle 'which' is certain, but the following noun 'whole' is reconstructed and uncertain.",
+      "line_id": 45330,
+      "source_hash": "f4544d69240a50045bdb52d7346b2cde4f1f3e7318dc5ac2776c4be9235dcd30",
+      "source_evidence_sha256": "bc1acc593496dfcb2acec429a068e47d9c48fcac690e64f03ccc8a362d3b1071",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q54 f8:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, including untranslatable characters (ε, ׃) and a partially reconstructed form of YHWH. No defensible English words can be derived from the surviving material.",
+      "line_id": 45331,
+      "source_hash": "ce772ea63c7d3469ff78f63d6a894029aa5875213806ec4b72f650a04c590ea9",
+      "source_evidence_sha256": "992b6f3532a879aea709f1be54ddfa679bc950e04e7c98b977eeaebe8304ff38",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

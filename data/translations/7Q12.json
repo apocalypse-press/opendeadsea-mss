@@ -1,0 +1,32 @@
+{
+  "id": "7Q12",
+  "label": "7Q12",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 2,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q12 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The Greek transcription 'ου' does not provide sufficient context or meaning to produce a defensible English translation.",
+      "source_hash": "9d01a3dcd174b4744663d047564a92c7f0f830e98131fe4dc3d60ef553e2bd41",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q12 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'ε' with no recoverable lexical content or context to support a translation.",
+      "source_hash": "18cba995caef75ff3499d026ad8efdb87e0d4918db20365e0f35c766fc71228b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

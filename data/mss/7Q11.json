@@ -1,0 +1,63 @@
+{
+  "id": "7Q11",
+  "label": "7Q11",
+  "name": "7Q11",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 1,
+  "line_count": 2,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 2,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q11/",
+  "lines_with_text": 2,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q11 frg. 1 line 2",
+          "text": "ωι",
+          "source_text": "]ωι",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q11 frg. 1 line 3",
+          "text": "σι",
+          "source_text": "]σι̣",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

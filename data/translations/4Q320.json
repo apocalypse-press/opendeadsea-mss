@@ -1,0 +1,1247 @@
+{
+  "id": "4Q320",
+  "label": "4Q320",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 123,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q320 f10:1": {
+      "en": "the first",
+      "notes": "The transcription includes untranslatable characters (ε) at the beginning and end, which are omitted in the translation.",
+      "line_id": 13463,
+      "source_hash": "7055cf42659bb9dd39a2c693952cf0f9c5d93e26c6102e47e24765e1edae57cb",
+      "source_evidence_sha256": "7802d494c419906580fc7e0285b4db61c1c0393927ed7bd2611f0a3a15ade0c9",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f10:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either unknown or reconstructed with high uncertainty.",
+      "line_id": 13464,
+      "source_hash": "0d9f8a51679a3803b5cdc311afb0672f216d5bffa961a3ba44bae1a1825e5cfe",
+      "source_evidence_sha256": "28afb0d5d8c1d6230d4dfac793744ff34481908b1c612344c453157ea2035137",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:1": {
+      "en": "to see from the sunrise",
+      "notes": "The transcription contains uncertain and reconstructed elements, including an unknown symbol and damaged characters. The translation reflects recoverable words in order, preserving uncertainty in the notes.",
+      "line_id": 13336,
+      "source_hash": "9736efa65642b01f41c4f3353b5047e3e609c445d312d18d62f3007de49ff4f6",
+      "source_evidence_sha256": "f6febc0b64b3ace07c537551a2c0dd1a0736cde2e528a7f43ab43c5ce3b3824a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:10": {
+      "en": "In four in Pethahiah to twenty-nine in twenty-seven in fifth",
+      "notes": "Uncertain reconstruction and gloss for several numerical terms; 'Pethahiah' is uncertain due to damage.",
+      "line_id": 13345,
+      "source_hash": "d54d48dfc05899b73e7f01192a2f72a85780941eac17a3ef863e81ace6d6a73d",
+      "source_evidence_sha256": "c964a4426468fe571515b624c6b384432cb853aa9a40380bdbdee3981be81f14",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:11": {
+      "en": "[in six in Delaiah] to [thirty in six in six] in sixth",
+      "notes": "Uncertain reconstruction and meaning of numerical sequences. The transcription contains multiple damaged or unclear elements, particularly in positions 2, 6, and 8, which are rendered as numerical placeholders due to lack of clear gloss. The prepositions and proper noun are translated directly, but the overall structure remains fragmented.",
+      "line_id": 13346,
+      "source_hash": "23136201ebe52f42efa7ac32d34793a2ec252210f161023f6ce9c680a1156128",
+      "source_evidence_sha256": "6f97fe37ea319c98782202e4ddc9d316efa711aa6102d40b1fb11f8b579411f0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:12": {
+      "en": "[Sabbath in Seorim to twenty-nine in twenty-five in seventh]",
+      "notes": "The numbers 'twenty-nine' and 'twenty-five' are uncertain and may not be accurately represented. The phrase is reconstructed and fragmented, with some elements unclear.",
+      "line_id": 13347,
+      "source_hash": "fdd8154aa75d73cfff700a80dd45ef2c11df307fc7435f6d6c834440fd492a34",
+      "source_evidence_sha256": "d6e44fb70d07a3341977333ec06b1c00b8fd299938f649c5892ed5ebd9e4c1c6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:13": {
+      "en": "In the second in Abijah to you in two two two two? in the eighth",
+      "notes": "The transcription contains multiple uncertain and damaged elements, including numbers and particles. The phrase 'two two two two?' represents a series of uncertain numerical references. The final 'in the eighth' is a clear reference to the number eight, but the preceding elements are highly uncertain and reconstructed.",
+      "line_id": 13348,
+      "source_hash": "4979d21c6f221a56fd130dafc1cd421e3e34e75a61c7223a6aeed8899656e50c",
+      "source_evidence_sha256": "cfc4f994692108f01bb1ce0a6a82c14f8c7c670dcceabdd41102074cc6ebf117",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:14": {
+      "en": "In three in Jakim to [no recoverable text] in [no recoverable text] in the ninth",
+      "notes": "Several words are heavily damaged or uncertain, with no trusted gloss available for positions 2, 6, and 8. The translation omits untranslatable characters and signals irrecoverable content as '[no recoverable text]'.",
+      "line_id": 13349,
+      "source_hash": "772e57c6684670ddc47d77daae788690b4c9a177be390739010ee054724704c3",
+      "source_evidence_sha256": "2207207e3d406569fa45c2e687e4641dcddfad4fa147b48daa143a0d766f6b52",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:2": {
+      "en": "to be light in the half of the heavens in the foundation",
+      "notes": "The transcription contains uncertain and reconstructed elements, including the preposition 'to' (לְ) and the infinitive construct form 'be light' (אור). The noun 'half' (מַחֲצִית) is uncertain. The phrase 'in the foundation' (ביסוד) is literal, but its relationship to the preceding elements is unclear.",
+      "line_id": 13337,
+      "source_hash": "af58fc8433bc69d742f57581fc327c4d45423ca287d09ab54e515771929a3337",
+      "source_evidence_sha256": "356a55d4612490edacba41a6b012921b198b7656440ac6d10223ce7a4c0847e4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:3": {
+      "en": "The creation from evening until morning in four in sabbath",
+      "notes": "Uncertainty in the transcription and glosses for 'בריא ]ה#' and 'ע#ד'. The numerical value 'א֜א֜א֜אׅ' is unclear and translated as 'four' based on the lemma provided.",
+      "line_id": 13338,
+      "source_hash": "34483718775467111ff2e5a2164068ff0309a42ceff08b02b2b1aa263a96fa7f",
+      "source_evidence_sha256": "32843b1f96e12fc9a89bc1ea51afe87a93d928b0a7521825215d1c7205544b3d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:4": {
+      "en": "to the month, the first, in the year",
+      "notes": "The transcription is partially reconstructed and uncertain at the beginning. The phrase 'the month, the first' is supported by repeated evidence.",
+      "line_id": 13339,
+      "source_hash": "58bbe7b692915b073c24361805fa02b59ed67965f9a14112a566227348bbc56c",
+      "source_evidence_sha256": "c5cd6c2bcd0fde52cf718e5f27fc002478fa1196864c5691643fa1e61a147d2b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:5": {
+      "en": "the first",
+      "notes": "Uncertainty in the transcription and a damaged lexical unit affect the translation's confidence. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 13340,
+      "source_hash": "50efae211e0c9d485d7a5d1d361c7cbf9ffa191e2c58f2fc1802aa2ddf1f7297",
+      "source_evidence_sha256": "cc84af31a294c08ccfb3051a6b39df4f51089477b2f4ae32d3539400532d9d78",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, including multiple numerical sequences with no clear gloss, uncertain particles, and a partially reconstructed name (Jedaiah). No coherent English translation can be constructed from the surviving material.",
+      "line_id": 13341,
+      "source_hash": "1b9840996dc0732a07202cd44782c8a49b9daf3415a57e517427b21fdc39ea01",
+      "source_evidence_sha256": "40aecaa722e17b36836ecdd0db783e0abf2b609ed3f50d519aaa39552db26a7d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:7": {
+      "en": "The thorn-bush to thirty in thirty in second",
+      "notes": "Uncertain meaning due to damaged and ambiguous terms, particularly the repeated 'thirty' and the final 'second'. The transcription and morphology suggest a possible list or sequence, but the exact relationship between elements is unclear.",
+      "line_id": 13342,
+      "source_hash": "a3df181495203fd70b7cedfd1af4a5d48930f9fe3654ed59979227b622e4a18e",
+      "source_evidence_sha256": "edd1c202ecb4501e6e6a6e22314e6d272ccf7148c6cdd68501dffca3c19bd3d1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:8": {
+      "en": "In one in Eliashib to twenty-nine in twenty-nine in third",
+      "notes": "The numbers 'one' and 'twenty-nine' are uncertain and may not be accurately represented. The repetition of 'in' and 'twenty-nine' reflects the transcription but may not convey a clear meaning.",
+      "line_id": 13343,
+      "source_hash": "79f9e2dd250b4b82654eb6c502a97ba69fc3e2c523148bf2b1f9ab0ba95709b7",
+      "source_evidence_sha256": "72d015f2613e5559b08be2e9e280f73623f586ebb0f01f2341d5591ef8772eab",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1i:9": {
+      "en": "In three in Bilgah to thirty in twenty-nine in fourth",
+      "notes": "The translation includes uncertain numerical values and repeated prepositions due to the fragmented nature of the text.",
+      "line_id": 13344,
+      "source_hash": "dd95b22813902f44df954a67311480bd4b012e745176c796c6af6a99d0932693",
+      "source_evidence_sha256": "8bf7fe2416abcf4fa255f7ca67e1e633daac9e1879c18ef1ea2c1ca04c024677",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:1": {
+      "en": "In five in Immer to thirty in twenty-three in the tenth",
+      "notes": "The translation reflects the visible transcription and morphology, with uncertain numerical values and a proper noun (Immer). The exact meaning of the numerical sequence is unclear, and the translation conservatively preserves the recoverable elements without adding assumptions.",
+      "line_id": 13350,
+      "source_hash": "3f4de3ec3f34c38a5631f3f2e08fed5072bba825ff9d2e28276f2ba13c9509ab",
+      "source_evidence_sha256": "4835f14fc2e352267cf63ffc7772b776aa0da8d3856092a0a2fd9cf4f24daf35",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:10": {
+      "en": "In three in Jedaiah to thirty in seventeen in sixth",
+      "notes": "Uncertain transcription and reconstruction of several numerical values. The translation conservatively preserves all recoverable lexical items in order, but the exact meaning of the numerical sequence is unclear.",
+      "line_id": 13359,
+      "source_hash": "193a84e055a39bfb16013d5d7e5c5cc7113323dd600ee48223f67b4f3cf23f9e",
+      "source_evidence_sha256": "cbe1f9a0939735f242a69e1af4a66acc1fe23d530494e159f2ad727d75725e27",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:11": {
+      "en": "In four in from to twenty-nine in fifteen in seventh",
+      "notes": "The transcription contains multiple uncertain and reconstructed elements, including damaged numerals and particles. The translation reflects all recoverable words in order, but the exact meaning remains unclear due to extensive damage and uncertainty.",
+      "line_id": 13360,
+      "source_hash": "25d46bec07cec51dfb3abf83189249d553ddce7b8613dbb69ce1ac9ff842d1e4",
+      "source_evidence_sha256": "a63fdb7ffb91699925cb4bd9d9388b1b2391b85f2e44b7a53403ce4e6ff6dd6a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:12": {
+      "en": "In six in Shecaniah to thirty in fifteen in eighth",
+      "notes": "Several words are uncertain or damaged, including the numbers and prepositions. The transcription contains multiple instances of repeated letters and uncertain characters, making precise translation challenging. The phrase 'שכני?יה' is tentatively translated as 'Shecaniah' based on the provided gloss, but its exact form is unclear. The numbers and prepositions are translated conservatively, preserving the visible morphology where possible.",
+      "line_id": 13361,
+      "source_hash": "f976122ebe4c9275fb39f7f943fda3d0fcc6ce501ca0a67856899cb1fd2e6f5b",
+      "source_evidence_sha256": "0ad35b0a2f9223c1273183288d3eb92c235824da0a782bc2ba878c7cc7bd34de",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:13": {
+      "en": "Sabbath in Bilgah to twenty-nine in fourteen in ninth",
+      "notes": "The transcription contains repeated and uncertain numerical sequences (positions 5, 7) with no trusted gloss, translated conservatively as 'twenty-nine' and 'fourteen'. The final marker (position 10) is omitted as it has no recoverable content.",
+      "line_id": 13362,
+      "source_hash": "992d70b696b3aa24f84efb1ec812fcfd9153a6ced5d4f884d140cf4c5b4ea2de",
+      "source_evidence_sha256": "75fb6ee70e6227ba961c24215aa5abe3995c637b3cf25a72df693a16b9e66f8c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:14": {
+      "en": "In two in Pethahiah to thirty in thirteen in tenth",
+      "notes": "The translation reflects the recoverable words in order, but the meaning is unclear due to fragmented and uncertain numerical values. The numbers 'two,' 'thirty,' and 'thirteen' are based on the provided lexical glosses, which are uncertain. The final 'tenth' is a clear ordinal number.",
+      "line_id": 13363,
+      "source_hash": "31d504057c0ac14aaf23a3dffb3968d1d5bd981c5c874ff00a05e6e9ea07f7a0",
+      "source_evidence_sha256": "c4bb42d3c99a992a5919e29599de7ceefeaeade8add239babca1c967ffb52606",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:2": {
+      "en": "In six in Ezekiel to twenty-nine in eleven-teen",
+      "notes": "Several words are uncertain or damaged, including the numbers 'six' and 'twenty-nine,' which lack clear glosses. The phrase 'eleven-teen' is a reconstruction based on repeated phrase evidence, but its exact meaning is unclear. The overall structure and meaning of the line are fragmented and uncertain.",
+      "line_id": 13351,
+      "source_hash": "2f791728b296775b0a689255270ac8d508987c99106932e5c8ce41ae04aa7ad1",
+      "source_evidence_sha256": "416f3c8347526a58abfbeb5ac0b68e0a2f2e35e9a609a6bd2cf6d449c7fe0115",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:3": {
+      "en": "In Jehoiarib to thirty in twenty-two in two-teen the month",
+      "notes": "The translation includes uncertain numerical values and a fragmented structure. The phrase 'two-teen' is a literal rendering of 'two' and '-teen' based on the provided glosses. The final 'month' is supported by phrase evidence, but the overall syntax is unclear.",
+      "line_id": 13352,
+      "source_hash": "21a772449bbf6102b3ccf5226ba7f81573491c881392dacc6ad3d8f639ec66f0",
+      "source_evidence_sha256": "dbbb1f5eafb83a99c181436b473685f828a9d9920c34d2c4753b1ae2c21fdf6d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:4": {
+      "en": "the year the second",
+      "notes": "The phrase 'the year the second' reflects the repeated phrase evidence for positions 2-4, which is fully supported by canonical occurrences. The final punctuation mark (׃) is omitted as it has no independent translation value.",
+      "line_id": 13353,
+      "source_hash": "d34b0f9e3c3be22733f268410c84ad0b935bb56ba2a0de41032e83664ce3570a",
+      "source_evidence_sha256": "9ce130d0eae684f2fd8ad0e1a6551dd4dd02df59d1409ab319f44ba0505706b3",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:5": {
+      "en": "In two in Malkijah to twenty in first",
+      "notes": "The transcription contains multiple ambiguous or unclear elements, including repeated numerals and particles. The translation reflects all recoverable words in order, but the exact meaning remains uncertain due to the fragmented nature of the text.",
+      "line_id": 13354,
+      "source_hash": "21defa99d79ce8693866cefca2a4c188cfd673dd307577d67f3d866e5a4fcb63",
+      "source_evidence_sha256": "d60ee68212fc29dac7181b4972d37aa3a95cdf5bb9601d61004fb50e6e9371f9",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:6": {
+      "en": "In four in Jeshua to thirty in twenty in second",
+      "notes": "The numbers 'four', 'thirty', and 'twenty' are uncertain and may not represent actual quantities. The final 'second' is a clear masculine singular numeral.",
+      "line_id": 13355,
+      "source_hash": "5832d686f7abedcd5f05e396b1fbd7ae28ee2a33a7eb23f6708d94be02b3acbb",
+      "source_evidence_sha256": "de3a8c910d5f719dccbe75cb911ed8f3e56851a9d7a5fc407d3edf822f01bc25",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:7": {
+      "en": "In five in balcony to twenty-nine in nineteen in third",
+      "notes": "The numbers 'five', 'twenty-nine', and 'nineteen' are uncertain and may not represent actual numerical values. The text is fragmentary, and the translation reflects the visible lexical items without adding conjectured material.",
+      "line_id": 13356,
+      "source_hash": "088d98bee2a76349b93fd8c9654bedb1a6e0b840a06c656001acb788f1f53178",
+      "source_evidence_sha256": "8692cf53ecb22a15fad495b8e9b1eaa1f4a1a6a579fe99b649509a23f3fc8f32",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:8": {
+      "en": "Sabbath in shatter to thirty in eighteen in [fourth]",
+      "notes": "The translation includes reconstructed and uncertain elements. The numbers 'thirty' and 'eighteen' are uncertain, and the final word is a reconstructed form of 'fourth'.",
+      "line_id": 13357,
+      "source_hash": "d6ac62f808abd42d99ded61f8097232af37c9de3e50a0854b65ec4fc3ba6d622",
+      "source_evidence_sha256": "e1004436bc44b11d67c3f022e02d2aea5b3d0ad08f9c2a333b045422fb250ed0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f1ii:9": {
+      "en": "In one in Gamul to twenty-nine in seventeen in fifth",
+      "notes": "Uncertain transcription and reconstruction of several words, including 'Gamul' and prepositions. Numbers and their significance are unclear. Translation preserves visible lexical items but remains fragmentary.",
+      "line_id": 13358,
+      "source_hash": "7e9d7abb49af6ee8a1470613de849d9f2d0c3d490918e259789ac82e39b5aa67",
+      "source_evidence_sha256": "4337c35ceb98c303a470e05613a159a5712475dca41532facae88c2abd7fd725",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:10": {
+      "en": "In three in balcony to thirty in five in eighth",
+      "notes": "Several words are uncertain or damaged, including the numbers and prepositions. The phrase is fragmented and lacks clear context. The translation preserves recoverable elements but remains tentative due to extensive uncertainty.",
+      "line_id": 13365,
+      "source_hash": "11bcd259967fbab11a908662dc6c23ba9f31b981606e44b10c1e63f952940827",
+      "source_evidence_sha256": "317c72abd9946685f4a49fc6104199d821b45bd0d7e23f036be6772c18feec0e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:11": {
+      "en": "In four in Hezir to twenty-nine in four in the ninth",
+      "notes": "The numbers 'four' and 'twenty-nine' are uncertain and may not be accurate representations of the intended numerical values. The repetition of 'in' and the unclear numerical values make the translation tentative.",
+      "line_id": 13366,
+      "source_hash": "8185efe24f70476c2f62c388d4c317f443c98fefcc09071a8ca31501819b8daa",
+      "source_evidence_sha256": "10544183669ec54c75ed8590efddc2be204edae5849b825271206cf91a19bbcd",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:12": {
+      "en": "In six in Jakin to thirty in three in tenth",
+      "notes": "The numbers 'six', 'thirty', and 'three' are uncertain due to the damaged state of the text. The translation follows the visible transcription and morphology, but the exact meaning of these numbers is unclear.",
+      "line_id": 13367,
+      "source_hash": "499655b0d7296a7c78970836185fed4825f240d273af674fb599277a06fd2526",
+      "source_evidence_sha256": "9f6ec161bb4977968498810b36445547e65c926b4919a6392a039d387231459e",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:13": {
+      "en": "Sabbath in Jedaiah to twenty-two in eleven-teen the month",
+      "notes": "The numerical sequence 'twenty-two' and 'eleven-teen' are uncertain due to damaged transcription. The phrase 'ten the month' is supported by repeated evidence, but 'eleven-teen' is a less certain combination of 'one plus ten' and the following 'the month'.",
+      "line_id": 13368,
+      "source_hash": "9d3b537b784de4180e8522ac4a84a3a116f0551ae19a636a46536a42fa0aadd8",
+      "source_evidence_sha256": "f23359145915eb9c08bf20a7af8a4bece3de3630463e398c3f35a0bf762807c2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:14": {
+      "en": "In [no recoverable text] to thirty in days two in two plus ten the month",
+      "notes": "The transcription is heavily damaged, with many uncertain and reconstructed words. The phrase 'two plus ten' is supported by repeated evidence, but the overall syntax is fragmented. The word 'מימ' is uncertain and not translated. The final '׃' is a punctuation mark and not translated.",
+      "line_id": 13369,
+      "source_hash": "237619dd0e96f7c2af5c2588ba5edf3b1a02e58b2b1cac874935515149976be4",
+      "source_evidence_sha256": "dfc010aab545e39fccf459fce7a7bef79b2f491c3e8054dcd8a266caeaa9b6f6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f2:9": {
+      "en": "In one in [Jeshua] to twenty-nine in five in the seventh",
+      "notes": "Uncertain reconstruction of 'Jeshua' and damaged numerical sequences.",
+      "line_id": 13364,
+      "source_hash": "4c6635fd771865818581c6092b3fe6335521897ca8756e1efbd2c36610494e8f",
+      "source_evidence_sha256": "41bf65a18d1e550d8f7f3d43c09b783cb302d5f799d06ba3a062d7ad515cef29",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:10": {
+      "en": "the creation holy",
+      "notes": "Uncertainty in the transcription and lexical gloss of the third word.",
+      "line_id": 13371,
+      "source_hash": "09ed615f1b9f0c4792d39574aa82b6c49b2dcd5d436bf2f760db364712b4baa7",
+      "source_evidence_sha256": "e2c7846bdd8513c9f98212b3ad6f80ef3410aa826e33e6380231db3ededdcc30",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:11": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no clear recoverable words or phrases. The visible characters do not form coherent lexical units, and the context-free glosses provide no reliable translation basis.",
+      "line_id": 13372,
+      "source_hash": "e6e2eb99e9ab5576d98a750a1894f43da4baf3c9373c0f33e369aab8493d7c1d",
+      "source_evidence_sha256": "d7f20fbd6545f9a9205d8b19500d011cdcecb19db1c462c43679a9d56725e1c4",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:12": {
+      "en": "reward its head of all the years",
+      "notes": "Uncertain reconstruction and transcription damage affect the first two words. The phrase 'head of all' is supported by repeated evidence.",
+      "line_id": 13373,
+      "source_hash": "a1ba836bcde391b30d81fd57afdb32187f0560ac3237347837e5a93c77f67e1c",
+      "source_evidence_sha256": "db51ec5036c83882133695138a5f1d71676693f0f72752153ba5dd25d943d949",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:13": {
+      "en": "the signs the ram the second",
+      "notes": "Uncertain transcription and gloss for 'ε' and 'את ]ו#?ת##'. 'יובל' is translated as 'ram' based on the provided gloss, though it typically means 'jubilee' or 'ram's horn'.",
+      "line_id": 13374,
+      "source_hash": "94dd46040c33f2100042ae572830cc423aac25213cedd73e73e612b9b8ba2f96",
+      "source_evidence_sha256": "ea0b568c316dc44828b1866521dbdd91c969d37eea8db8d90e7e5aa78ed496aa",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:14": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and an uncertain lexical item (אתו ]ת##), with no recoverable words or phrases to construct a meaningful translation.",
+      "line_id": 13375,
+      "source_hash": "48bf9cb800d3868939cede5ec4b5be553cae85bb6b273fae588c11d6771fba17",
+      "source_evidence_sha256": "11542254c73d76ab31662da7520d04a1c1870f480b1f4bb7ff439ac0e590d7f3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3i:9": {
+      "en": "the second holiness",
+      "notes": "Uncertain due to damaged transcription and ambiguous initial characters.",
+      "line_id": 13370,
+      "source_hash": "78da759e9f3e5707102c25d256f88ccf47f16f3b05315a3fe983ccfdfeab0bf7",
+      "source_evidence_sha256": "c9d6cb5da00e2a45cee255beb580380190f4933a2b1b62849aadd12e9c056ea1",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:10": {
+      "en": "days",
+      "notes": "The transcription contains a damaged and uncertain fragment after 'days'; no recoverable text survives beyond the initial word.",
+      "line_id": 13378,
+      "source_hash": "ca211fc060bb3544486110fb8d609e31bd78fe6eff2ea80847efe2eb534a61a9",
+      "source_evidence_sha256": "67ba87dce158e7ff09f2776da32d997ad9eb9868f612c84fb0f1d800430ceb78",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:11": {
+      "en": "Holy the first thirty Gamul",
+      "notes": "The numeral 'thirty' is uncertain due to the damaged form 'ך֜י֜'. The final word 'Gamul' is a proper noun, but its significance is unclear. The transcription ends with a damaged lexical unit, which is omitted from the translation.",
+      "line_id": 13379,
+      "source_hash": "48bd03a2d5cf40c80e891d7761b1ed2290b5217640fdd98c91153018b42baef3",
+      "source_evidence_sha256": "9fc2096a0ca72c174c60b8b1482ab1624d4f7247fc1d4c66e9f1c851cd9f8ff0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:12": {
+      "en": "The second thirty Jedaiah",
+      "notes": "The numeral 'ך֜י֜' is uncertain and not translated. The name 'ידעיה' is reconstructed.",
+      "line_id": 13380,
+      "source_hash": "1ca22429ffc428e7309f3584d56729076288e1587b92eef9fa67315f80413a7c",
+      "source_evidence_sha256": "29a5c12104c177d7fb64e8d566740e7f6231d64277622aa8940939ebe7baac7e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:13": {
+      "en": "the third thirty the thorn-bush",
+      "notes": "Uncertain reconstruction of 'ך֜י֜#[ א֜' as 'thirty'; final punctuation mark omitted from translation.",
+      "line_id": 13381,
+      "source_hash": "053c5f70d92a29e8878e0d576e88e123e5a5640b4cdb73be2c144dba07526374",
+      "source_evidence_sha256": "9d1559852ec754699402243ba649e2f276619117e46ffc9680cc3e373de38e03",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:14": {
+      "en": "the fourth thirty Eliashib",
+      "notes": "The transcription includes a damaged numeral 'ך֜י֜' with no trusted gloss, and its meaning is uncertain. The proper name 'אלישיב' is reconstructed.",
+      "line_id": 13382,
+      "source_hash": "fb310d7825988c8a6608de1e55214e04c4c8b47f218da6e633ff89e4a2e78a27",
+      "source_evidence_sha256": "8515c87e3209c16b7463e6d669525010f9f9d58f47712e31fb846eda6d96a999",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:8": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible.",
+      "line_id": 13376,
+      "source_hash": "6abbe937a32fda762437d0f5f6e6cf36b09d9c3ec57ca6997ed5b101b1976d68",
+      "source_evidence_sha256": "0cfe6b2fe265d3d3573516dba2ab6df1fe52338af433dfca72d8b6322b5eefc7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f3ii:9": {
+      "en": "in sacrifices?",
+      "notes": "The transcription is damaged, with uncertainty in the second word and an untranslatable character at the end. The second word is reconstructed as 'sacrifices' but is marked as uncertain. The final character 'ε' cannot be translated independently and is omitted.",
+      "line_id": 13377,
+      "source_hash": "1b3c1c2a85d7844cffecf94315510ff8a8ab1f665d8540d0fefa95ed6b535aa2",
+      "source_evidence_sha256": "c173a37c12f1cc27aa982121b920bbb85b581dcab90258f2b63e7e9fb299c1cd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4i:11": {
+      "en": "the ninth Jehoiarib",
+      "notes": "Uncertain reconstruction of 'Jehoiarib' due to damaged text. The numerical component '31' is untranslatable in this context and omitted.",
+      "line_id": 13383,
+      "source_hash": "11965a44c7ba8ea849e58e89638a4436df6f9df4b0ccc8d95a26a22f9e4b4245",
+      "source_evidence_sha256": "c8674e422abc4e8d5499b894cd24f9b8f5fcd02737837a9ada6fcef06d22b062",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4i:12": {
+      "en": "the tenth Malkijah",
+      "notes": "The transcription includes a damaged numeral (ך֜י֜ ] with gloss '?') that cannot be translated independently; it is omitted here. The final mark (׃) is a source-script punctuation not reflected in the translation.",
+      "line_id": 13384,
+      "source_hash": "c269250c51323eec4560ce9c8992dfa65bef74fe68833982b09a56c9c8d8fbe6",
+      "source_evidence_sha256": "683403907567ae067105bad55e20714d583ca2ee9f8f3a27c1b58df9da2b251d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4i:13": {
+      "en": "The eleven-teen of Jeshua",
+      "notes": "The numeral 'ך֜י֜' is uncertain and not translated. The phrase 'עשתי עשר' is rendered as 'eleven-teen' based on repeated phrase evidence.",
+      "line_id": 13385,
+      "source_hash": "eb8b78c1cd637c2736314d31d33177b8f850fc8b0437d04e60e7597faf579fc7",
+      "source_evidence_sha256": "3fa588d0a92ed9d537cfe4ce67fece4f16938d9a6f3b99f2ab5bb454cb247aea",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4i:14": {
+      "en": "the two plus ten Jeshebeab",
+      "notes": "Uncertain reading in 'ך֜י֜א֜' and 'י#?שבאב'. The phrase 'the two plus ten' is supported by repeated evidence, but 'Jeshebeab' is uncertain due to damage.",
+      "line_id": 13386,
+      "source_hash": "962db604ecbc078b3910ca6137d6882334a9b8bae5c5d5bb8a90999bde545576",
+      "source_evidence_sha256": "a2cccba92000dd137a88fa9e25d7c1eddd5dbf154b9e984364a9443e43e45492",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4ii:10": {
+      "en": "the days and to sabbaths",
+      "notes": "The final word 'שב#תת' is marked as uncertain in the source data.",
+      "line_id": 13387,
+      "source_hash": "8069e104986b553785a4a82f97ad5cc129946409e3ca8ce8653c9dbff43bbfa9",
+      "source_evidence_sha256": "d7fb67554cd1e1075f177493855ba1df57e70fa695709bc7948fcc8735eb1a3d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4ii:11": {
+      "en": "to months",
+      "notes": "",
+      "line_id": 13388,
+      "source_hash": "9d82dcfcf0b18c921afb99932843c383755a73d0ea79b0b9c7e41b53b2470b21",
+      "source_evidence_sha256": "16113925af619b12619ddffed197cadaf691d5aa568829fa428b74bd5478fa4a",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4ii:12": {
+      "en": "and to years and to remissions",
+      "notes": "Uncertainty in the transcription of 'ש##נים' is noted but does not affect the translation.",
+      "line_id": 13389,
+      "source_hash": "1d1f5805c6ef1457645506bb4520eee462c44355c8a661261c1df2e2704c851c",
+      "source_evidence_sha256": "ec2deda9d54071238fc339cd2d9477b58d51367af220aae8365ac6931b2c6050",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4ii:13": {
+      "en": "and to rams in four",
+      "notes": "The term 'יובל#ות' is uncertain and translated as 'rams' based on the provided gloss, but its meaning is not fully clear. The final numeral 'א֜א֜א֜אׅ' is translated as 'four' despite uncertainty in its gloss.",
+      "line_id": 13390,
+      "source_hash": "b247791a6b27c7345ccf93b15db90316d3b6c70a5bfe0bab2636bf5ce69f9894",
+      "source_evidence_sha256": "6adc92a06cafcd1e3ddac46e194997f05b3ee4750cab6f953046b0775ec867e6",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4ii:14": {
+      "en": "in the sabbath of the sons of Gamul",
+      "notes": "The phrase 'the sons of Gamul' is a literal translation of the visible text, though its meaning is uncertain. No high-confidence constraints or repeated phrase evidence alters the base glosses.",
+      "line_id": 13391,
+      "source_hash": "7da4e6d02e8fbdece0a4bf1cad0ce5247c2b83f537843fd9d384450012a19cef",
+      "source_evidence_sha256": "1c4877188c9122ebde96af8b65afa1894767628c99373692c96d0ec7a0176c7d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:1": {
+      "en": "the first year of its appointed times",
+      "notes": "The final character '׃' is a punctuation mark and has been omitted from the translation.",
+      "line_id": 13392,
+      "source_hash": "d06e9b632c4b515898b96b4646e92cbb2f962cdc09ab057c9ef6096aa8a0c6a5",
+      "source_evidence_sha256": "445163b1cc9fb941831b423bd3e72bf4ee6336ddc3e9f98250b52e25a8867cda",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:11": {
+      "en": "the second appointment",
+      "notes": "Uncertainty in the transcription of the third word is noted but does not affect the translation.",
+      "line_id": 13402,
+      "source_hash": "a673cceed5ac1e5be7674c6c029a72bf1d9192a1ede46faeb828549e3bedecd7",
+      "source_evidence_sha256": "1402728f5b57c976dc6a11e02280378c86003d7fdfb33aaa4bdeae9216610bec",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:12": {
+      "en": "In three in Seorim the Passover",
+      "notes": "Uncertainty in transcription and reconstruction affects the prepositions, the numeral, and the noun 'Seorim'. The final word 'Passover' is reconstructed.",
+      "line_id": 13403,
+      "source_hash": "44e32213760f81a80783ac19ce363b18eaf1ee30fad8ee53dc45f09bda33d6d1",
+      "source_evidence_sha256": "e93bd70528855e4caca56d9bbc59df7a29ba95ed186827fbb39a52578861553d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:13": {
+      "en": "in one in right hand the omer",
+      "notes": "Uncertainty in transcription and glosses for several words, including 'מי?[ מ ]ן#?' and 'הנף'. The translation is conservative and preserves the order of recoverable words.",
+      "line_id": 13404,
+      "source_hash": "339c432d85bad91970e293f46f84d3e3001e881219c90d3c033c690942e597e5",
+      "source_evidence_sha256": "e9087ead01ab412125f9b422d6a192d47ec5564efd49db8fa916a7c4061b4b18",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:14": {
+      "en": "In the fifth, in Abijah, the Passover, the second",
+      "notes": "Uncertainty in the transcription and reconstruction of several words, particularly 'ב#' and ']א#ב#יה'. The numeral '5' lacks a clear gloss, and the final punctuation mark is of unknown significance.",
+      "line_id": 13405,
+      "source_hash": "ca36891f4330c62ec40482fe49f4f1329092e757c53f5f39f39bc94aa596ba3f",
+      "source_evidence_sha256": "29d0fad79d379ca4945c6b24e56768839caf4df69dffd168116162dfab236c95",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:2": {
+      "en": "In three in sabbath of the sons of Maaziah the Passover",
+      "notes": "Uncertain transcription in 'sabbath' and 'Passover'; phrase evidence for 'the captivity of the people' not supported by recoverable tokens.",
+      "line_id": 13393,
+      "source_hash": "b2c7eb5e624bfa9d1f878a1a548f3ef02fb25d39b85f07ecae4b219ef67aad6b",
+      "source_evidence_sha256": "d4c31d0a4e334b95918f552dbc73c47c4f55cd15c2e51c4bf35936abd1acd281",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:3": {
+      "en": "In one in Jedaiah the omer",
+      "notes": "Uncertain reconstruction of 'Jedaiah' and 'omer'; damaged syntax and missing context make the exact relationship between elements unclear.",
+      "line_id": 13394,
+      "source_hash": "877012efabc131ec7e6037d5aac7dcd96fd323d8a915410035d9a4e2b55da72f",
+      "source_evidence_sha256": "f473aaf8de54d6ca1a42d34b1d361e1f85254ec6a9ad2ee752fdf234591dc445",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:4": {
+      "en": "In five in Seorim the Passover the second",
+      "notes": "The numeral 'five' is uncertain due to damaged transcription. The term 'Seorim' is a proper noun with unclear meaning. The reconstruction of 'Passover' is uncertain.",
+      "line_id": 13395,
+      "source_hash": "e72fbdd2d7c9c4b6e1e7f3f7173eeec2247d18543ae4e0d234d993f1a1bd6394",
+      "source_evidence_sha256": "e2d64fa81e33ee4eafc77e351c32d0147c4216218f36e976ec9283344a216a1e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:5": {
+      "en": "In one in Jeshua the festival of weeks",
+      "notes": "The phrase 'the festival of weeks' is supported by repeated phrase evidence. The numerical 'one' is uncertain due to the ambiguous gloss of 'אׅ'.",
+      "line_id": 13396,
+      "source_hash": "96b25e52a31cf59e1b8e78fe6065a2cb9f1c7bb1317fd4dcf6bd2f13e9563088",
+      "source_evidence_sha256": "c7bf87332779ccb9ed3e81a1341a41e90bc0c4a49edfd502ffab1606941109db",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:6": {
+      "en": "In four in Maaziah the day of remembrance",
+      "notes": "Uncertainty in the transcription and meaning of 'א֜א֜א֜אׄ' and 'ב##'; the number 'four' is a best guess based on the visible form.",
+      "line_id": 13397,
+      "source_hash": "4a55202e7378833842df9808e790f5be068573a912e6e25dc442c1325f17ee65",
+      "source_evidence_sha256": "43fc725330be4985e3861cca7969d33d5f04a672330508de0a97bea75b21a669",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:7": {
+      "en": "in six in Jehoiarib the day of the atonements",
+      "notes": "Uncertain reading of the number 'six' due to damage. Phrase 'the day of the atonements' supported by repeated evidence.",
+      "line_id": 13398,
+      "source_hash": "059a6f38bd3bc00eba224c09193b6b6082a5395e3e10527ee9e5300523417a03",
+      "source_evidence_sha256": "70ae7b6966733ad5012145ec3a6f5a141b8f11287c38f290a6be2dc5ae33716a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:8": {
+      "en": "in the tenth in seventh",
+      "notes": "The transcription is partially damaged, and the final word's uncertainty is noted. The translation preserves the visible lexical items and their order, without adding missing subjects or smoothing repetition.",
+      "line_id": 13399,
+      "source_hash": "dfdfcf1d0bf02f5057738d859b64d323c91b53c93f55954dc5a50bb90b6c9260",
+      "source_evidence_sha256": "51bbcf6dbb186ad6075de9bf469c78933084750438f9cd7280e7a7a1b5702ec6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iii:9": {
+      "en": "in four in Jedaiah the festival of the booths",
+      "notes": "Uncertain reading of 'Jedaiah' due to damage. Phrase 'the festival of the booths' supported by repeated evidence.",
+      "line_id": 13400,
+      "source_hash": "35e5fe68e9d5f6a9a927f35ae35dbc898eab1d8545efa5250b137d1a4e9f38d3",
+      "source_evidence_sha256": "c6d4392364ffe5e82bcae252474a5ff9a62e5dfa8e72df0b413daa48439487be",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:1": {
+      "en": "in one in canopy festival the weeks",
+      "notes": "Uncertain reconstruction and damage affect 'in one', 'canopy', and 'weeks'. The phrase 'festival the weeks' is supported by repeated evidence.",
+      "line_id": 13406,
+      "source_hash": "cff787834cf91a13cf9bdce0d9325678e8ff7b818da94123c1e455016030cb21",
+      "source_evidence_sha256": "b22ba1d0f927f71480b27184642c316f97c3b4443649ab68c4151753caf26ccc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:10": {
+      "en": "In one in Hezir the festival of weeks",
+      "notes": "Uncertainty in the transcription and reconstruction of some words. The phrase 'the festival of weeks' is supported by repeated evidence.",
+      "line_id": 13415,
+      "source_hash": "2be693854e781996d37aa5c9930801b959f2527a1ceb7dc9fc22e786293df556",
+      "source_evidence_sha256": "47388f423035eff5507ea6b837ae18a1432eb4d158cdd77d376c226d08e25d05",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:11": {
+      "en": "In the fourth, in Abijah, the day of remembrance",
+      "notes": "The numeral 'four' is uncertain and may not be accurately represented. The transcription includes a damaged numeral form, and its exact meaning is unclear.",
+      "line_id": 13416,
+      "source_hash": "e6b142dbe92ffca6f5c008ba5d5808f0a8247d24d473bcebeb8257e937820c8c",
+      "source_evidence_sha256": "f6c12044a17156c0f3cc3757ef024f3bcbcff7228efa76516fdf68222f3d7f96",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:12": {
+      "en": "in six in Jeshua the day of atonements",
+      "notes": "The phrase 'the day of atonements' is supported by repeated phrase evidence. The number 'six' is uncertain due to the damaged transcription.",
+      "line_id": 13417,
+      "source_hash": "4532d92832fefc3242c4d886c7fe97e66182f70bed39163a79caa970f572b523",
+      "source_evidence_sha256": "b8851cc3c49fba89c2343606abde528fdf0622b6960dc3a7e35a98824e287b9b",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:13": {
+      "en": "in four in Shecaniah festival the covers",
+      "notes": "The phrase 'the festival of (the) booths' is suggested by repeated evidence for positions 5-7, but the visible text does not fully support 'booths'; 'covers' is used instead. The number 'four' is uncertain due to damaged transcription. The preposition 'in' is repeated, which may indicate a textual issue.",
+      "line_id": 13418,
+      "source_hash": "387d1d247a8edf75c8ba9001570f87e0e30088af81b5cf846e2539a1d007be1f",
+      "source_evidence_sha256": "a18d557c68e4bca5ce7b45e8ab70185d51b147d6417b723e72163a96aab6b8e6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:14": {
+      "en": "the fourth of her appointments",
+      "notes": "The transcription includes a reconstructed particle 'ה' and a suffixed form 'מועדי׳ה' indicating possession. The final mark '׃' is omitted as it has no recoverable lexical content.",
+      "line_id": 13419,
+      "source_hash": "73d84ad0f4a0cb5e5912b0508f88c0964551e4afdeecd3378f099c6934e3641f",
+      "source_evidence_sha256": "af413bcc68e051f6ca7f3bb3f6b8562ee1f6e7de517fb4d258c3dc247b0c6515",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:2": {
+      "en": "In four in Seorim day the remembrance",
+      "notes": "The transcription contains significant damage and uncertainty, particularly in the reconstruction of 'the remembrance' (זִכָּרֹון). The numerical value 'four' (א֜א֜א֜אׅ) is unclear in context. The preposition 'in' (בְּ) is repeated, which may indicate a textual issue or emphasis. The final punctuation mark (׃) is omitted from the translation as it has no direct English equivalent.",
+      "line_id": 13407,
+      "source_hash": "953c01bebebdbc73668e9e49bfbd3ec5c6513be84a6e012d08488ba2d1178985",
+      "source_evidence_sha256": "ee4a4298a7ed8ac84605337a982a52f44f87e97cc87006741c0e4ec7a9d07b54",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:3": {
+      "en": "In six, in Malkijah, the day of the atonements",
+      "notes": "The number 'six' is uncertain due to damage in the transcription. 'Malkijah' is a reconstructed proper noun. The phrase 'the day of the atonements' is supported by repeated phrase evidence, though the plural form 'atonements' is less common than the singular 'atonement'.",
+      "line_id": 13408,
+      "source_hash": "54dd79294c8eb7e283c43b802075f2feaa9a81fc23c188f4f42a216d8c0f049f",
+      "source_evidence_sha256": "b61f997463eab05a0eb0ad5cc3a1d07d08f3f5c077b014ac9e16604a219cb20f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:4": {
+      "en": "in four in from the right the festival of the booths",
+      "notes": "The phrase 'the festival of the booths' is supported by repeated phrase evidence. The numerical value 'four' is uncertain due to damage. The preposition 'in' is repeated, and 'from the right' is a tentative translation of a damaged lexical item.",
+      "line_id": 13409,
+      "source_hash": "05e05dae081869722907f65941c520d0f601f9154669aae8e566e19cccb6b23d",
+      "source_evidence_sha256": "6c4b9b145471c1ee728af294796615df8f10399d15cdf5f26e909c16877b4de0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:6": {
+      "en": "the third of her appointments",
+      "notes": "Uncertainty in the first word due to damage, represented by 'ה#'.",
+      "line_id": 13411,
+      "source_hash": "df8b1b4b984f4e4d40a006f8ac931d8f3b34603b856716a1063a540efd9ca05e",
+      "source_evidence_sha256": "f9bfa5b97bf1de0637b59a205dfcd6da0064bba62038e52514b73dc804ffbc13",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:7": {
+      "en": "In the third year of Abijah the Passover",
+      "notes": "The sequence 'א֜א֜א֜' is interpreted as the number 'three' based on visible morphology, though its gloss is uncertain. The final mark '׃' is omitted as it cannot be translated independently.",
+      "line_id": 13412,
+      "source_hash": "0e0048bfbb0829f94fb71dcd1db476563e963d0e7e2dc488b4029c4d2e027cb2",
+      "source_evidence_sha256": "a483a6a2179ef6267b6e99b45158c8dba833ef2dc90627f6e2fba483a8e22fba",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:8": {
+      "en": "In one in Shecaniah the wave-sheaf the omer",
+      "notes": "Uncertain meaning of 'הנף' and damaged final character in 'ע#מר'.",
+      "line_id": 13413,
+      "source_hash": "01ee49ff4a91937430c9e44cf5d9a31b3fd1e7642fba46c24071b7b8f096c0e6",
+      "source_evidence_sha256": "eba0167472a09fa602b4857e910fe2538b939659ea3cd77d43d9729484fa19c1",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4iv:9": {
+      "en": "In five in Jakim the Passover the second",
+      "notes": "Uncertain reconstruction of 'Jakim' and 'the'; damaged or uncertain elements include the number 'five' and the final punctuation mark.",
+      "line_id": 13414,
+      "source_hash": "6de2cf465e73b777ef3b38b03611f240ac920e0bd89414e9e44ba439c626db9d",
+      "source_evidence_sha256": "b0300f424d5ce038ac4a309ce323b6486365b912644a1f9df08b718116058151",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:1": {
+      "en": "In three in sabbath of sons of Jakim the Passover",
+      "notes": "Uncertain reconstruction of 'בנייקי' as 'Jakim'; 'א֜א֜א֜' interpreted as 'three' despite uncertain gloss.",
+      "line_id": 13420,
+      "source_hash": "c75496884a50fb707fd5bebc660fd13f835d5361b0d40ea7363ce9b26ad43dda",
+      "source_evidence_sha256": "1ea4b5a64135d61977bd101cd1004b3d8b054c7cd3e3be0b738bfa87b1503b36",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:10": {
+      "en": "In three in Immer the Passover",
+      "notes": "Uncertainty in transcription and gloss for positions 1, 2, 3, and 4. Position 2's numerical value is unclear. Position 4's 'Immer' is uncertain. Position 7 is an untranslatable punctuation mark.",
+      "line_id": 13429,
+      "source_hash": "fbb17b7bb96923e4ab038f5e338da53cfddb23c18fb0758ab993b53d7851a066",
+      "source_evidence_sha256": "dc804dca34cdc03174bab9becaad198671a31c3c9acefc97b519f6782ef2296c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:11": {
+      "en": "In shatter the wave of the omer",
+      "notes": "Uncertainty in transcription and glosses for several words, including a possible numeral and damaged particles. The phrase 'shatter the wave' is a conservative rendering of uncertain elements, with 'omer' translated as a unit of cut grain.",
+      "line_id": 13430,
+      "source_hash": "6bb2f6016dadf45cec05a966c7992829087fe2c2d4fb785bfc90c591690de532",
+      "source_evidence_sha256": "0111190c71f6298bcaff332f62759652bb72f31fa3f85906a94435d4223e5541",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:12": {
+      "en": "In the fifth, in Ezekiel, the Passover, the second",
+      "notes": "The transcription includes a damaged numeral (position 2) and a reconstructed preposition (position 1). The numeral '5' is uncertain and cannot be translated independently, so it is omitted from the translation. The reconstructed preposition 'in' is retained as it is supported by the visible form. The final punctuation mark (position 9) is omitted as it has no independent meaning.",
+      "line_id": 13431,
+      "source_hash": "c842dac55c43a9170649c2625a93ccac79e5cadc334ec8af87309330f41a4f63",
+      "source_evidence_sha256": "89cb7faeb2dfe67e4342c8b22082d10f0b21b685cdb768401f24076bd3d4975f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:13": {
+      "en": "in one in Jehoiarib festival the weeks",
+      "notes": "Uncertainty in transcription and reconstruction affects the translation. The phrase 'the festival of (the) weeks' is supported by repeated evidence, but the overall structure remains fragmented.",
+      "line_id": 13432,
+      "source_hash": "37521152ab6f01b69410f965e916195b27feca559b6740ac06b221370d81b0dc",
+      "source_evidence_sha256": "7409da2860bc78bf9bbf3f4d844c253a72865df6c547491c16d2fa3ee44814f4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:14": {
+      "en": "In four in Immer the day of remembrance",
+      "notes": "The transcription includes a reconstructed particle 'ב' and an uncertain numerical value 'א֜א֜א֜אׅ'. The phrase 'יום הזכרון' is translated as 'day of remembrance', but the context is unclear. The particle '׃' at the end is omitted as it cannot be translated independently.",
+      "line_id": 13433,
+      "source_hash": "f211dfdb6ff3444e99ad1bb481d0b3b419d4f8376dbc26eab63f1216fe768168",
+      "source_evidence_sha256": "7a02e3c3e81a8817cec3598115433262e580553d7e8e2671a5ef2089644fd19a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:2": {
+      "en": "In one in Jeshebeab the waving of the omer",
+      "notes": "Uncertain transcription and reconstruction in positions 2 and 4. Position 5 has no trusted gloss. Position 8 is an unknown punctuation mark and is omitted from the translation.",
+      "line_id": 13421,
+      "source_hash": "845c2659d76bb98d6ef2b75258b574e954e2a1ae9cd10609f7d2d3f1ddb430a4",
+      "source_evidence_sha256": "04f78ffd7f347be0f048837911c47355a846f3ec8736332a974c62be05dba100",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:4": {
+      "en": "in one in Jakin the festival of weeks",
+      "notes": "Uncertainty in transcription and reconstruction affects 'Jakin' and 'weeks'. The phrase 'the festival of weeks' is supported by repeated evidence.",
+      "line_id": 13423,
+      "source_hash": "a6040f6e4b14681845a083426178bb03127dc9383ec409dd6dc0e82ffd5e666f",
+      "source_evidence_sha256": "b3a3ce5b0d90270aefe8ba5f619eb75a21dcf672f1d0a486645bbbfa3b53d5fc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:5": {
+      "en": "In four in Jakim the day the remembrance",
+      "notes": "Uncertain reconstruction and meaning due to damaged text. The number 'four' and the repetition of 'in' are based on visible fragments. 'Jakim' is a proper noun. 'Remembrance' is uncertain due to damage.",
+      "line_id": 13424,
+      "source_hash": "0c845aafad10adc674bcf9456929542849e8a53ea56170a865772b70823954ba",
+      "source_evidence_sha256": "afeb42e6cb29ec3bcb5c2e1e022d7799b3a56c1233f8b14338e8f2a47e1d747d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:6": {
+      "en": "in [six] in balcony the day of atonements",
+      "notes": "The number 'six' is heavily damaged and uncertain. The phrase 'the day of atonements' is supported by repeated evidence, though its exact structure is unclear.",
+      "line_id": 13425,
+      "source_hash": "edfd65f52e48ea8432f2e9591fbee96d071500fa6eaf4539095a27caa26d82e9",
+      "source_evidence_sha256": "b8617b3ffc57287b06626c49f73e051972d8782069ec3acfb4795e45167d68d0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:7": {
+      "en": "in four in Jeshebeab the festival of booths",
+      "notes": "The transcription is partially damaged and reconstructed. The number 'four' is uncertain. The phrase 'the festival of booths' is supported by repeated evidence.",
+      "line_id": 13426,
+      "source_hash": "bd36e288f38322718517e272747e30ac664dfc4ae6b495f3bbcb8c6208e68756",
+      "source_evidence_sha256": "c35765e1fa740f32af8cb9832c004bd5867c699b90a4a47e0033332c057fcdb2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4v:9": {
+      "en": "the fifth of its appointments",
+      "notes": "The transcription includes a reconstructed particle 'ה' and a suffixed form of 'מֹועֵד' indicating possession. The final punctuation mark is omitted as it has no clear translation.",
+      "line_id": 13428,
+      "source_hash": "90614feaa726b83efcc0ce913b36a749669e138b13b2cb64afbf75d427d12d6d",
+      "source_evidence_sha256": "526829dab685bec12c0827d5b4a7992b5bf8309ce12be0a8445a3035fc44a060",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:1": {
+      "en": "in six in Hezir the day of the atonements",
+      "notes": "The phrase 'the day of the atonements' is supported by repeated phrase evidence. The number 'six' and the term 'Hezir' are uncertain due to the damaged transcription.",
+      "line_id": 13434,
+      "source_hash": "00b47176402c917d99840f6c90b6631e2732dc0b37a6ae5f0e918227ea8cda5c",
+      "source_evidence_sha256": "a4126eebb7dc03f1e7f6a7aeca93032854ae3a6d09643f5f5709bf08008258a2",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:10": {
+      "en": "In Ezekiel, the day of remembrance",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The number '4' is untranslatable and omitted. The final punctuation mark is omitted as it has no independent meaning.",
+      "line_id": 13443,
+      "source_hash": "c42f156edf1835fd0996f57028647f09ed647be186f54f4bf4c1c101c2ee299c",
+      "source_evidence_sha256": "f1f4e5c12347335d3eebc4d841bc620219da9ab655462da8fe65b4143d893831",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:11": {
+      "en": "in six in Jakin the day of the atonements",
+      "notes": "Uncertain transcription and reconstruction in multiple words. Phrase evidence suggests 'the day of the atonement(s)' but is not fully supported by the visible text. Omitted uncertain punctuation mark at the end.",
+      "line_id": 13444,
+      "source_hash": "e253f70d0c329ed0007a350da2e9a296f2353cadaa6ad0877ca19ad0e3971e21",
+      "source_evidence_sha256": "ebaeca16e01ddd2149f591d07c05e1df4833c66cdf949a5565ebd860229ab750",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:12": {
+      "en": "in four in Gamul festival the covers of foliage",
+      "notes": "The phrase 'the festival of (the) booths' is supported by repeated evidence but not directly reflected in the translation due to strict adherence to recoverable tokens. The number 'four' is uncertain and lacks a trusted gloss. The term 'Gamul' is retained as a proper noun without further context.",
+      "line_id": 13445,
+      "source_hash": "58075f34774bb9216abb311cd3521d70d20e595c4ee74bcdc5d32e580bbbce4f",
+      "source_evidence_sha256": "5a4c2694916d6c08f4adde314e3cc671e6f34244d578fa3cfd4d1ffa10faa315",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:2": {
+      "en": "in four in shatter festival the cover of foliage",
+      "notes": "The phrase 'the festival of (the) booths' is supported by repeated evidence but not directly reflected in the visible transcription. The number 'four' is uncertain due to damaged transcription. The term 'cover of foliage' is a reconstruction.",
+      "line_id": 13435,
+      "source_hash": "3ba54b83be40fbc23d31eca74a5bee5fd849fc89ec6556106a5fe286722ab0ba",
+      "source_evidence_sha256": "2df170f2de069c7f02f46d4a4d43a8a5fce9b650b206c6375ac8dc61a557b6d0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:5": {
+      "en": "the sixth of its appointments",
+      "notes": "The final character '׃' is a punctuation mark and has been omitted from the translation as it cannot be translated independently.",
+      "line_id": 13438,
+      "source_hash": "ea3cebffbd76cf0e558c991632682ed6f625d0c394abeb26f8545150499776df",
+      "source_evidence_sha256": "1da275fba30edbf63f1a5495b20da4e58a0bd71579110670f4a090a6d8b4236a",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:6": {
+      "en": "In three in Ezekiel the Passover",
+      "notes": "The numeral 'three' is uncertain due to damaged transcription. The term 'Passover' is reconstructed and uncertain.",
+      "line_id": 13439,
+      "source_hash": "0e57827aa051f026f61713eeb9416582dd8de0121e309099f20446f3a15bc099",
+      "source_evidence_sha256": "12fa9e5df8940a74a07e0fdada102e401dd3210eb755f4a35a75a07fc06b0663",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:7": {
+      "en": "In one in Gamul the sheaf the omer",
+      "notes": "Uncertain meaning of 'הנף' and 'אׅ'; transcription includes damaged or uncertain characters.",
+      "line_id": 13440,
+      "source_hash": "e7ab514ab16e284b1f330a7a5c51857f6e6891cc8368f50cb21fcf6ea927f4a5",
+      "source_evidence_sha256": "1f87e047efaad00ffe13d5665eb3d670647e77b694d6c5b9a3ca1902edd9476c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:8": {
+      "en": "In the fifth, in Maaziah the Passover, the second",
+      "notes": "The transcription contains reconstructed elements and an uncertain numeral. The final colon is omitted as it has no independent translation.",
+      "line_id": 13441,
+      "source_hash": "b2ac2349bed69c4b12b210878976c4c33956c405815b018f21088ae6142f9d33",
+      "source_evidence_sha256": "98515c4f55f1ffb1acbc1e11680e363b810a3c7af34be81382213a79bc524d19",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f4vi:9": {
+      "en": "In Malkijah the festival of the weeks",
+      "notes": "The phrase 'the festival of the weeks' is supported by repeated phrase evidence. The transcription is heavily damaged, with two reconstructed words and three uncertain words.",
+      "line_id": 13442,
+      "source_hash": "f8d933275fe6706e0187de0af0795c77508b0e6f4de67670ab7a2e7c540f3888",
+      "source_evidence_sha256": "2e9b278205c172364d4dde03a686903d1da00a5539b195026fd116ee530dadb7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f5:1": {
+      "en": "the months",
+      "notes": "Uncertain due to damage and reconstruction. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 13446,
+      "source_hash": "ab3f966108daeacb666bddb1e41c1b19c8ed12ecb7bf3baafd5a213e21a83f49",
+      "source_evidence_sha256": "e0b1421e1ea4d4717523dc9d48cb9520caa6631fee7cde064705edfd8f8ba333",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f5:2": {
+      "en": "your signs forty",
+      "notes": "The transcription contains damaged and uncertain elements, including a reconstructed numeral and an untranslatable character (ε). The final punctuation mark (׃) is omitted from the translation as it cannot be rendered independently.",
+      "line_id": 13447,
+      "source_hash": "ea13f06f2cd812bea7c59f386737bb5388f9499e50d824867f95b9b729f9c3ab",
+      "source_evidence_sha256": "ec7d914b1f145421c9d63227216d65b1a0d748e52b26c3cba17ef3ae00edd3d8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f6:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (epsilon) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All words are marked as unknown or uncertain, and no semantic constraints or phrase evidence provide additional context.",
+      "line_id": 13448,
+      "source_hash": "085fe9431f9681cc4ac87d4539d30aecf55199f45254775a7d5d6bdab88a5794",
+      "source_evidence_sha256": "0e78450379940d872a5af22fe852fee03f768151c6fe1bea3afda33abb4194f3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f6:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed word 'ימ[ י ]ם' (days), but no coherent English phrase can be formed without speculation.",
+      "line_id": 13449,
+      "source_hash": "13abd5a088c1308d5c4e9e4bd794eea79ef26187e0f9a49c5c59bd3f94d33991",
+      "source_evidence_sha256": "2a2666bdee1bd5e4bc31d719eb8aeb39ee61cd59984ff02bcb98255300a736d1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f6:3": {
+      "en": "thousands and six hundreds",
+      "notes": "The initial and final 'ε' are untranslatable and omitted. The adjective ']ע#ת' is uncertain and omitted. The phrase 'שש[מאות' is supported by repeated evidence as 'six hundreds'.",
+      "line_id": 13450,
+      "source_hash": "f2ebb980694d44bbfb7e7546519950197ba038bbff2151d3d997322f6b76ad32",
+      "source_evidence_sha256": "6892b0cd67dc4003ea998e6331c49a7b326d6e602fe7c2c90b48f19c04c81553",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f6:4": {
+      "en": "thousands and eight hundreds",
+      "notes": "The transcription contains uncertain and unknown elements, including a Greek letter epsilon (ε) and damaged Hebrew characters. The phrase 'eight hundreds' is supported by repeated evidence, but the overall context remains unclear.",
+      "line_id": 13451,
+      "source_hash": "aa61b026e9264b6e91cc4b1768f5e40295f1c3ba9fac82a507a7c51f470a4248",
+      "source_evidence_sha256": "1b86da05697323809680d28977756bf9d1de9856e08fd50963d6af3da92f7aed",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f6:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and punctuation marks. The visible characters (ε, ׃) and reconstructions do not form translatable lexical units.",
+      "line_id": 13452,
+      "source_hash": "62a36a476f51878db05b38113d676262706061683855174c6bddde7c78744cd1",
+      "source_evidence_sha256": "55fa7d08a3ebb1cbdbc03293cb6d70830bf5c801a1ca7ee1f99a90d9b78986b9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7i:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only a Greek letter fragment (ε) and uncertain markers.",
+      "line_id": 13453,
+      "source_hash": "4e5835f4624ca064db13d0f286d532c090fb2eb984f4e60440fabe4e614ef39b",
+      "source_evidence_sha256": "7baaa56e1dc3ab018bb59d12dc83ec43bd1bc5bb2612c013a4fd551d1ca74243",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7i:2": {
+      "en": "days twelve",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The number 'twelve' is uncertain due to the ambiguous lexical gloss.",
+      "line_id": 13454,
+      "source_hash": "f695ccd4b5958b69d18845d4e0a359a536c7db684b2f099bd0dcf94d9db9f016",
+      "source_evidence_sha256": "4d771afb7df51db442800f1f5f93105992f0380244fb68f936b6618d10ec84bd",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7i:3": {
+      "en": "signs",
+      "notes": "The transcription contains uncertain and unknown elements, including an untranslatable Greek letter (ε) and a damaged Hebrew word. The translation retains the recoverable term 'signs' based on the lemma 'אֹות' and its lexical gloss, despite uncertainty in the transcription.",
+      "line_id": 13455,
+      "source_hash": "e4051b95a4306633620aea4896cd747fe66a7ccec890899f9c13083674c6f0bb",
+      "source_evidence_sha256": "0a3fb4fff92e1c245b7f0f5fe4559fdc937e2684f13e5699291f70838ae7a3b6",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7ii:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only a reconstructed fragment and an untranslatable Greek letter.",
+      "line_id": 13456,
+      "source_hash": "9433b283808449e065d370febd1a65701591dd549e00fa2f0eee87a3efd3dbec",
+      "source_evidence_sha256": "16a8f4127c5f94714a87537d7877d3c495e1df61ccee66236490ea305f2f16f8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7ii:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary and uncertain characters with no defensible lexical content.",
+      "line_id": 13457,
+      "source_hash": "ac768ec3a3d59dad4a2ad72eada24c5605f6a63727d2d92af00541f705848e28",
+      "source_evidence_sha256": "91c600d2b22f17f72a7ef4bfa842fa3fbe9623092835e649018384b8ed30dc5a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f7ii:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains a reconstructed fragment (# [) and an uncertain symbol (ε), with no clear lexical or grammatical meaning. The final character (׃) is a punctuation mark with no independent translatable value.",
+      "line_id": 13458,
+      "source_hash": "a812b2b08df639cda73287ad61db9342ac188bfaafc6f66a4c00cec70f1c80fd",
+      "source_evidence_sha256": "3be93ecf91627ee2203a872c5ebe95de4a10db7a84414fb16ad894a5184b6351",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f8:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment with no recoverable meaning.",
+      "line_id": 13459,
+      "source_hash": "5093e9010ceb8657c92397a1887d9856f092af6fb4d840199c75394a1e31474a",
+      "source_evidence_sha256": "62a7efeaf5ed3cbc2a7a715b5b44f897d424c582b66e0abe3840634a3a0b0e34",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f8:2": {
+      "en": "to days",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The phrase 'to days' is supported by repeated phrase evidence, but the overall meaning remains uncertain due to the fragmentary nature of the text.",
+      "line_id": 13460,
+      "source_hash": "d7b0d2918f480d4cc99efc1ac80d6502ac067d86f33db02a95a0e8debdf6efdf",
+      "source_evidence_sha256": "9ac826192520302dda509c3b14d83111ee55a55356891ce674e4ceafdf62a969",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f9:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain elements, with no clear lexical items surviving. The visible forms do not provide sufficient evidence for a defensible translation.",
+      "line_id": 13461,
+      "source_hash": "e56c373b8da16f061f2c3123fece91388e264b628f83f346ddf7bd77fc614b92",
+      "source_evidence_sha256": "1698b11ab77cb6025bec0e0ee60f2c342001f7b83b997c83e87f8afcc028126c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q320 f9:2": {
+      "en": "account",
+      "notes": "The transcription is heavily damaged, with only the word 'account' (חֶשְׁבֹּון) recoverable. The surrounding characters (ε, ː, and other symbols) are either untranslatable or represent damage, and are omitted from the translation.",
+      "line_id": 13462,
+      "source_hash": "284f064ae39e56ec70834b05a189fe1ee41989c41140c1f1c1f33065de939369",
+      "source_evidence_sha256": "4ff48e044adb191fd93fed562cf60e9ccfc22810a059982654df4ad61e03492d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

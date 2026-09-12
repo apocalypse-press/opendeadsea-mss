@@ -1,0 +1,48 @@
+{
+  "id": "7Q3",
+  "label": "7Q3",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 4,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q3 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of two uncertain and unglossed Greek fragments, 'εντως' and 'υ', neither of which can be translated independently or in context. No defensible English words survive.",
+      "source_hash": "02e8b527c588765b78123c1deb4671f129c8afdc0756d192ef9e4c82d1cc12e8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q3 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment contains Greek characters that are uncertain and lack sufficient context for translation. The words 'ακειμ' and 'σ' are incomplete or damaged, and 'καὶ' is a conjunction without clear context. No defensible English translation can be derived from the available evidence.",
+      "source_hash": "9175db9b73088b3f1882990e5d2919f7749e17d5429c5ec141da6ac7cdefede7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q3 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of highly uncertain and incomplete Greek characters (αν, δ, τι, εγ) with no trusted gloss or contextual evidence. No defensible English translation can be derived from the surviving material.",
+      "source_hash": "1ed7017a06ce07dce8b4e10267b052f6076ae10b9b8389b47d92b61b66310e69",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q3 frg. 1 line 4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription 'ειατ' is uncertain and lacks sufficient context or lexical evidence for a defensible translation.",
+      "source_hash": "be960463dbc7b77faefb856be16a9bc52c2d76d6937ce8f349ab924ac78545c5",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

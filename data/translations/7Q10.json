@@ -1,0 +1,24 @@
+{
+  "id": "7Q10",
+  "label": "7Q10",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q10 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter 'νε' with no clear lexical or contextual meaning. No defensible English translation is possible.",
+      "source_hash": "2987720e81ba9d62b03788328279dbab03e14b66e815da8d0336d7a9e60fb3a6",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

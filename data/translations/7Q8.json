@@ -1,0 +1,48 @@
+{
+  "id": "7Q8",
+  "label": "7Q8",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 4,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q8 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment contains only a single Greek letter 'σ' with no recoverable meaning or context.",
+      "source_hash": "dfedd01dc21518596caad623212ae965cdd4d7e6ce0d1f3f3cfa18d0b17a085a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q8 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The Greek fragment 'εσο' lacks sufficient context or identifiable lexical meaning to produce a defensible English translation.",
+      "source_hash": "a4848fe79a35971936e491491301ff5caf9e243475c24abed9d0301eb8673591",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q8 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek character 'λη' with no identifiable lexical or grammatical context. No defensible English translation is possible.",
+      "source_hash": "2587ad437b929dc62610f1c579d91fb74a686a3f5f6e4bc8e1d5f43466f8ce0c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q8 frg. 1 line 4": {
+      "en": "[no recoverable text]",
+      "notes": "The only surviving character is the Greek letter 'ν', which cannot be translated independently without context.",
+      "source_hash": "b6f37dc238796462c62a3a2959a934ca4d4777abc312a5d2d3ac0f41a3595664",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

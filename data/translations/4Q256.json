@@ -1,0 +1,597 @@
+{
+  "id": "4Q256",
+  "label": "4Q256",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 58,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q256 11:11": {
+      "en": "And they were asked about his words",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed word (כול##[), which are omitted in the translation. The suffix ׳ו in דברי׳ו indicates possession, translated as 'his words'.",
+      "line_id": 9644,
+      "source_hash": "eb467456b5a63fdc189eb38c1b4e88084a1c95f0c0100aad5cb3433bd0b475a2",
+      "source_evidence_sha256": "a8de25f6450abef7fef8d1ba9950ca7a454481212ace78ed3e07395645722845",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:12": {
+      "en": "He will not touch the purification of the great until he inquires of him",
+      "notes": "Uncertain reconstruction of damaged text in positions 5, 8, and 9. Unclear meaning of 'רבים' (great/much/chief) and 'עד' (until/unto). Final 'ε' in positions 1 and 11 is untranslatable.",
+      "line_id": 9645,
+      "source_hash": "b963475f826dc55dd5b57e41cdd1c299e3b4a2b7e971e1fd2683d14b0676eb9b",
+      "source_evidence_sha256": "8a436b6ad9c9f4978764504063d554496a49b834e21d00c58c800609852fc2f8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:13": {
+      "en": "And in filling to a complete year they will ask him much upon his words.",
+      "notes": "The phrase 'to a complete year' is supported by repeated phrase evidence. The verb 'filling' is a conservative rendering of the infinitive construct 'מולאת'. The pronoun 'they' is licensed by the 3rd person plural verb 'ישא['. The phrase 'upon his words' is a literal translation of 'על דברי׳ו'.",
+      "line_id": 9646,
+      "source_hash": "713bc07974ae4553b4aafb8e7b70e4773f88bf06f38cb528fe3466b8295ec32c",
+      "source_evidence_sha256": "800fadb6fa4256f5e76553be3ec095ca28ad3519a4f03dfef604bf840fc0f89d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:5": {
+      "en": "And even not he will speak to his face",
+      "notes": "Uncertain reconstruction of ]י?דבר#[ as 'he will speak'; תכונ׳ו interpreted as 'his face' despite uncertain gloss; ε characters omitted as untranslatable.",
+      "line_id": 9640,
+      "source_hash": "bbc149ca7dd590eb6225be9abd6998676a54008edcff9b56c440d5e7257192ae",
+      "source_evidence_sha256": "6f62b5c0418da95b2bcf93860ec90965a1838c42b0de858ce0e44ea93e28d0e9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:6": {
+      "en": "and in the seat of the many not to speak a man",
+      "notes": "Uncertain transcription and reconstruction in positions 5, 6, 8. Position 1 and 10 contain untranslatable characters.",
+      "line_id": 9641,
+      "source_hash": "22c21de35b9cb49c4ec737fc1412fa257b372040e703e0d17185433276a6f73d",
+      "source_evidence_sha256": "d1f3eab7090f43a48d124e281fbafea16733289e1caa8525185b24c466831604",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:7": {
+      "en": "And all the man who has the words to speak",
+      "notes": "The initial 'ε' and final 'ε' are untranslatable and omitted. The phrase '(et) the words' is supported by repeated evidence for positions 7-8. The phrase 'every person whom' is supported by repeated evidence for positions 3-5, but 'all the men' is also supported for positions 3-4; the former is preferred for better context fit. The verb 'to speak' is chosen over 'push back' based on the context of 'words'.",
+      "line_id": 9642,
+      "source_hash": "20ef31bf216da14e43c9ed373bf6741afb19ef53954c642bd160aaf8d04b8c9f",
+      "source_evidence_sha256": "1f8215bcfcadf16a7ff6154d9758cd255b9bbf5ea86413278e68ceb1dff90bf1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 11:8": {
+      "en": "If they say to him, and all the willing from Israel",
+      "notes": "Uncertain reconstruction of 'speak' and 'incite/be willing'. Fragmentary nature leaves syntax incomplete.",
+      "line_id": 9643,
+      "source_hash": "091326e4208395f39c47134b50e8114f1e3d6fed00be07844aca6b9e5142f860",
+      "source_evidence_sha256": "8a15adf6f4be7c979aa1bac80eb420a9daeeba91f662a8a752401c969373e347",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:2": {
+      "en": "In secrets, a miracle and trustworthiness in the midst of men, a gathering, to walk blameless, a man, his fellow in whole",
+      "notes": "Uncertain reconstruction at positions 10, 17, and 18. Phrase evidence suggests 'walks blameless' for positions 12-13, but 'each (et) neighbor' for 14-16 is less certain. The phrase 'an evil in all' for 16-18 is weakly supported.",
+      "line_id": 9648,
+      "source_hash": "bc51754bb629e663ac52ebc468fb77fb19cd3a1c56721b0098f96a1e0b00934d",
+      "source_evidence_sha256": "0b2eb9c7397f2101a764bc4266448cb2ee86f0d494e6df69efbb0d4994408841",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:3": {
+      "en": "Revealing to them: she is the time to turn the way to the desert to prosper them in all that is found to make",
+      "notes": "Uncertain reconstruction at positions 11, 18, and 19. Phrase evidence suggests 'having insight in all' (positions 13-15) and 'every (the) [one who was] found' (positions 15-17), but these are not directly applied due to lack of direct contextual fit. The translation conservatively follows recoverable words in order.",
+      "line_id": 9649,
+      "source_hash": "04c2a75262d5e8825b470baf600bd856fdb6eeaa9c0a5b9ec701eb1cd865784e",
+      "source_evidence_sha256": "07a8213a19040eba6cf5c372dab620afbb6385548f61cc33e1ec7c3fef5e0dcf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:4": {
+      "en": "In this time, separate from every man who has not turned aside from all injustice, and these",
+      "notes": "The phrase 'every man who has not turned aside from all injustice' is a reconstruction based on the visible text and lexical glosses. The final phrase 'and these' is uncertain due to damage in the source text.",
+      "line_id": 9650,
+      "source_hash": "9a2b50a3e360a63f6ffcfa742eede020aaab146ec3852445a60a1c627c23eeba",
+      "source_evidence_sha256": "b1128127373dd24e95e27262d1672a383291e8306d78b65772e3b3d818769641",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:5": {
+      "en": "The way to the discerning one at these times is to love him and with hatred of eternity with",
+      "notes": "The translation includes reconstructed and uncertain elements, particularly in the phrases 'תכוני' and 'ע##[ ולם'. The exact meaning of 'משכיל' is unclear, and the final phrase 'עם ]' is incomplete.",
+      "line_id": 9651,
+      "source_hash": "c2a74f50a37afcac0e233e2697ce568aba2d6e1c2bfd229708dc67a7107d963b",
+      "source_evidence_sha256": "f12d2df80d6ad65519529c28f80351a5e639b8ed9fdb4a8c4ad76eabff3ce3a7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:6": {
+      "en": "A man in the pit of the wind's hiding place and to leave to their abundance and profit as a servant to rule over and humility to faces",
+      "notes": "The translation includes all recoverable words in order, with uncertainty in the reconstruction of 'to rule over' and 'in' due to damage. The phrase 'to rule over' is supported by repeated phrase evidence, while 'in' is reconstructed. The overall structure is fragmented, and some relationships are unclear due to damage and uncertainty.",
+      "line_id": 9652,
+      "source_hash": "98445e532f8b5c5f0e17547a6bb5b79258ff455736b70560ac2c0a571c16c574",
+      "source_evidence_sha256": "05abd6f8f19848a2a5ba8b344bac394692da174837fa23a63a32d9474a62f744",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 18:7": {
+      "en": "the one ruling over it",
+      "notes": "The translation follows the dominant contextual rendering of the phrase evidence for positions 1-3. The final two characters are untranslatable and omitted.",
+      "line_id": 9653,
+      "source_hash": "8b2542c26c4d025371cb1b10e4e39be7ca5a10a55fd78ff283f8efee55e1131b",
+      "source_evidence_sha256": "03a07bc41384c145937448bc2cbab252eda917e6a38d2d7c74cef23ded72039f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:1": {
+      "en": "Lamps from Zebul of Holiness and with their gathering to the dwelling of weight in the entrance of appointments to the days of the month together",
+      "notes": "",
+      "line_id": 9654,
+      "source_hash": "95b3334446bf58e6717d090f62474730fc8dbd56711c4acba1ab35d6191e5b83",
+      "source_evidence_sha256": "b0fcf7c97d9ef5f43e5fb5a85a03b4c1f18de7f29db1cbaa01204dfaccc6470e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:2": {
+      "en": "Turning points with their handing over this to this in being renewed a great day of holiness of holy things and a sign",
+      "notes": "The translation includes uncertain and reconstructed elements. The phrase 'a month of days' and 'day [is] great' are supported by repeated phrase evidence but are not directly reflected in the translation due to the conservative approach. The lexical gloss for 'מסרו' is uncertain, and the translation reflects this uncertainty.",
+      "line_id": 9655,
+      "source_hash": "e4142ed6306e62469ef234b50a6e5c0d13318f4544adad3ebf32db05c89ff5b7",
+      "source_evidence_sha256": "e56b7c712d0bf4332558423fe394882558fb5072f2cf2205168c067a5a561b63",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:3": {
+      "en": "To the opening of loyalty in eternity to the heads of appointments in the whole end that was in the beginning of months to their appointments",
+      "notes": "Uncertain reconstruction of 'loyalty' and 'eternity'; damaged syntax may obscure relationships.",
+      "line_id": 9656,
+      "source_hash": "92b7802ec8c81519014918216a9583363fd929d6f7152c64e2423783d8ebc9cb",
+      "source_evidence_sha256": "df922395a368fbe865f95032113400f546e5b648b592c1d641129f93d42ea4dc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:4": {
+      "en": "And [the] day of holiness in their establishment for remembrance in their appointments, a contribution of lips, I will bless as [a] portion engraved unto eternity",
+      "notes": "Uncertain reconstruction of 'day' and 'portion'; uncertain gloss for 'establishment'; 'bless' or 'kneel' is ambiguous; 'engraved' is a participle with uncertain subject.",
+      "line_id": 9657,
+      "source_hash": "0904f5baa936af185550264e27528936c819de6b89389f3d3d6ce8e9165b239d",
+      "source_evidence_sha256": "5504e924eca9495f6637c65eb27354cfa419698d21c0ebb2270bdf1584800610",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:5": {
+      "en": "In the heads of years and in the turning point of appointments in the completing of the portion of their establishment, the day of its justice, to this",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'תכונ׳ם' has no trusted gloss, and 'מ##[ שפט׳ו' is marked as uncertain.",
+      "line_id": 9658,
+      "source_hash": "ba9cecfdb9a85c00b08057dfab21180c68d6da7c2d93b7f6e6496e62a49adafd",
+      "source_evidence_sha256": "18b6edcf28214600c01eb819bad5732e7599239000ebffe8bf1f3312cd77ee23",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:6": {
+      "en": "An appointment of harvest to summer and an appointment of seed and an appointment of young grass to the years of their weeks",
+      "notes": "The translation accounts for all recoverable words in order, preserving visible morphology and lexical items. Uncertainty in reconstruction and damage is noted, particularly in positions 9, 11, and 12. The final character 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 9659,
+      "source_hash": "c9e53833990ae2540b911b0b5196e50c5e60f903c0acc024a2b0d597a37c8bfb",
+      "source_evidence_sha256": "faf0b85bd4b75c47c2865aaaea0c05403d2ea1760b6b4f4e85d730a7dadd7248",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 19:7": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only damaged or untranslatable characters (ε, #, ׃). No recoverable text survives for translation.",
+      "line_id": 9660,
+      "source_hash": "b8b84e99a74b351211eeee5a22b748c1bf05c71218261ab9d6c94a6157bd9932",
+      "source_evidence_sha256": "4e6a3f1112f4f4da8fb62ba988288570c105aef5e0979e15cb5df61d8a8f91d8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 1:9": {
+      "en": "and to hate all the sons of darkness",
+      "notes": "The transcription contains an uncertain character at the beginning and an unknown punctuation mark at the end, which are omitted in the translation. The phrase 'all the sons' is supported by repeated phrase evidence, though 'sons' is uncertain in the source.",
+      "line_id": 9612,
+      "source_hash": "22ffde33c9a54c9b863f2831cf0b5bed0c79e344268239f00281005cff1dfebc",
+      "source_evidence_sha256": "9c1c36fbe8f0efbbd19d386a1dc27adbc5a6e730d3c11a0d5446d22743541e38",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:1": {
+      "en": "In (the) casting me and I like as (he) judges me. In (the) beginning (of the) sending your hand and your foot I will bless (the) name.",
+      "notes": "The translation includes reconstructed and uncertain elements, particularly in the phrase 'beginning of the sending your hand' and the overall syntax. The phrase 'casting me' and 'judges me' are based on visible morphology, but their exact meaning is uncertain. The phrase 'I will bless the name' is supported by repeated phrase evidence, but the overall structure remains fragmented.",
+      "line_id": 9661,
+      "source_hash": "e649be545b89ebb89ad993e932029cc5a271bcd54baab84ec4251e218b0c0b95",
+      "source_evidence_sha256": "df60eafe2de5a079e281aacfb701e59085bfd35d94ec2b40f3116473757e821c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:2": {
+      "en": "In the beginning, going out and coming to sit and arise and with the couch, I will cry out of and I will bless",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'cry out of' is supported by repeated phrase evidence. The final verb 'bless' is uncertain due to damage in the source text.",
+      "line_id": 9662,
+      "source_hash": "d832137e9d293658aaf86049b9d6bb9097ce7691d701fb3fa67ae11ab25c8601",
+      "source_evidence_sha256": "d23cb74cc6ba848821a101beac0ed1976c1b02ee13ce0d4d3501bc66a5c79348",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:3": {
+      "en": "The contribution of the issue of my lips in the row of men and in the beginning I will raise my hand to grow fat in delight produce",
+      "notes": "Uncertainty in positions 12 and 16 due to damaged transcription. Phrase evidence suggests 'the utterance my lips' for positions 2-3 and 'he raised a hand' for positions 10-11, but the translation retains literal glosses due to insufficient support.",
+      "line_id": 9663,
+      "source_hash": "e275ba4f308bca5fe985fdfb55bec7f5ced728b597ff9a1b2676e9b4b2d7c251",
+      "source_evidence_sha256": "958cb1787365fdd15bf95ffd20b54164fc48fb5b35b8377cef3e2b82007daf6a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:4": {
+      "en": "The world, in the beginning, trembling and fright, in the site of distress with emptiness, I will bless in the miraculous might and in his strength.",
+      "notes": "The verb 'bless' is reconstructed and uncertain. The phrase 'in the miraculous might' is uncertain due to damage in the source text.",
+      "line_id": 9664,
+      "source_hash": "f766a45c01cbf02e207d0d0878a0a506827aa123d815d5fc23af96f50730f893",
+      "source_evidence_sha256": "4b079a73b01485485b6e6d20d60944d92dec690553ad3e2ef3db355b80999134",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:5": {
+      "en": "I will be concerned with his mercies and lean on all the day and I know that in his hand justice all living and truth",
+      "notes": "The text is heavily damaged with three reconstructed words and four uncertain words. The phrase 'all the day' is supported by repeated evidence. 'Every living [thing]' is a supported contextual rendering for 'כול חי'. The translation conservatively follows the recoverable order without adding unlicensed connectors or subjects.",
+      "line_id": 9665,
+      "source_hash": "8c1c065c28c302b660c34e1d6f17424fb9bf3da22b2f248eaea40f9faf0658e9",
+      "source_evidence_sha256": "3908489e26f3f22ed10560704622bd77c60e0040effe9c4add177840a442d3de",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:6": {
+      "en": "All his deeds and in the opening of the rival wife I will praise and in salvation I will cry out together not I will return to a man",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'all his deeds' is supported by repeated evidence. The term 'rival wife' is a possible sense of 'צָרָה_1'. The verb 'return' is rendered as 'I will return' based on the visible morphology.",
+      "line_id": 9666,
+      "source_hash": "9a07db52aecc41070a44dc4c37d66947af828309e2b36f651b5bc22794cfec60",
+      "source_evidence_sha256": "d73077c6348b27c25fc3fb3eccf74f316baccbd8bb855006d7e4c6c67fdee188",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 20:7": {
+      "en": "The deed of evil in good I pursue, a vigorous man. That to the god of justice, every living, and he, he repays to a man.",
+      "notes": "Uncertain reconstruction of 'מ ]ש##פט' and 'הו#?א##ה##'. Phrase evidence suggests 'of God judgments' and 'his he repays to', but the translation follows the visible transcription and morphology where possible.",
+      "line_id": 9667,
+      "source_hash": "e09172971a4528061599453ef09dfc8afe39cb521e4a811cb6a8aad7c42ede7e",
+      "source_evidence_sha256": "8ff7b5e3725533c597a28fa5a56c0c35a21bc63bb970289b14a31e17eea44748",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 23:1": {
+      "en": "And to the dust of his impulse, what will return bitumen and shape a hand to counsel, what will understand.",
+      "notes": "The phrase 'what will understand' is uncertain due to damage in the source text. The phrase 'what will return' is supported by repeated phrase evidence but remains contextually ambiguous.",
+      "line_id": 9668,
+      "source_hash": "588451b65cf82432b164b874c8adc293b78b448c17652ffb9a764530e1e3fc91",
+      "source_evidence_sha256": "e028fc4903e6b9da03f193ee4cf2841a1b0aab6f57567fe45871e927b464fa49",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 23:2": {
+      "en": "as whole which",
+      "notes": "The transcription contains a Greek letter epsilon (ε) at the start, which cannot be translated independently and is omitted. The final word is reconstructed and uncertain, with the lemma 'אֲשֶׁר' indicating a relative particle.",
+      "line_id": 9669,
+      "source_hash": "1baee1038b8a7745dfdffea07a8e6a8246c07b1a9e9dad25e0ab77ae41949925",
+      "source_evidence_sha256": "eb6ede8cd7ab02cc6ef0e69908d0d59e2795f57cf792b788fa5e130e215472fd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 23:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and punctuation. The reconstructed 'ל' (to) is uncertain and cannot be translated independently.",
+      "line_id": 9670,
+      "source_hash": "7a332e6e5991cf04340db68bfa5941fee4ff53d59acf44c4aa0be2e331bddc1f",
+      "source_evidence_sha256": "492ab5656866367c2db8036c10b30cf18564dc8fcf1aed31f702fc55d1fa4be7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:1": {
+      "en": "To turn aside from the portion of trustworthiness to go from the right-hand side and the left-hand side. And every (the) one who comes in the high official of the gathering will pass in the covenant.",
+      "notes": "The phrase 'to go from' is supported by repeated phrase evidence. The phrase 'every (the) one who comes' is supported by repeated phrase evidence. The phrase '[masc] or' is partially supported by repeated phrase evidence but is omitted due to uncertainty. The final phrase 'in the covenant' is reconstructed and uncertain.",
+      "line_id": 9613,
+      "source_hash": "4d8c136228d2dac2abc1349688118fd80146a015091a7876c5322288b2ffc42e",
+      "source_evidence_sha256": "e525fe9f8ba2bb4f99f418baa9d097374d391fa1b04124b16c29e8ed9c6e5fda",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:11": {
+      "en": "in knowledge",
+      "notes": "The initial character 'ε' is untranslatable and omitted. Its presence is noted here as it does not contribute to the recoverable text.",
+      "line_id": 9620,
+      "source_hash": "315394386b4fa825838dc3f9ceffe0bfa3d8458122935c5e275b6f212545d428",
+      "source_evidence_sha256": "505a59e564eef7bb1b290ce7d86860390b61cac531795e9cbca785a175ca713e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:12": {
+      "en": "Eternities and he will lift the faces of his loyalties to the peace of eternities. And the Levites, cursing all the men of the lot.",
+      "notes": "The phrase 'faces of his loyalties' is a reconstruction based on repeated phrase evidence. The phrase 'cursing all the men of the lot' is supported by high-confidence semantic constraints and repeated phrase evidence.",
+      "line_id": 9621,
+      "source_hash": "b64e419614f1b59c6fa539ab4e673220174a0d3a00036dd89328791c101d60e4",
+      "source_evidence_sha256": "7d4d5652347ac39f1221ba4e1ee8ebb6ae9bb4d462ee99a0dbab4befe461a232",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:13": {
+      "en": "Wickedness and they were lowly and said cursed you in all the work of guilt your guiltiness in the hand of all",
+      "notes": "Uncertain reconstruction at position 12. Phrase evidence supported 'saying [be] cursed' and '[will be] cursed you in' for positions 6-9. High-frequency patterns supported 'in all the work' and 'the hand of all' for positions 9-11 and 19-20 respectively.",
+      "line_id": 9622,
+      "source_hash": "39c92840bcc340119be2cde35cc12d10899cb17382d1cae61f3e833e3ca04c51",
+      "source_evidence_sha256": "69c34c76f0e02191d4ff570182bf52bbdeb0432efa27e99784e8d8e5075b8309",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:2": {
+      "en": "to the face of God to do as all that he commanded and not to return from after all fear and fright and melting pot",
+      "notes": "Uncertain reconstruction of 'fear' (position 18) and 'melting pot' (position 22). Phrase evidence suggests 'do according to all' (positions 5-7) and 'turn to' (positions 2-3), but the translation follows the visible morphology. The phrase 'turn back from after' (positions 13-15) is supported by repeated evidence, but the translation retains the literal sense of the visible tokens.",
+      "line_id": 9614,
+      "source_hash": "d69cfcd10e690689d16b146d321cba7a13b710508d64cd69e5a29f3338f4c539",
+      "source_evidence_sha256": "448fbf701c9b6bfc66fd65db19a7ac1ae9e3d7b0bd6535c75373a4d3a56ea504",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:3": {
+      "en": "Those who try in dominion of wickedness and in passing through the covenant shall be the priests and the Levites who bless the god",
+      "notes": "Uncertainty in the reconstruction of 'כוהני ]ם##' and 'ל[ ויים'. The phrase 'to bless the god' is supported by repeated phrase evidence, but the object marker 'את' is omitted in the translation due to uncertainty in its function.",
+      "line_id": 9615,
+      "source_hash": "eee9e67bead6f93efb12f18eb949d3b012593451911eb99f7a3b2318c1234060",
+      "source_evidence_sha256": "f824c2f8bee339b7c6c172510c3b04c3e6ab81f378d862b42058e1ac2a85b635",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:4": {
+      "en": "Saviors and all the deeds of trustworthiness, and all who pass over in the covenant saying after them, Amen, Amen.",
+      "notes": "The phrase 'Saviors' is reconstructed from '[ ישועות'. The phrase 'all the deeds of trustworthiness' is supported by phrase evidence. The phrase 'all who pass over' is supported by phrase evidence, though the gloss 'pass' is uncertain. The phrase 'saying after them' is supported by phrase evidence, though the gloss for 'אחרי׳הם' is uncertain. The final 'Amen, Amen' is a repetition of the same word.",
+      "line_id": 9616,
+      "source_hash": "6f5d8ab7ba633aae8e3996c0624f1abfbf79198c29e74327d2fe04aa14f849fd",
+      "source_evidence_sha256": "61e326cc109643be75d2956633f569979acac2197013019259583d49b0e76265",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:5": {
+      "en": "And the priests recount the justices of God in deeds of strength and make heard all his loyal deeds",
+      "notes": "Uncertain reconstruction of 'strength' (position 10). High-confidence phrase evidence supports 'justices of God' and 'all his loyal deeds'.",
+      "line_id": 9617,
+      "source_hash": "27369cae7798eefcae9fe03680ff620f2286d86de6712ca9fdb8d74546aa5e7e",
+      "source_evidence_sha256": "19ff0f4770d6021d697c36529d3f2f1a37655e139eb028779bee6dafe90ffa41",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:6": {
+      "en": "Compassion upon Israel. And the Levites recount the sins of the people of Israel, and all transgressions of their guiltiness.",
+      "notes": "The phrase 'the people of Israel' is a high-confidence reconstruction of the damaged text. 'All transgressions' is a repeated phrase with strong support. The translation conservatively retains all recoverable words, including the uncertain 'sins' and the suffixed 'guiltiness'.",
+      "line_id": 9618,
+      "source_hash": "5920c8a7dd9fb1fa2b009ebb608a06516fba7bb6a8af6488d2be6bbb68ae068e",
+      "source_evidence_sha256": "41da21493a92b81e9b05445e8a500c3fffcaa9c8ae9165d6c3b9369d18bac081",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 2:7": {
+      "en": "And their sin in dominion of wickedness",
+      "notes": "The final characters 'ε׃' are untranslatable and omitted. The reconstruction of 'ו' is noted but not bracketed in the translation.",
+      "line_id": 9619,
+      "source_hash": "f42eae6a20c109537938518aeaf07691205678f32123864a9d951d56c4dd6640",
+      "source_evidence_sha256": "7a7fc8649b6c1f8cd74fcd1370fd3b8de47e85e28d388df311a2557fc517ad4a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 3:1": {
+      "en": "Avengers of vengeance, and he will miss after the destruction in the hand of all, being complete in deeds. Cursed are you, without compassion, as darkness.",
+      "notes": "Uncertainty in positions 6, 9, and 13 due to damaged text. Phrase evidence supported 'cursed you' and 'in the hand of all'. Lexical glosses were used for other terms.",
+      "line_id": 9623,
+      "source_hash": "e69b83e0705aafab832e5707155ba8376f33234b446c1e49f46174154d794e4f",
+      "source_evidence_sha256": "14db6147afa3a81748f538334b0460dd2ee57adf9687c0aebf7282238c4eba3a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 3:2": {
+      "en": "Your deeds are cursing you in the darkness of fire for eternity. Not they will seek favor to in call and not he will forgive to cover your sin.",
+      "notes": "The phrase 'they will seek favor to' is a high-confidence reconstruction based on repeated phrase evidence. The phrase 'it will be atoned for the iniquity' is a low-confidence reconstruction. The text contains two reconstructed words and three uncertain words, including a possible lacuna after 'ע##ולמים'.",
+      "line_id": 9624,
+      "source_hash": "2336c8faf77976fade30850e7fa5a606ff3b831ea55e8a139f7f0c8227a5223f",
+      "source_evidence_sha256": "eb38d96bb5fc08391f5b9b23f628e22f9ae59e8eb20f1a6a2f0146e6a7fd29ff",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 3:3": {
+      "en": "He will lift up the face, even to the vengeance, and it will not be to his peace in the mouth of all who seize the fathers and all who pass over the covenant",
+      "notes": "Uncertain elements include the reconstruction of 'peace' (position 10), the meaning of 'fathers' (position 15), and the verb 'pass' (position 20). The phrase 'in the mouth of all' is supported by repeated phrase evidence. The translation avoids adding unlicensed pronouns or possessives and retains the visible morphology where possible.",
+      "line_id": 9625,
+      "source_hash": "cd5c825f2f93f0189d50c503ca0a3cf3e61bde4050f502fa1305f4f30df97d1d",
+      "source_evidence_sha256": "0baba2033c934e5822481d4d2670b54d5e9ed14a1ba68672b4dfbb2cde4aa537",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 3:4": {
+      "en": "They say after the ones blessing and the ones cursing, Amen, Amen. And they added the priests and the Levites, saying [be] cursed.",
+      "notes": "The phrase 'saying [be] cursed' is supported by repeated phrase evidence. The transcription has significant damage, particularly in the latter part of the line, affecting the certainty of some words.",
+      "line_id": 9626,
+      "source_hash": "2270d1ebcb3828d731aa1276330029b7e957a4ac7abbf121c3a71c594c2dc70d",
+      "source_evidence_sha256": "23f7bd662495468b388b4e30b8e894a7aceb57d87b0f4b778f9f8a2890e021aa",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:1": {
+      "en": "Exposition to the man of instruction, those who incite themselves to turn away from all harm and to be strong in all",
+      "notes": "Uncertain reconstruction of preposition 'upon' and damaged text at the end of the line.",
+      "line_id": 9627,
+      "source_hash": "f8c92b4ffe61276878b9fe6dc4951d8968512ad7acc8ed51212565e94d124025",
+      "source_evidence_sha256": "96b0645ec47e5bf2064fb51f25f9f5902c26d26aab13ef851964847c3d9e2004",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:10": {
+      "en": "to all instruction and justice and that not be united with abundance and in work and not eat",
+      "notes": "Uncertainty in transcription marked by '#' and '?'; relative pronoun 'which' implied by context; 'be united' is reconstructed; 'not eat' is uncertain due to damage.",
+      "line_id": 9636,
+      "source_hash": "5725abd0daecd7e33bef5fa03c72ff60633da1bcc0e05fca61586d3ccb0c9f59",
+      "source_evidence_sha256": "8b7864e06ef4d6c3aa4b8eeaf7834b2e783997ac331083c1fc021eaf69c19155",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:11": {
+      "en": "[A man] from [the men of] the holiness [from] their abundance and he will not take from their hand anything. And he will not lean upon [all]",
+      "notes": "Reconstructed and uncertain text is present. The translation preserves the visible morphology and lexical items, with uncertainty noted in the structure.",
+      "line_id": 9637,
+      "source_hash": "bf866185c9adcd0ec9d04a1341dc1822c4801449389a4e7e84f09f7fb45d120e",
+      "source_evidence_sha256": "d6b79421bfed92309328dd6195810842a3cebb4b812f939905ab36cd90b86860",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:12": {
+      "en": "The deeds of Abel that Abel the whole which not they know the covenant and all those who contemn the word to destroy",
+      "notes": "Uncertainty in transcription and reconstruction at positions 6 and 9. Phrase evidence supports 'vanity all' and 'all [those' but is not fully contextually licensed. Translation conservatively retains all recoverable elements without adding unlicensed connectors or participants.",
+      "line_id": 9638,
+      "source_hash": "a8892dcdeabf3ad3d926b4d521da6e82fe6b505f797fa7c73661f567f21812ad",
+      "source_evidence_sha256": "17d46213a56b18ae6bbbdbc71328910eb4e8e9097e1e44c3df23009c829e395a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:13": {
+      "en": "From the world and all its deeds to menstruation to their faces and unclean in all their abundance",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'מע ]ש##[ י׳ה ]ם##' is reconstructed as 'deeds' based on the lemma 'מַעֲשֶׂה'. The word ']נ(# ד #)ה#' is translated as 'menstruation' with uncertainty. The phrase 'פ#[ ני׳ ]ו' is reconstructed as 'their faces' with uncertainty. The final 'ε' and '׃' are omitted due to uncertainty and lack of clear meaning.",
+      "line_id": 9639,
+      "source_hash": "1ad8a5764bd94220db464965b450707b152f3c6a7da6b2efe9abfa3cecb998f4",
+      "source_evidence_sha256": "43ce94d83b1c2775afd8fcb61d744e2d125d62dc7643a0c778076873a8764f00",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:2": {
+      "en": "Who commanded to separate from the gathering of men of injustice and to be in unity in instruction and in abundance and gatherers",
+      "notes": "The transcription is partially damaged, with uncertain reconstructions and missing text. The translation reflects recoverable content, omitting unsupported elements. Uncertainty in 'הבדל#' and 'נשי' is noted but not bracketed in the translation.",
+      "line_id": 9628,
+      "source_hash": "4543db0c9171ea61eb122380b58b27fac97e0e5ea389283c2a3f39316dc01227",
+      "source_evidence_sha256": "7e5afacbb6e93a386d10a041ab223b30397d23c6b88e636e5eab6243f0c322e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:3": {
+      "en": "upon the mouth of the many to every matter of instruction and abundance and to make humility and justice and justice and love",
+      "notes": "The phrase 'to every matter' is supported by repeated phrase evidence. The repetition of 'justice' is preserved as per the source. The final word 'love' is a surviving fragment.",
+      "line_id": 9629,
+      "source_hash": "77d5affa612ff70caf6b05ed251ecf9f3ab2938f9b025b0cf550d3aca3128ee2",
+      "source_evidence_sha256": "9728271ece2a92e585189eea1ecc583a03c157c5a836c86aae03e7597666057b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:4": {
+      "en": "Loyalty and be cautious to walk in all ways which not he went a man in the stubbornness their own heart to err",
+      "notes": "Uncertain transcription and reconstruction in positions 1, 7, 9. Phrase evidence supports 'in all ways', 'all ways', 'the stubbornness their own heart', and 'in the stubbornness their own heart'. No high-confidence semantic constraints provided.",
+      "line_id": 9630,
+      "source_hash": "32cbb0ffc4445d5462acbe9e2d3cfe42b821ce0210bafa0225ea17d1562eae2e",
+      "source_evidence_sha256": "66c70d52bb40666491a17b6e9ec84254a1c6aa8c2184679b7508dfe730fea35d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:5": {
+      "en": "For if to found a foundation of trustworthiness to Israel to a gathering to all who volunteer for the holiness in Aaron and the house",
+      "notes": "The transcription is damaged, with several uncertain and reconstructed words. The translation reflects the recoverable text, but some phrases are incomplete or ambiguous.",
+      "line_id": 9631,
+      "source_hash": "f96ff6798f2a2d213c4e3c6ce2708d05db0a6fda2686b6032b440d0facf613ed",
+      "source_evidence_sha256": "027a2ccabee9f5d1ca4dbad53a0a6a9feb716dd5381b783270141a94b7c2e24e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:6": {
+      "en": "Trustworthiness to Israel and those who joined themselves to the gathering and every one who comes to the counsel of the gathering arises upon his soul",
+      "notes": "The phrase 'those who joined themselves to' is supported by repeated phrase evidence. The phrase 'every one who comes' is also supported by repeated phrase evidence. The translation of 'counsel' for 'עצת' is uncertain due to multiple possible meanings. The translation of 'arises' for 'יקים' is based on the hifil stem and the lexical gloss 'arise / stand'.",
+      "line_id": 9632,
+      "source_hash": "abf2ce40e7d3023849463f02922bd251921f1742f7994784f983dd5a6aabfbd3",
+      "source_evidence_sha256": "8d69e45a2374243a3dcf8146b57dc464b223ff1501e536081c754b985c5bf0a7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:7": {
+      "en": "obligation to return to the law of Moses with all heart and with all being all the exile[s] from the instruction upon mouth",
+      "notes": "Uncertain transcription and reconstruction in 'obligation' (position 2), 'and' (position 11), and 'exile[s]' (positions 15-17). Phrase evidence supports 'with all heart' (positions 8-10), 'all being' (positions 12-14), and 'the law of Moses' (positions 6-7).",
+      "line_id": 9633,
+      "source_hash": "d8d8bae9ee355966e917e44f6c29b1ed8b612671aa8f6667f381b450a94f44fa",
+      "source_evidence_sha256": "5159183566f564eea744fdb79f4727d9c9b2ac5f8ec45c7c387692ceb68f9321",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:8": {
+      "en": "The counsel of the men, the gathering, and to separate from all the men of the injustice, and who did not touch the purification of the men.",
+      "notes": "The translation is highly uncertain due to extensive damage and reconstruction. The phrase 'all the men of (the)' is supported by repeated phrase evidence, but its application here is uncertain. The verb 'touch' is a direct translation of the visible morphology, but its contextual sense is unclear. The final clause is particularly fragmented, with multiple uncertain and reconstructed words.",
+      "line_id": 9634,
+      "source_hash": "084b0221cdbd80c82cadfce4fa41f554097d124c113232d214513791cadb53cd",
+      "source_evidence_sha256": "6ed7fb17f1903ef7aa6580b6e2e836fff99f02978a626d1d523180171dc5efd2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q256 9:9": {
+      "en": "The holiness and he will not eat it in unity And which not he will return a man from the men of the gathering upon their mouths",
+      "notes": "Uncertain transcription and reconstruction in 'holiness,' 'not,' and 'unity.' The phrase 'he will not eat it' is supported by repeated evidence but context is unclear. 'Return a man from the men' is a high-confidence paraphrase. 'Gathering' and 'mouths' are context-free glosses.",
+      "line_id": 9635,
+      "source_hash": "3892c12fca2def977a0f896e7920d0383bb8f1bc2f0cc997e9eab5c65cbacbdb",
+      "source_evidence_sha256": "542787a3467277f160a40c354916e3aaf750c1d746017d224186a7c2d23a4b1b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

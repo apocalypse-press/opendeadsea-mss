@@ -1,0 +1,265 @@
+{
+  "id": "4Q119",
+  "label": "4Q119",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; not the edition translation.",
+  "line_count": 31,
+  "generator": {
+    "model": "command-a-03-2025",
+    "audit_model": "command-a-plus-05-2026",
+    "backend": "cohere_v2",
+    "prompt_version": "greek-diplomatic-english-v1",
+    "response_contract": "greek-diplomatic-english-v1"
+  },
+  "lines": {
+    "4Q119 1:1": {
+      "en": "[no recoverable text]",
+      "notes": "The preserved letters 'υ φοβηθησεσθε εγ' are insufficient to identify any complete Greek words. 'υ' and 'εγ' are too short, and 'φοβηθησεσθε' does not correspond to a known Greek lexical form.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "bc05adddeb25bfe358f99f705e58bbdf6fe6f603211fdd305ab17b35306914f9",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:10": {
+      "en": "… war, not …",
+      "notes": "πολεμος̣ (war) and ου (not) are legible; the preceding α̣ι and following δ̣ι[…]υσετ̣[…] are too damaged to recover additional words.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "93cb643928373db9093e0ef8f4c045e4b5d43118edc82141d479cc53512da200",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:11": {
+      "en": "… your enemies …",
+      "notes": "τοὺς ἐχθροὺς ὑμῶν (your enemies) is clear; the rest of the line is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "2ee1d4be69971b0b313f16ec03e0dcf7422ecf5e7b49aaf47d7d4173297e8237",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:12": {
+      "en": "… they are five of you from …",
+      "notes": "ὄνται (they are), πέντε (five), ὑμῶν (of you), ἐκ (from) are legible; the remainder is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "041d5a63cebb61c1779a766cb2439f0bd9b6b84fe94df78379363d4f512d56fd",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:13": {
+      "en": "… the myriads, and falling …",
+      "notes": "αἱ (the) and μυριάδες (myriads) are legible; καὶ (and) is legible; πεσοῦντα (falling) is legible; the rest is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "290df346ca841ab0da0ff52440aa7038e8b95622b3b0814db3635b2a752df494",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:14": {
+      "en": "… and I will look upon you …",
+      "notes": "καὶ (and), ἐπιβλέψω (I will look upon), ἐπὶ (upon), ὑμᾶς (you) are legible; the preceding iota is too fragmentary.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "a3424b8cdad7118138d910311f79a607e87cb2e682c9924001ee10168df9ee5e",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:15": {
+      "en": "… the covenant in you …",
+      "notes": "ἡ (the) and διαθήκη (covenant) are legible; ἐν (in) and ὑμῖν (you) are legible; the initial υ is too fragmentary.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "4a91e9f6598c9f6e2e79f06d363b814380c5445a5b118d1deedf6cf864418bb0",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:16": {
+      "en": "… with the young …",
+      "notes": "μετὰ (with), τῶν (of the), νέων (young) are legible; the preceding epsilon is too fragmentary.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "4a371a9a668467e3f20cff23610dd812ede5ff3e6a75e3db1ef7e8885873e84c",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:17": {
+      "en": "and I will not abhor you and I will be …",
+      "notes": "καὶ (and), οὐ (not), βδελυξόμεθα (I will not abhor), ὑμᾶς (you), καὶ (and), ἔσομαι (I will be) are legible; the following text is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "b642cc7199a7351c41a3d39d5e31445bfd87f7951913c9d385b0b3aa878ed07d",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:18": {
+      "en": "and you will be to me a nation …",
+      "notes": "καὶ (and), ἔσεσθε (you will be), μοι (to me), ἔθνος (nation) are legible; the rest is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "a25297f6ec88576aad2aa75b6980192a5bbfd6b44848410ab5e3f6a71d550ea3",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:19": {
+      "en": "bringing you out of the land of Egypt …",
+      "notes": "ἄγω (bringing) and ὑμᾶς (you) are legible; Αἴγυπτος (Egypt) is partially legible; the rest is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "5701d01405f047d30d10a583b82b24507818aeaae47679b5b5eff24e619f94fa",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'ο̣ρευησθε και τας εντ̣' contains the verb form 'ορευησθε', which is not a recognized Greek word, and the surrounding letters are too incomplete to yield any definite translation.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "182841b3fe3eaa18499358617e80fc9f86411592ffa19e6d23b5087f8c2ee1df",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:20": {
+      "en": "I have broken the yoke of …",
+      "notes": "συνετρίψα (I have broken) and ζυγός (yoke) are legible; the object is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "d2185b944603125568c49d01935e8f952a8deae944233064a5af1a5e08955fdc",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:21": {
+      "en": "with boldness if …",
+      "notes": "μετὰ (with), παρρησίας (boldness), and ἐάν (if) are legible; the rest is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "7430f27c55a582a77ed50bcf4e15b58ddcdc94b30f7d1eaae8c2edc7ae0bfb3e",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:22": {
+      "en": "my commands …",
+      "notes": "προστάγματα (commands) is legible; the rest is missing.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "f9192b638534e86ef28b2ec101800507ec3f35085dec87af306a06e5bfa0d467",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:23": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains only fragmentary letters insufficient to reconstruct any defensible word.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "67e54a8c18200705965e7333a8d20c2e66141f1d0ce074149a04a86a1d3c0611",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:24": {
+      "en": "my commandments […]",
+      "notes": "The Greek τας εντξβας μου translates to \"my commandments.\" The following α[…] is a bracketed editorial placeholder with no recoverable lexical content, so it is represented as […].",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "95370c359719fba9bcd5b5eec92733764773262754585f5e490b1338cdb51a85",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:25": {
+      "en": "and I will do […]",
+      "notes": "The Greek και εγω πξοησω translates to \"and I will do.\" The trailing […] is a missing editorial placeholder.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "bc1a5b170959b595351cad6ef46c7978b2c8f73f8581e7034ff5199b616b44f7",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:26": {
+      "en": "mange and the […]",
+      "notes": "The Greek ψωραν και τξο translates to \"mange and the.\" The following […] is missing text.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "989e5fd620036c168fcc5ba501d6b23a14fcdfbea55fb94f658781cb1c3bc340",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:27": {
+      "en": "and the soul […]",
+      "notes": "The Greek και τξξυφι translates to \"and the soul.\" The trailing […] is missing text.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "b513eb401427c3a16a0df2666fb0c0189974bfd26b725c97557aa57b54458725",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:28": {
+      "en": "your […]",
+      "notes": "The Greek υμων translates to \"your.\" The following […] is missing text.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "06c31bbf0a65feb604216761cbd35dd50265e8db63c34fb757791dc279c2f801",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:3": {
+      "en": "[no recoverable text]",
+      "notes": "The preserved text 'η̣ι γηι υμων εν καιρωι αυ̣' includes the phrase 'γηι υμων' (\"land of you\") and 'καιρωι αυ' (\"in his time\"), but the beginning is missing and the forms are incomplete, preventing a secure translation.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "66f033303182aeee53151dc83d48a6d118e833ebe88e7d89bf84040ca268e646",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:4": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'α̣ι τον ξυλινο̣ν καρ̣ο' contains the word 'ξυλινο̣ν' (\"wooden\"), but the surrounding text is too damaged to provide a complete or coherent translation.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "71badf512ff8406b30c4bc74b11bacf3af41f50f57280cb227b788cd79b6bb7c",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:5": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'ο̣ αμητος[…]τρυ̣' includes the word 'αμητος' (\"unplowed\"), but the rest of the line is missing, leaving no recoverable complete phrase.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "e6d866687144d64d2e069d7afd3099ad7ea24b8b36432a7d782bd58e1c1d0bb2",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:6": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'πορον κα̣[…]γ̣εσθ' contains the word 'πορον' (\"passage\"), but the surrounding letters are too damaged to yield a complete translation.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "632a78e5b58ffcb03254c87134fb9984d7c19efc99bdfea2637e2df32b5c7828",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:7": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'ατοικησ' is too short to be identified as a complete Greek word; it appears to be part of a verb form but cannot be securely translated.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "9c19b9dce243d47a83c886c975ea1d7a1b2a8b2c4add75547712c9cbb5529213",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:8": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment 'ι̣ρηνην εν τ[…]κα̣ι̣' includes the word 'ιρηνην' (\"peace\") and the preposition 'εν' (\"in\"), but the rest of the line is missing, preventing a complete translation.",
+      "source_page": 162,
+      "recoverability": "insufficient",
+      "source_hash": "d3432fa78fc1a0839454ace38a6da703752c671c2e8a306bdaa51fe39df8e6c2",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 1:9": {
+      "en": "… terrifying you …",
+      "notes": "ἐκφοβῶν (terrify) and ὑμᾶς (you) are partially legible; the surrounding text is missing. The following κ[…]πολω[…] is too fragmentary to translate.",
+      "source_page": 162,
+      "recoverability": "partial",
+      "source_hash": "fb9ce27e0e00028e518dcb58da9f8c144acca87c028e59b7db7e92583f28bb39",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 2:1": {
+      "en": "[no recoverable text]",
+      "notes": "The source contains only editorial placeholders and punctuation marks; no identifiable Greek words are present.",
+      "source_page": 165,
+      "recoverability": "insufficient",
+      "source_hash": "a3f0cdb7fcf27a5d03c51f9b5fe52c430c43f52a633c75c95215aba11576abdb",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 2:2": {
+      "en": "[…] and […]",
+      "notes": "The Greek contains the conjunction και (\"and\"). The surrounding brackets represent missing text on both sides.",
+      "source_page": 165,
+      "recoverability": "partial",
+      "source_hash": "cbebaf9ac33dd09f3dd806ec919a5dded996feb9caae62a00c0214b154aac3f3",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q119 2:3": {
+      "en": "[no recoverable text]",
+      "notes": "The source consists solely of editorial placeholders and punctuation; no recoverable lexical content.",
+      "source_page": 165,
+      "recoverability": "insufficient",
+      "source_hash": "f19c8fbe30e6b3661258f697acc0c306724a591fd7726daeda248185c7ff53f0",
+      "source_condition": "fragmentary_uncertain"
+    }
+  }
+}

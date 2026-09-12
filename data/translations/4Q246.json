@@ -1,0 +1,177 @@
+{
+  "id": "4Q246",
+  "label": "4Q246",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 16,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q246 f1i:1": {
+      "en": "Upon her was let loose, it fell before the throne",
+      "notes": "The initial 'ε' and final '׃' are untranslatable and omitted. The particle 'א' at the end is uncertain and omitted.",
+      "line_id": 8573,
+      "source_hash": "0ef16f97d61d31cbd3911b268c998d7e2bcfb066aba04c9756ed721187223a1d",
+      "source_evidence_sha256": "3044d871f65c4e64243daa53b102088a8c08fb38e4b876440cfc6262c89aaa9b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:2": {
+      "en": "king to in eternity come anger and your years",
+      "notes": "The translation is highly uncertain due to fragmented and ambiguous text. The initial 'ε' and damaged characters are omitted as untranslatable. The phrase lacks clear syntax and context, leading to a literal word-by-word rendering. 'שני׳ך' is translated as 'your years' based on morphology, but the meaning is unclear.",
+      "line_id": 8574,
+      "source_hash": "9fa098cfa7d67391640fbeb860787a7a119d0b2b8c24eea66e820224449b3d14",
+      "source_evidence_sha256": "bf21b937ca305ea49e0f055affc67271669500124536bba109d4f2afde474e33",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:3": {
+      "en": "your vision and all that comes unto eternity",
+      "notes": "The transcription contains uncertain and unknown elements, including an initial Greek letter (ε) and damaged Hebrew/Aramaic characters. The translation omits the untranslatable ε and reconstructs the damaged ]ר##א as 'your' based on morphological cues. The particle 'א' is treated as a placeholder and omitted. The final 'א' and punctuation mark (׃) are also omitted as untranslatable. Uncertainty remains in the exact syntax and some word boundaries.",
+      "line_id": 8575,
+      "source_hash": "749fff3b1ddee9d552d56d6fea459ec53295a7c39d9d56112c5b7cebc1edc63c",
+      "source_evidence_sha256": "325a243d43ac855d282a1f2ae1748fd1745af68d6ad2a0a7ded9a3a2daf96f90",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:4": {
+      "en": "Much pressure comes upon the earth",
+      "notes": "The transcription contains uncertain and unknown elements, including an ambiguous initial character and a final punctuation mark. The word 'רבין' is uncertain and may affect the precise sense of 'much'. The particle 'א' at the end is untranslatable and omitted.",
+      "line_id": 8576,
+      "source_hash": "039cdd1521f33f8dd6717b4e156d564a0372f6ee9d975dc4d8ab74960b1d9801",
+      "source_evidence_sha256": "724ec6565d401a7f16c0ec8ebcc0451f1b3e50e1adddb759011958cd0fefc9dd",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:6": {
+      "en": "king Atur and Mitsrayim",
+      "notes": "The transcription includes an uncertain prefix 'ε' and a damaged final word. 'Atur' and 'Mitsrayim' are reconstructed or partially damaged forms. No trusted gloss is available for 'Atur' or 'Mitsrayim' in this context.",
+      "line_id": 8578,
+      "source_hash": "2ee09e3e954f7a54ac869e315401e5f37e88fb47e07ae55e38249b102414a7c3",
+      "source_evidence_sha256": "5acde9e835c699585fb4b1745ebf0177ec9246785210c470c87e14f400628112",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:7": {
+      "en": "Much it became upon earth",
+      "notes": "Uncertainty in the transcription and gloss of several words. The phrase 'much it became' is supported by repeated evidence, but the overall meaning remains unclear due to damaged and uncertain tokens.",
+      "line_id": 8579,
+      "source_hash": "29022a2d547799dcf14cb659e680e76a02a65f9cdfde75174d406e27c14ce75c",
+      "source_evidence_sha256": "b2ae473214e9b7559e11c84af09d92e42679cf4a50ff023c82763a4e29b18aef",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:8": {
+      "en": "they work and all will serve",
+      "notes": "Uncertainty in transcription and gloss for 'ε' and 'ישמ##שון'. The translation reflects the visible morphology and lexical glosses where possible, with 'will serve' based on the pael stem of 'שׁמשׁ'.",
+      "line_id": 8580,
+      "source_hash": "1d75d5eb722c04e884a434fc0da0b81bb9f4552b16672fb22d304cb483856fb9",
+      "source_evidence_sha256": "0da1cd9f5594ca5d5ef65ae14c5ee9f9cb5d5c0331b750f57c7150f29b9fc99f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1i:9": {
+      "en": "Much will be met and in his name honoured",
+      "notes": "Uncertainty in the transcription and gloss of several words, particularly the initial characters and the word 'ר ]ב##'.",
+      "line_id": 8581,
+      "source_hash": "5586c2080212e040473edcd761e6a4b9ce7b3f4d3221c342d5cc0fea2c4db5e3",
+      "source_evidence_sha256": "e7afc1307f48d20e4ad09b0965a86594af6ebba8f148d96d2647dd2dc75694b1",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:1": {
+      "en": "The pure one who boasts about God and the Most High, they meet him as sparks",
+      "notes": "The phrase 'do not say' is not supported by the visible transcription. The translation follows the recoverable words and morphology, with 'meet' as the best fit for the visible verb form. The final particle 'א' is omitted as it cannot be translated independently.",
+      "line_id": 8582,
+      "source_hash": "54e928f9bce1408ad714ea5071784dc5e48f2b5ccdd806003f443f6e82035d29",
+      "source_evidence_sha256": "58a9c6e1780e12b55e4de816c4df710477a5b2b598cbe0ccc91ec99f472337d9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:2": {
+      "en": "The vision that the kingdom will become, years they will reign over",
+      "notes": "Uncertainty in the transcription of 'חזו?ת' and reconstruction of 'שני[ ן ]'.",
+      "line_id": 8583,
+      "source_hash": "aeec6bb73f47b7c2c5b234fe998bdc78b91a2642076741b571abf619595bf25b",
+      "source_evidence_sha256": "2bdcb1651d2c506384530b64b325c56137ec497f8f79bec2c093227d8881a9e6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:3": {
+      "en": "Earth and the whole, they tread on people, people, and a district to a district",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged final word 'מדינה' with a possible '[ נ ]ה' fragment. The particles 'א' are unglossed and their function is unclear. Translation preserves all recoverable content but omits untranslatable fragments.",
+      "line_id": 8584,
+      "source_hash": "4e9f6f4f24bf3c0c4cb157b5b4e434d16b0b6f06adead69d7b9ad337a1b61a0e",
+      "source_evidence_sha256": "a6458af54e311d85704359d30e915fe6d4dde3899650f2b724d0ca65633b5d5d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:4": {
+      "en": "Until he stands, a people to God, and all will not settle from the sword.",
+      "notes": "Uncertainty in the transcription and glosses for positions 2, 7, 8, and 10. The phrase 'people to God' is supported by repeated evidence, but the overall syntax is fragmented.",
+      "line_id": 8585,
+      "source_hash": "c394b9fa25c0697bb9149ec7449a246173576441e1a451616a70edcb6dfdea82",
+      "source_evidence_sha256": "18c73d9e59460208a62241ffed86ae3a81f0e6a21641c7658856a7a436fffb2e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:5": {
+      "en": "The kingdom of eternity and every path in judgment",
+      "notes": "The phrase 'kingdom of eternity' is supported by repeated evidence. 'Every path' is a high-confidence contextual rendering. The final word is a reconstructed verb form with uncertain meaning, translated as 'judgment' based on the lemma.",
+      "line_id": 8586,
+      "source_hash": "51899b49ee8f1e163641d6a1d0e3c0de0f948450e611470d9181cfa21e0e2eb0",
+      "source_evidence_sha256": "0ba0cd72606d812c48dbf00a8d3fce2085e1c26042d2fa890aca07f25a60ddcb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:7": {
+      "en": "And all the provinces will bow to the great god.",
+      "notes": "The phrase 'all the provinces' is supported by repeated evidence. The verb 'will bow' is a conservative rendering of the visible morphology. The phrase 'great god' is a plausible interpretation of the available lexical items, but the exact relationship between 'great' and 'god' is uncertain.",
+      "line_id": 8588,
+      "source_hash": "40c00dbddfecd89d9a69b8af6c510bd822a72c645c221e451d1309e697e0efe5",
+      "source_evidence_sha256": "0a71e64996f667193c0994e338b661814f3b140143605b842f6e129421a4261b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:8": {
+      "en": "He and served to bring near the people he put in the hand and whole",
+      "notes": "Uncertain transcription at position 2 (ו?). Phrase evidence suggests 'to bring near' for positions 4-5, 'the people he put in' for positions 6-8, and 'it has been given in the hand' for positions 7-9, but the translation follows the visible morphology and lexical glosses directly where phrase evidence does not align with the entire sequence.",
+      "line_id": 8589,
+      "source_hash": "198a0051b6b4c9952a47c2ad1f4147ed82e315ee20b264ce5f0f9429dcc27d69",
+      "source_evidence_sha256": "d8c3c80e47f49db7cc563be63300c530e70ced6e1e32cf958dde58d254f85e6e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q246 f1ii:9": {
+      "en": "He deceives before him. An official, a dominion of perpetuity, and all the deeps.",
+      "notes": "The phrase 'a dominion of perpetuity' is a contextual rendering of 'shelton olam' with moderate support. 'All the deeps' is a high-confidence rendering of 'kol tehomi'.",
+      "line_id": 8590,
+      "source_hash": "63a9e128bf5a4a6bf423ed2718082f3a362db42b209e41dd317f18449e8392ba",
+      "source_evidence_sha256": "dff1eb4b21b04e0d6a4747d87769354d3e02f6ee44ade1f887f115739e983767",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

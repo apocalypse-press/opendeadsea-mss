@@ -1,0 +1,113 @@
+{
+  "id": "7Q4",
+  "label": "7Q4",
+  "name": "7Q4",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 2,
+  "line_count": 6,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 6,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q4/",
+  "lines_with_text": 6,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q4 frg. 1 line 1",
+          "text": "η",
+          "source_text": "]η̣",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q4 frg. 1 line 2",
+          "text": "των",
+          "source_text": "]των",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q4 frg. 1 line 3",
+          "text": "νται",
+          "source_text": "]·νται",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q4 frg. 1 line 4",
+          "text": "πνευ",
+          "source_text": "]πνευ",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q4 frg. 1 line 5",
+          "text": "γιμο",
+          "source_text": "]γ̣ιμο",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "frg. 2",
+      "lines": [
+        {
+          "ref": "7Q4 frg. 2 line 2",
+          "text": "οθε",
+          "source_text": "]οθε[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

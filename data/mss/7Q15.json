@@ -1,0 +1,52 @@
+{
+  "id": "7Q15",
+  "label": "7Q15",
+  "name": "7Q15",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 1,
+  "line_count": 1,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 3,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q15/",
+  "lines_with_text": 1,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q15 frg. 1 line 1",
+          "text": "ἐν τῷ ε",
+          "source_text": "ἐ̣]ν τῷ ε̣·[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 145,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

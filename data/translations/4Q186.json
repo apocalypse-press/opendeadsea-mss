@@ -1,0 +1,417 @@
+{
+  "id": "4Q186",
+  "label": "4Q186",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 40,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q186 f1i:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary and uncertain characters with no defensible lexical content.",
+      "line_id": 6211,
+      "source_hash": "222044ef57b2c990356f8ed98091e6c6a44745764f7a73447ec253174d74d5c6",
+      "source_evidence_sha256": "c9929db2619310ea419c9290d8f410b3e4d7814e809d82ca9ff9931e6c4df52b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1i:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary characters (ה[ε) with no clear lexical or grammatical meaning. The first character is a reconstructed Hebrew letter, and the second is an unidentifiable symbol. No defensible English translation can be derived from the available evidence.",
+      "line_id": 6212,
+      "source_hash": "79276c80bb2ede7aaf89fdc5b37c9e4ecb9d11c6e873e27e903116d5649532e2",
+      "source_evidence_sha256": "9d78d00589d98440b664d8fa79c207f3c157f83478cfbee8bbd04305efc4faf6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1i:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter epsilon (ε) with no clear Hebrew or Aramaic lexical correspondence. No recoverable text survives for translation.",
+      "line_id": 6213,
+      "source_hash": "1d1ab7bb2987be4e67f8c8e9359b1cdb96b7a8f4c9d84f1714dbb3f94a6aca84",
+      "source_evidence_sha256": "707b0af3cb9b47ad5e6815b3e692cf96711c259abe0472417e6f9f2096424534",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1i:4": {
+      "en": "And a man who will be",
+      "notes": "The final characters are damaged and cannot be translated independently. The phrase 'men who they were' is a repeated pattern but does not fit the visible morphology here.",
+      "line_id": 6214,
+      "source_hash": "51013fa811ffab0e26a3b043daeb9cc2dc59e25414aeecb1c40aa1b08eb31607",
+      "source_evidence_sha256": "ccc0aee6cf4717baafe0e4f0f506124c5bd4663f067f4470ac0ad63e6f7b4a48",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1i:5": {
+      "en": "wide and wheels",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged conjunction (ו#?) and a partially preserved noun (ג#?לג#?לים[). The final character (ε) is untranslatable and omitted. Uncertainty is not signaled in the translation.",
+      "line_id": 6215,
+      "source_hash": "6336d2538542a1f0d80d74af3e38a3aaa7af9f4661dc27c4c7abc9227cca925c",
+      "source_evidence_sha256": "a1a7eb5fa02fad11ff38cda47b31a6891bc8aa8c1481d9677d57f71512892979",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1i:6": {
+      "en": "Mixed and not the rest of the man",
+      "notes": "The transcription is damaged and uncertain, with a reconstructed word and an unknown character (ε). The translation reflects the recoverable words in order, but the exact meaning is unclear due to the damage and uncertainty.",
+      "line_id": 6216,
+      "source_hash": "905314b75fa0645e3053c7124ccb5f4634e62971aef4119980d911576318299c",
+      "source_evidence_sha256": "2099a39196e490e2782ab3e9b7e32e19b0d96b6fb6d6b922068de2e04c6019e0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:1": {
+      "en": "unclean",
+      "notes": "The transcription contains untranslatable characters (ε]ג) preceding the recoverable word 'טמא'.",
+      "line_id": 6217,
+      "source_hash": "c82562d2cdd7433c78b96da424a023a13449d2796510e7183c5659caf7e9da8b",
+      "source_evidence_sha256": "f12068045353dc410333a7d73ca697b6705a45fff9a88815fa841fe10b949470",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:2": {
+      "en": "stone tsunam",
+      "notes": "The first character 'ε' is untranslatable and omitted. 'צונם' has no trusted gloss, so the transcription is retained in the translation.",
+      "line_id": 6218,
+      "source_hash": "54234cad0df4589e94f5161aa9d9c622879cd05d7a40277c3e3d7c7074329dc4",
+      "source_evidence_sha256": "b00450a6a6a7cdbefa48fd3c33762a62272d5b38867b9d6a64c3942538bc6778",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:3": {
+      "en": "man",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment. The only recoverable word is 'man'.",
+      "line_id": 6219,
+      "source_hash": "9af9d9cc98c9365d9fc1a45fb7150c8dcbe94ea2585c309027f5ea4232ecea49",
+      "source_evidence_sha256": "59634fd313c093d6a05f97bb81d4d672fa38f01a3164c53c9f54e9cb4238b13f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:4": {
+      "en": "and behold [no recoverable text]",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The visible Hebrew conjunction 'ו' is translated as 'and'. The particle 'ה[ נ ]ה##' is reconstructed as 'הִנֵּה' (behold). The remaining text is too fragmented to recover meaningful content, hence '[no recoverable text]' is used.",
+      "line_id": 6220,
+      "source_hash": "cfd0dbc585d95c416ee38677f020c5081e58e02b8c5706640d44af6864d6ed3a",
+      "source_evidence_sha256": "217faf37ebba93616b257cfba1a946296123cd28129ae86a14cf790348f17696",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:5": {
+      "en": "and his long, thin splint-bones, and the toes of his feet",
+      "notes": "The phrase 'the toes his feet' is supported by repeated phrase evidence, though the possessive 'his' is not explicitly present in the transcription. It is retained here based on the provided evidence.",
+      "line_id": 6221,
+      "source_hash": "06731b5c11b64312a2cf12c4170e9fcd2fc0135303a19db8696e9671a523fbcd",
+      "source_evidence_sha256": "f581fdb621f89f40453e1b3e7dc92e7cdf907d8e67d22711e7715e8bb34e224c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:6": {
+      "en": "Thin and long, he from the second pillar",
+      "notes": "",
+      "line_id": 6222,
+      "source_hash": "1123477562a7ab901fbf39de39d8c2195f98f3498c774ef8382bf452105d7919",
+      "source_evidence_sha256": "8937b0c7c59368aab29753a233d850b08e48177297dd7b180f3b482bd79b80c4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:7": {
+      "en": "Spirit to in the house of light six and three in a cistern",
+      "notes": "The phrase 'spirit to' is supported by repeated phrase evidence. The numbers 'six' and 'three' are retained as context-free glosses due to lack of contextual disambiguation.",
+      "line_id": 6223,
+      "source_hash": "92ddf4b2fec6b600c53b5c89f9102b331d1d2417af99d9e0925d87fa50ffad6c",
+      "source_evidence_sha256": "70d9480fd8fce8ace496e2612c1e873ec795f1edd3fcc2ab8a4cc51e91429b26",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:8": {
+      "en": "The darkness and this is the birth which he was born upon him",
+      "notes": "Uncertain meaning of 'מולד' due to lack of trusted gloss. Phrase evidence suggests 'this it' for 'זה הוא', but 'this is' is used for fluency. Phrase evidence for 'ילוד עליו' suggests 'the lad to', but 'was born upon him' is used based on visible morphology and lexical gloss.",
+      "line_id": 6224,
+      "source_hash": "c6959b9273813a4147a5b25b134083d1d16586bda67e36bbdb6c67b3b2b3a202",
+      "source_evidence_sha256": "09597e8aca8b37ae183d1c0293408d69c32b583da3bef3c81e87eb71089da9d9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1ii:9": {
+      "en": "In the foot of the bullock the humble will be and this his cattle bullock",
+      "notes": "The translation follows the visible transcription and morphology. The final two punctuation marks (׃) are omitted as they cannot be translated independently. The suffixed form 'בהמת׳ו' is translated as 'his cattle' based on the morphology indicating a third-person masculine suffix.",
+      "line_id": 6225,
+      "source_hash": "b32a4b40d741a82dc75929f6fbc71bf11ffb0bf006f561f5e53794160ed3bfb9",
+      "source_evidence_sha256": "17e068bbe448bee3e9aefde69866ee8f9b25d831dc10c73c3bd2d80c12d612d0",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:1": {
+      "en": "and [no recoverable text]",
+      "notes": "The transcription contains a damaged and uncertain sequence with no recoverable lexical content beyond the conjunction 'and'.",
+      "line_id": 6226,
+      "source_hash": "6c611754422d402303a0a3d3935b855ad548a071cf77e9c6549e76eb61cf59c9",
+      "source_evidence_sha256": "22e35949ca221956b993831f2e7002494b6999cd8bb172da59c7f8e4a19f1878",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:2": {
+      "en": "and his head",
+      "notes": "The final character 'ε' is untranslatable and omitted.",
+      "line_id": 6227,
+      "source_hash": "fe55765c07512b1165ee49a93731991ba8b967c35d54dd18b481447bec808c21",
+      "source_evidence_sha256": "31ebbffac32b04baa3aafeb711ee1544083ee8da60e32051a9f88f5b58a4d049",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:3": {
+      "en": "Fearing and teeth to a wing and fingers",
+      "notes": "Uncertain due to damaged and ambiguous terms (e.g., 'ε', 'ר#ומות'). No trusted gloss available for some lexical items.",
+      "line_id": 6228,
+      "source_hash": "69ef76694629b84b0dda22040f4f4d42f51bb11cb239e0a0280052e37912d6cc",
+      "source_evidence_sha256": "2b8946032a6b5f92fd60edd2d44c9f167c6b30de08f05a6f8cda13403c57737e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:4": {
+      "en": "Her hands, thick and her splint-bones thick and full of hair to one",
+      "notes": "Uncertainty in the transcription of 'ע##בות' is not reflected in the translation. The reconstruction of '[ ש ]ער' is noted but translated as 'hair'.",
+      "line_id": 6229,
+      "source_hash": "189eb3f604c05995767f59ab0d03c8e99b4fc3d7cdf6cdda29fd4296833ab4d2",
+      "source_evidence_sha256": "81fd6926521d5ed142f996a04860dcdad0bcb1a255c190205fe3ab5f1e6840eb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:5": {
+      "en": "And the toes of his feet, thick and short, and a spirit to the house",
+      "notes": "The phrase 'the toes his feet' is a high-confidence repeated phrase with dominant pattern support. The sequence 'spirit [about] to' is also a repeated phrase, but with lower support. The translation follows the visible morphology and lexical glosses, preserving the original structure and meaning.",
+      "line_id": 6230,
+      "source_hash": "ed95ed84d28d6316ae6e4d30a928a7353687e1d62fb674254f493032ce917a9c",
+      "source_evidence_sha256": "3705575292292e6cdaf4f8b68c9c105d3385f386f326cf3ac201781161fa67ea",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iii:6": {
+      "en": "The darkness eight and one from the house of light and man",
+      "notes": "Uncertainty in the transcription and reconstruction of some words, particularly 'eight' and 'man', may affect the translation's accuracy.",
+      "line_id": 6231,
+      "source_hash": "58ab47f125bd7d37cfbfd2c40067370d7292f8950038bb52e43b9756ada9e5d1",
+      "source_evidence_sha256": "3ba4cf15028af85e10f43590c12b3a5f516981b92705b0d9e6d645d4cf48134d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iv:1": {
+      "en": "these",
+      "notes": "The initial characters 'ε]שמהא' are untranslatable due to damage and uncertainty. Only the final word 'אלה' is recoverable, meaning 'these'.",
+      "line_id": 6232,
+      "source_hash": "7c5de813b908712712056404b14ca37c6ff1f6feb87b221a5874b0dd69c8a8d2",
+      "source_evidence_sha256": "1f9759082fcf0d34f3ca71c11471df0ff003c08de3713d829ee2e93af2caef31",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iv:2": {
+      "en": "will be in the midst",
+      "notes": "The initial 'ε' is untranslatable and omitted. The verb 'יהיה' is translated as 'will be' based on its morphology. 'תוך' is rendered as 'midst' following its lexical gloss.",
+      "line_id": 6233,
+      "source_hash": "32fffbaa0278f81fb5ddaffd871e247eb5f224cbd6655ec8cc2396d96fbe3fac",
+      "source_evidence_sha256": "2c06f55d9eac9c02ccdd65be6b7bb733085d17b26d222049b998b02bb849d838",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f1iv:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains a damaged Greek letter (ε), a partial Hebrew letter (ל), and a punctuation mark (׃), none of which can be independently translated into defensible English words.",
+      "line_id": 6234,
+      "source_hash": "95c5fe0775fa5a4f65687d0498f35b003ca4a5280179e619aa385174df631084",
+      "source_evidence_sha256": "ed00ca90701c4dbed5cdf18e5ef5ed1d5f149b246e2fec36c52af403fe97f00c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:10": {
+      "en": "wailing this",
+      "notes": "The first and last characters are untranslatable fragments. The second word is uncertain but glossed as 'wailing'. The third word is a reconstructed feminine singular adjective meaning 'this'.",
+      "line_id": 6244,
+      "source_hash": "559ee15ea2140d1631ac2ad2d90a6fb2681367898955f848448901764497f05c",
+      "source_evidence_sha256": "1a8c946c707c6751634a98c0969fc9476b0f61c66762cbef7789f81ed8de64fe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:11": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. Visible characters include Greek epsilon (ε), Hebrew letter lamed (ל), and punctuation, but no coherent lexical units survive.",
+      "line_id": 6245,
+      "source_hash": "0718db28c1059c76622c32bd30393893eec108e6c487717ea5208f2a1df18ee7",
+      "source_evidence_sha256": "d5d006bcbae2992be313bc647d9cf4e7f936a854b79dce25ea9c57f41f227834",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:2": {
+      "en": "and she was slandered and the sound of the humble and his tooth",
+      "notes": "The transcription contains uncertain and reconstructed elements, particularly the first word 'ממ # [' which is marked as unknown and uncertain. The phrase 'היאה תרגל' is translated based on visible morphology, but the provided phrase evidence 'their [was] a foot' does not align with the recoverable text. The translation retains the visible lexical items in order, preserving uncertainty without brackets or placeholders.",
+      "line_id": 6236,
+      "source_hash": "39390f19af46758a8394834d532e2028b8394d0cf3b3faefd3e3461e8f648a8d",
+      "source_evidence_sha256": "33f014a48e979ec4f47483d270ff190b1a5681e34a28f921efed7d7ac744449b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:3": {
+      "en": "Their thinness and they sit upon the high official and he is not long",
+      "notes": "The translation follows the visible morphology and lexical glosses. The phrase 'סרכ׳מה' is treated as a proper noun or title, 'high official', based on its morphology and gloss. The final 'ארוך' is translated as 'long' in a negative context, implying 'not long' due to the preceding negation particle 'לוא'.",
+      "line_id": 6237,
+      "source_hash": "e08afbaf43a28015c52430359fe828d39b9723844d05c80845939e7a9467ef44",
+      "source_evidence_sha256": "831f80953dae6f9e3cc40c37a996c0e040e37f3bfbf591c4226db06b5a3d75a5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:4": {
+      "en": "And not short and he and the fingers of his hands thin",
+      "notes": "Uncertain reconstruction in 'ממי?ל' and 'הואה##'. Phrase evidence suggests 'the fingers his hands' but is not strongly supported. Translation retains all recoverable elements conservatively.",
+      "line_id": 6238,
+      "source_hash": "e79c38a1e7736c589c92fe99394ce99af26b351960ec07bc69d91d30da9d178d",
+      "source_evidence_sha256": "a1d02ef34cf2ac63c2f7cde4787067a978c1968118fb96248194737d13820851",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:5": {
+      "en": "and long and splint-bones and smooth and palms and feet",
+      "notes": "Uncertain reconstruction of 'long' (א##ר##ו[ כ ]ות). Phrase evidence suggests 'the sole your foot' for 'palms and feet', but this is not adopted due to lack of direct support in the transcription.",
+      "line_id": 6239,
+      "source_hash": "c3763403847fd55220763f3a482a57ed772ae3dd0a90f89edf547a6beb952039",
+      "source_evidence_sha256": "43fd68cef83a9b54280d349f48dcebb201dd5c556912395486d18036989c72f9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:6": {
+      "en": "to those sitting upon a high official and wind to",
+      "notes": "Uncertain reconstruction and damaged text throughout. 'Spirit' is a possible rendering of 'wind' based on repeated phrase evidence, but the context is unclear.",
+      "line_id": 6240,
+      "source_hash": "246c80a916f39cacf968316a7264294116e625572318e54f965c2aff18ef6be2",
+      "source_evidence_sha256": "764793f6e60d5417a5a25fc228a34975dbf132fdc15682a467897caa655cc423",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:7": {
+      "en": "pillar the second eight and one",
+      "notes": "Uncertain transcription and reconstruction in 'pillar' and 'eight'. Two untranslatable characters omitted.",
+      "line_id": 6241,
+      "source_hash": "f24f36f65f30a061f007423d20d0f459ae107a0f8583fae67c1d0a4c0b805216",
+      "source_evidence_sha256": "5821c4a3ef613013fbf468d1f2d98a0b42b154d92946b065032513e00873568d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:8": {
+      "en": "his birth fathered he upon",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'fathered he' is supported by repeated phrase evidence. The final 'ε' characters are omitted as they cannot be translated independently.",
+      "line_id": 6242,
+      "source_hash": "f5ad58dc9f01c2038627b2defa879ed77d42ef38b5d46f50af63e03d5de8f476",
+      "source_evidence_sha256": "3070f01ef4156752fd3366669dc67f51273b0d63511493913d392489f3ae2736",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2i:9": {
+      "en": "he its cattle",
+      "notes": "Uncertain transcription and reconstruction in multiple words. The translation reflects recoverable content conservatively.",
+      "line_id": 6243,
+      "source_hash": "33d05cc009ba89f2f2a1edceabe105dab289e5dc58692b636ca7aef1a8896601",
+      "source_evidence_sha256": "7cc899340824c691785e269fdb637ab72665305b9427575ecbb43d17e899147f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2ii:1": {
+      "en": "he",
+      "notes": "The first character 'ε' is untranslatable and omitted; its presence is noted here.",
+      "line_id": 6246,
+      "source_hash": "16451515b5361d5b3f9eefd303db9779d9134ea4b4fcea3db3ca0b608c6454e1",
+      "source_evidence_sha256": "ff5150a0cbe2dc7f04c9db2a7c16762219c5cba883cc2b6f369d4dd2978f2fb3",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2ii:2": {
+      "en": "was mixed",
+      "notes": "The transcription is damaged, and the translation is based on the visible form 'מ ]ע##ורב' with the lemma 'ערב_3' and morphology 'vPPmsa', indicating a passive participle in the Pual stem. The lexical gloss 'mix' is used as the most fitting sense among the options provided.",
+      "line_id": 6247,
+      "source_hash": "3930631b0c8d2522476758696a8a5df9a4a6b42ac058a77c90ab7220024200d5",
+      "source_evidence_sha256": "5091232f06e6fb32d960b8076788b0b77ce19712ee3451685c16d0e91f910ac2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f2ii:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains a damaged Greek letter 'ε' and a partially preserved Hebrew word 'שלוג', both with no trusted gloss. The final character is a punctuation mark. No defensible English translation is possible for the recoverable elements.",
+      "line_id": 6248,
+      "source_hash": "7ac7cd12e1a70f00868b5dda44c7692b071e1967cecfa06fdf83c0675a038791",
+      "source_evidence_sha256": "7d600fbe17e6fe2d3e0295952457031e4e59b4d9a41bfa521fde2eecfa1bef3d",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f3:1": {
+      "en": "from coming",
+      "notes": "The second character 'ε' is untranslatable and omitted.",
+      "line_id": 6249,
+      "source_hash": "77a128c6d432cc4cdbc793a365d1c1236fe5497f79b229fb7ad0a53498b01677",
+      "source_evidence_sha256": "db8cf5e547a8a4fc201692f6ceb9b3c4bb950cc90c7b952a0a4e9e60c021b3d8",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f3:2": {
+      "en": "in writing",
+      "notes": "The transcription is fragmentary, with a reconstructed character and an untranslatable symbol. The translation reflects the recoverable material, but the exact meaning remains uncertain due to the damage.",
+      "line_id": 6250,
+      "source_hash": "7c9aaa922d170fa5501c256c1593996e7eb61865e3b29cfba1dc4904ea0f0624",
+      "source_evidence_sha256": "1f2fd637d0363d22f5a1030b4f5380b52d1203b0d512b1853379f38bd517180a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q186 f3:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no clear lexical or syntactic structure. No defensible English translation can be derived from the surviving material.",
+      "line_id": 6251,
+      "source_hash": "98f3bf184df9d92c2dcab09b8e6bd240f2c65dbac940891a3caee4240b4799ee",
+      "source_evidence_sha256": "05a0e02520303d797bcafcb33fa11ab8c359bf53147c28ff2c2b94e932c20ff3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

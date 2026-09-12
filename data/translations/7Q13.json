@@ -1,0 +1,24 @@
+{
+  "id": "7Q13",
+  "label": "7Q13",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q13 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of a single Greek letter sequence 'ντο' with no clear lexical or grammatical identification. No context or repeated phrase evidence is available to disambiguate its meaning. The transcription is uncertain and cannot be translated into defensible English words.",
+      "source_hash": "8f4e8cce8b16ff03da7af5be94894dfa2bb2cd9f6ed6192bb16cd0c98bdf2a93",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

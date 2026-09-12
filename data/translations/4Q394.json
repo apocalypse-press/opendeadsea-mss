@@ -1,0 +1,1467 @@
+{
+  "id": "4Q394",
+  "label": "4Q394",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 145,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q394 f10:1": {
+      "en": "and upon",
+      "notes": "The transcription contains untranslatable characters and a reconstructed section, limiting recoverable content.",
+      "line_id": 17789,
+      "source_hash": "613777e8a89a59de50b53a4c7138d40d90ce391502c4e499dc9741ed6e0f8311",
+      "source_evidence_sha256": "2e5caad28825942e19daa7aef4fa3126dba1f5bc973b5c792dab369be8ba19b3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:1": {
+      "en": "ten",
+      "notes": "Reconstructed text.",
+      "line_id": 17644,
+      "source_hash": "a0cd2779852e82eda117d9498c2047b962a9cc5cbf0967fc634104fe73c4aafe",
+      "source_evidence_sha256": "b9cb63c7f0dcbf69d526e5393a760bb2d08f306120556da90acac4817c2306f4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:10": {
+      "en": "sabbath",
+      "notes": "The transcription includes a reconstructed word 'שַׁבָּת' (sabbath) and an untranslatable punctuation mark.",
+      "line_id": 17653,
+      "source_hash": "348e157063243ee9f25bb533fea3ebbd2b404956b875e88172051927898d96d3",
+      "source_evidence_sha256": "03d0802af05695dc3bd69d0e7194d492fa025ff2f9147be278a44d1f24d450f1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:11": {
+      "en": "on the fourteenth",
+      "notes": "The phrase 'on the fourteenth' is supported by repeated phrase evidence and the visible transcription. The word 'fourteen' is a combination of 'four' and '-teen' based on the provided lexical glosses and phrase evidence.",
+      "line_id": 17654,
+      "source_hash": "c9810d5b7fbc5f21a56e9ecade651d75ec0212e23cf3f19022296f988437d67f",
+      "source_evidence_sha256": "4cd3ac91603aaa09a951c25cdc1a501a05d41a4c3404c0636c4f8f2f603bab36",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:12": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17655,
+      "source_hash": "d7a5badb95478d2e7c6c4ec4e37b8098f2e6effe76a3d80aebadfe62f4692d08",
+      "source_evidence_sha256": "649f2032f443e709d649fde95fcfee3dbaf2fc658c492060caa98d5907130075",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:13": {
+      "en": "on the fifteenth",
+      "notes": "Translation follows high-confidence phrase evidence for the sequence 'on [the] fif- teen' supported by 13 occurrences.",
+      "line_id": 17656,
+      "source_hash": "84868bf5257f8e21f465ede45a2bd7dd7f0dfb54808d9cab16373b3b84fe5f3f",
+      "source_evidence_sha256": "cc00153e357c1e3d99a16938ad020ff43f5bf3842fcacd88b6dbec74890cdd23",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:14": {
+      "en": "at the festival",
+      "notes": "Translation follows the dominant contextual rendering supported by repeated phrase evidence.",
+      "line_id": 17657,
+      "source_hash": "81e7117833c1e59e54ffe417757653f4a0827202295c3b933f0550a5b9084893",
+      "source_evidence_sha256": "333ad3f6c861db2261c7b78920f91f5827196c0d731392067faefd94c412d7cd",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:15": {
+      "en": "the weeks",
+      "notes": "The transcription includes a reconstructed particle 'ה' and a plural form of 'week' with a final punctuation mark that cannot be translated independently.",
+      "line_id": 17658,
+      "source_hash": "cd10070208bc4c849b99228672833fa3b0b3a89e8dfe492327248b78574b938b",
+      "source_evidence_sha256": "a4d7980c1eb2d502e9498265690d559ea3ccc7047d3564d18f4d26b6051aa7b7",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:16": {
+      "en": "in twenty",
+      "notes": "The transcription is partially reconstructed, with the first word '[ ב' marked as reconstructed.",
+      "line_id": 17659,
+      "source_hash": "b3a4b8d08d1c1517d752fe63955a181896e506d01bde5bb67a94b236337b935f",
+      "source_evidence_sha256": "2cacc7df1b8ad963b42899387da12f9192591fee5378348bc3550af796581c27",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:2": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17645,
+      "source_hash": "051eda95d26b881b9513da89a2ce929be236baaea83f003ba6188c30602c41bd",
+      "source_evidence_sha256": "b68454a8285447d3db6d9e9832bfa9de919c6c2bc9e43e45cea01e0ec1297597",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:3": {
+      "en": "in twenty",
+      "notes": "Uncertainty in transcription and morphology of both words.",
+      "line_id": 17646,
+      "source_hash": "34b7568c83e1bc103d2572d8946162e0f4024923159701e8661c0aa24693bd1d",
+      "source_evidence_sha256": "52e2b689c9d9a46d766cc6076f13215e28fe96e66090dca4fe113dd6547eb0da",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:4": {
+      "en": "and three",
+      "notes": "",
+      "line_id": 17647,
+      "source_hash": "b8d842a5d6781b11cc4a95edf35504c6be73238d1962efb474a1b7892fb8e743",
+      "source_evidence_sha256": "ba77f7e9ed3f4a2d08eb77cb9c1c885a2f3f1655e4897d2298a14f0373e9ac9e",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:5": {
+      "en": "in sabbath",
+      "notes": "The transcription includes a final punctuation mark (׃) that cannot be translated independently and is omitted in the translation.",
+      "line_id": 17648,
+      "source_hash": "0d36d4c74f602f8752c73d2dac8a3f5d27f4a152cc35f0627f5d915a4e54a468",
+      "source_evidence_sha256": "33f52a46e94ff94fe987899021ecb269c3d83994df7030bb617fff40ed38260c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:6": {
+      "en": "in thirty",
+      "notes": "The transcription is heavily damaged and reconstructed. The lexical gloss for the number suggests 'grandsons' but the visible morphology and context indicate a numerical value. The preposition 'in' is reconstructed from the damaged particle.",
+      "line_id": 17649,
+      "source_hash": "f840169748876ded3dc98e75a90bf8dbb44ad843153af9c093707a7212080dda",
+      "source_evidence_sha256": "3ac2371b72d76c4b5b1a45011ed9861ed6049ac3afa475cb5d7516f3b36f4e08",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:7": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17650,
+      "source_hash": "80c4f869b1b7f165db285046b24e54169c957293d5270961ab6b246d3803720c",
+      "source_evidence_sha256": "dddc2cba63be5a9aeecf8860c7a810e3d39bfccd034af494d12373d028dc6748",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:8": {
+      "en": "in seven",
+      "notes": "The transcription is partially reconstructed, with the first letter of the preposition 'in' being restored.",
+      "line_id": 17651,
+      "source_hash": "6dd035d159b64d01fb50e279088b208bfcee21fe1b73faf7c150f2632baae228",
+      "source_evidence_sha256": "7ea0597fb7e5df91a010e3628ab2787989e110300c57acba84430f96a144dcdf",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2i:9": {
+      "en": "in the third",
+      "notes": "The preposition 'in' is reconstructed, but the following numeral 'third' is clearly visible and unambiguous.",
+      "line_id": 17652,
+      "source_hash": "3f69a4e6a30332b88e755dfdec91e2b255d6786623eaed6c38d086ca0e57de61",
+      "source_evidence_sha256": "935c0a93b815a7c675e8aabe5a1e2273aa63a60d7e2f46cf2ad7785600d30f37",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:1": {
+      "en": "and one",
+      "notes": "The transcription is heavily damaged and reconstructed, with uncertainty in the second word.",
+      "line_id": 17660,
+      "source_hash": "7f450784e02fc0f38bf38a5cff929b8ef5f6f5e24fcc061316a6efc14632b233",
+      "source_evidence_sha256": "e56e0e470cb9791a3de5fed2fe47d7c7a4a9e16c5b1cc0bcd98bd6503aac3bb1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:10": {
+      "en": "and Salem",
+      "notes": "The transcription is partially reconstructed, with the first letter of the first word being a reconstruction.",
+      "line_id": 17669,
+      "source_hash": "0a86e9a1dfcab083a2ef810b472d2c1d336010d498a27c73015acb11c7ae8c7a",
+      "source_evidence_sha256": "e0ddc96d7e45b85ee7fa894a3c084692f810cfa28354847593717ae51b1a63e6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:11": {
+      "en": "the turning point",
+      "notes": "The first letter of the word 'ה' is reconstructed.",
+      "line_id": 17670,
+      "source_hash": "f9a3b9ea95af5a94c313fe85f7f7db8079bded44592199978debb965eb957c30",
+      "source_evidence_sha256": "6dd89c6927ba95fa154719ed20cb4c65938c798196149a152475323dad3e34b7",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:12": {
+      "en": "ninety",
+      "notes": "Reconstructed text.",
+      "line_id": 17671,
+      "source_hash": "969cbf7ff191900ec3a8b6186a94c1044ef1f47d84044a4171f8b8e11044f74d",
+      "source_evidence_sha256": "5c21997717ebf622f2a92e6965729fb8852b0b4368b5159c8ef08fbb07ad6581",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:13": {
+      "en": "and one",
+      "notes": "The transcription is partially reconstructed, with the first letter of the first word restored.",
+      "line_id": 17672,
+      "source_hash": "8835d557771111fe907ca4d8959a661babffd7bd5e09a960ca91649a565749b4",
+      "source_evidence_sha256": "fe8de9b2ef62bb9ade380861d7d501dc5c291d05c91c9e2d93bdbeeed81395b4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:14": {
+      "en": "day",
+      "notes": "The transcription includes a reconstructed word 'יום' (day) and an untranslatable punctuation mark.",
+      "line_id": 17673,
+      "source_hash": "3ff1b95c19dcedf302750673e181ce05afb87aed5ac4dc9e3726deb1bd96560e",
+      "source_evidence_sha256": "0253980b569b3b0c625b09baeaebf3383c7f087fba1dc22b2050a8d5b9b78ffc",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:15": {
+      "en": "in four",
+      "notes": "The transcription is partially reconstructed, with the first letter of the preposition 'ב' being restored.",
+      "line_id": 17674,
+      "source_hash": "41281d55f54549e4a784d094df0bf43743d82101b7a245aaf8943c9050b33737",
+      "source_evidence_sha256": "ad59234250d700d8a1e57dd89afb1123dc6acdd732cf93c66b38abc120ddd477",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:16": {
+      "en": "in the fourth",
+      "notes": "The preposition 'in' is reconstructed, but the following numeral 'fourth' is clearly visible and unambiguous.",
+      "line_id": 17675,
+      "source_hash": "5ff5ff02b7c0e75bc7e010bd6cba14737e2717890d34a2dd650545f8c63d3935",
+      "source_evidence_sha256": "21cb0b590ef22b59ba98dbbd74a4113335e416e5a30949cdfab6a83c6777a0b2",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:2": {
+      "en": "in sabbath",
+      "notes": "The transcription is partially reconstructed and uncertain. The phrase 'in sabbath' is supported by repeated phrase evidence, though with limited dominance. The final punctuation mark is omitted as it has no recoverable gloss.",
+      "line_id": 17661,
+      "source_hash": "4f1ac98e0583bf032d6b7d096efec6940545645656020a802f0844260285a144",
+      "source_evidence_sha256": "cd60b53ad4253a5789e6964e461854a45e7306c6155a66466fba1bd33195f630",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:3": {
+      "en": "in twenty",
+      "notes": "The transcription is partially reconstructed and uncertain, with damage indicated by hashtags and brackets. The particle 'בְּ' is reconstructed, and the number 'עֶשְׂרִים' is uncertain due to damage.",
+      "line_id": 17662,
+      "source_hash": "58b3d428212eceaa90cdefe9bce14f334cf5e3d4be527227a5cdbc33127873f3",
+      "source_evidence_sha256": "4a1d44b044ee6a9fce21d82c906ec710efb24d42d2c3462705e5d5e2c49af10a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:4": {
+      "en": "and eight",
+      "notes": "",
+      "line_id": 17663,
+      "source_hash": "6a4a3cab322c74894b3b1a762d24dbcce726007e8c89aa8435134acb15625af8",
+      "source_evidence_sha256": "2c07a67a43e289119d7edbb7c102de919138fad049019318f220c355dd5fc040",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:5": {
+      "en": "in sabbath",
+      "notes": "The transcription includes a reconstructed preposition 'ב׳[ ו ]' and a clear noun 'שבת'. The phrase 'in sabbath' is supported by repeated phrase evidence.",
+      "line_id": 17664,
+      "source_hash": "8f5192a85952c6c02d07f18d12c81e86facddaa3b17c77acc3e644a3c574c036",
+      "source_evidence_sha256": "2b09e5af70b51ee41ba6c1254dfc4edf8ef80f49dfc88664bbb0abbcc9729bf1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:6": {
+      "en": "upon him after",
+      "notes": "",
+      "line_id": 17665,
+      "source_hash": "61fb0a67b827882bd5edcb3583164622406b3df6abac39383802494f7d084e8c",
+      "source_evidence_sha256": "980c193107baf91b194b01816f56ad74467d78b969a61c61da1dd9aef440a09d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:7": {
+      "en": "the sabbath",
+      "notes": "",
+      "line_id": 17666,
+      "source_hash": "a6f701ca31c96227ac16718ee23e1523868620022866421095c802d4d363c6e5",
+      "source_evidence_sha256": "fb564846dc9476bb5771b5a9f9a97658eeac4ec3cc3abd1fd56121989e7c0cae",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:8": {
+      "en": "and the second day",
+      "notes": "Translation reconstructs damaged text with high-confidence phrase evidence. Uncertainty in transcription does not affect the dominant pattern.",
+      "line_id": 17667,
+      "source_hash": "d5c4b8340db586ad67187b5d87a86e987803162902e78e86c000e5d86d4590c2",
+      "source_evidence_sha256": "fa450ba660c686c8abe7c550bc36080fb683838a1e4fe56bae11dc7fe0b2254d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2ii:9": {
+      "en": "and an added day",
+      "notes": "The phrase 'sea of reed[s]' from repeated phrase evidence was not used as it does not align with the recoverable text. The translation follows the visible morphology and context-free lexical gloss.",
+      "line_id": 17668,
+      "source_hash": "6fe7de70d1231537cb6ab74a89c41fe6ca67342147a5fca121e11255d04aa842",
+      "source_evidence_sha256": "d64d107eabd3c4bbcd55f1f30649ef4216ab04b1c21cfca9133897b4a8f3f2b9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:1": {
+      "en": "sabbath",
+      "notes": "Reconstructed text with no uncertainty.",
+      "line_id": 17676,
+      "source_hash": "8286dec7144872f72549bb24621b9868ddf3d6209fba88b2f2caa990cca837a3",
+      "source_evidence_sha256": "65e919fc628d7b6ed322d784aa73f8965bc84eb9e99d443530e966eceb6b79fd",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:10": {
+      "en": "in the fifth",
+      "notes": "The transcription is partially reconstructed and uncertain, with the final letter of the word 'חם#ש##[ י ]' being a restoration. The translation reflects the recoverable text, but the exact form and meaning of the final word remain uncertain.",
+      "line_id": 17685,
+      "source_hash": "eab378c8035e813839def0760486e2a38c6f7f7ff76e9cc867bca66a922e24c8",
+      "source_evidence_sha256": "3f96a31b54dba8767eb4c0e6f8c25e139b363190ae786b9dd1dcdc8f78a58f95",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:11": {
+      "en": "sabbath",
+      "notes": "The transcription is heavily damaged and reconstructed, with only the word 'sabbath' recoverable. The final punctuation mark is omitted from the translation as it cannot be independently translated.",
+      "line_id": 17686,
+      "source_hash": "ec2227e4bd55280d1a259206fe283d5f64ae72ae9a6ddb813757405bcc4837c1",
+      "source_evidence_sha256": "2ce497f9d82b0c74ae2da24cd64c6253c872b1133aa79e47cc1d6d6c67d22bbb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:12": {
+      "en": "in three",
+      "notes": "The preposition 'in' is reconstructed, as indicated by the transcription and morphology.",
+      "line_id": 17687,
+      "source_hash": "8ec52b5efa47f7fffbe8e6ad1d946e97bcc56d0d7b56905c4c033fdeb63f91de",
+      "source_evidence_sha256": "0b657b757ca02634bd27d21c5fea905fd9baec810780ea6c1ff40280ad2546a9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:13": {
+      "en": "at its appointed",
+      "notes": "Translation follows dominant contextual rendering of the phrase 'ב׳ומועד' based on repeated phrase evidence.",
+      "line_id": 17688,
+      "source_hash": "884066e80d867d37c91dae59342fd793bd0c67c7199154f8e9355905501641b9",
+      "source_evidence_sha256": "2e811858dde98864354f388eb6af2db7a0b2c99438862f3677c8ac3324738332",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:14": {
+      "en": "the wine",
+      "notes": "The first word is partially reconstructed, indicated by the transcription '[ ה'.",
+      "line_id": 17689,
+      "source_hash": "2ab33e8cea9eb7ca6d4330741227c0d4a01bf37c09b0e3958305aa39d3ebd679",
+      "source_evidence_sha256": "531728dc7686c41a23e3a4ec9729f46d25495e12771a292b3b61919f50b6c3cb",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:15": {
+      "en": "after",
+      "notes": "Reconstructed text.",
+      "line_id": 17690,
+      "source_hash": "efbf46ed47897985bfcd5dd588265688b5c9bb96f942bb5a6248833fca1ea76c",
+      "source_evidence_sha256": "b6f2ce79f6e0db1fa0072637d46d0a3afec7081f4675bdcd60bb05cbef60b7b4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:16": {
+      "en": "the sabbath",
+      "notes": "The transcription includes a reconstructed particle 'ה' and a surviving word 'שבת' with a final punctuation mark. The particle is translated as 'the' based on its reconstructed form, and 'שבת' is translated as 'sabbath' according to its lexical gloss. The punctuation mark is omitted from the translation as it cannot be translated independently.",
+      "line_id": 17691,
+      "source_hash": "ff87b254566b3f45b3e7b7ce3df77a54c71dd79e0f62437868514747fca5d2c9",
+      "source_evidence_sha256": "7a469148a9ea02bb72418089658ea0a5bfc7f2b0addffd00c2dbb1b5c982b9cb",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:2": {
+      "en": "in one plus ten",
+      "notes": "The phrase 'one plus ten' is supported by repeated phrase evidence for the combination of 'עַשְׁתֵּי' and 'עָשָׂר'.",
+      "line_id": 17677,
+      "source_hash": "72ed01502edf1a6ffeb13da43bd740b4cb8504eee85af2ee23c7ccda22c0f1b2",
+      "source_evidence_sha256": "af903f393010683042238028b099fee43aa89642c50c208c3797bbefcb4b75fa",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:3": {
+      "en": "in sabbath",
+      "notes": "",
+      "line_id": 17678,
+      "source_hash": "cb0288b96893d7646d3b092d004729db18db5c5939b12059d6d63a8fcbc44211",
+      "source_evidence_sha256": "2c67a580f02da05fb0c998f688678cd99a24092abec9c5c76adf586a67c5a002",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:4": {
+      "en": "in eight",
+      "notes": "",
+      "line_id": 17679,
+      "source_hash": "9aa7b98be8ef98f5f31aca57d1059d89f08ea1bfda00f33828c61b63a2b1986a",
+      "source_evidence_sha256": "c4913bc3ec8244920873ba7e5092ea200bb36702f03e0148ef10c783bcd8904a",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:5": {
+      "en": "teen in sabbath",
+      "notes": "",
+      "line_id": 17680,
+      "source_hash": "29fb55a69701ea910cd9627b245d162437383d7d5a551a93649a963d85a5e374",
+      "source_evidence_sha256": "23ec08601beece0836b79b0f486a4abe5efd2da0abdf7c9e4a1e50c4bf93e5d4",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:6": {
+      "en": "in twenty",
+      "notes": "",
+      "line_id": 17681,
+      "source_hash": "f6263ef7ad2da5451760ef82dc48ec764e31f201e5bb94b81c09192698e2f22f",
+      "source_evidence_sha256": "b558bbeb79fed3af1a973d36fd874aec89eb8f53178eea59c6687bfc4b5f0530",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:7": {
+      "en": "and five",
+      "notes": "",
+      "line_id": 17682,
+      "source_hash": "1ca636989f4c8bb7f6b507f895c06411732d48651a1d5fa5c89b13bb470bd121",
+      "source_evidence_sha256": "d9418e05b026b7d5679b8830ff10485cff274737b5e511b8246070cad3e6cb06",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:8": {
+      "en": "in sabbath",
+      "notes": "",
+      "line_id": 17683,
+      "source_hash": "adfd1be305f7075172ea89e515c30c61146b320c523f71e02bc10bd609c70095",
+      "source_evidence_sha256": "1a7219b4842a0eeb7d42f6ac201eec5b646213ccacafa8212a48da6b749f9d7d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iii:9": {
+      "en": "in two",
+      "notes": "",
+      "line_id": 17684,
+      "source_hash": "8ab0c646d50f87c71fe470eff57a7cea548193f0eee78cbd40c435ec1aa0898b",
+      "source_evidence_sha256": "a68e9f097316399e030d90147965897da39c760c1eaa44836b2f1a4c3dc00ace",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:1": {
+      "en": "in nine",
+      "notes": "The transcription is partially reconstructed, with the first word '[ ב' marked as reconstructed.",
+      "line_id": 17692,
+      "source_hash": "c31afb4120604ff5d06b6d860d778b225075b124c460cf60357b54ced2fa175a",
+      "source_evidence_sha256": "7768191d5e8ea164096d6b3d769481f2d97c9a9e1a965738348dee8e34e3822a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:10": {
+      "en": "in seven",
+      "notes": "The transcription is partially reconstructed, with the first letter of the preposition 'in' restored.",
+      "line_id": 17701,
+      "source_hash": "2ea27ee057ff512b27cc207e870915105283d214c19d871e25c360c69daa746b",
+      "source_evidence_sha256": "38a87f0ebbdd984fb7fe49d824cf6466be577c08911c93c6162e7ada6acaa844",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:11": {
+      "en": "in the sixth",
+      "notes": "The preposition 'in' is reconstructed, but the numeral 'sixth' is clearly visible and unambiguous.",
+      "line_id": 17702,
+      "source_hash": "a28fc4f1fa8d0fc389e4e316e7bf163cf8a11c6be878ea6ebee4517c5af84516",
+      "source_evidence_sha256": "229167e65846e4622e14a09e051c8475b1e117d3239311b775a1ced52681ecd7",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:12": {
+      "en": "sabbath",
+      "notes": "The transcription includes a reconstructed word 'שבת' (sabbath) and an untranslatable punctuation mark.",
+      "line_id": 17703,
+      "source_hash": "0b7c1ec54c68840d52a345e67e64d8efdd96ff0d824f586344971b16013a3d72",
+      "source_evidence_sha256": "649ed5ae544487c85024bc7f9d88d13ff4e15b88e6e3a21b34d2f1bcf1008059",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:13": {
+      "en": "in four",
+      "notes": "The transcription is partially reconstructed, with the first letter of the preposition 'in' being a restoration.",
+      "line_id": 17704,
+      "source_hash": "91930670872f2a050a3b29b74f485cae69523a6231036c4f4db893f0919fe345",
+      "source_evidence_sha256": "78595e120251bb40e18b16804c21fa26e2a7f4c701c017fc975ce5a7c7660ee9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:14": {
+      "en": "ten",
+      "notes": "Reconstructed text.",
+      "line_id": 17705,
+      "source_hash": "03181df6ebb144726f8c7e0f5d97e83738f9d6067c7e64113606be207853a86e",
+      "source_evidence_sha256": "c5a2a25eb71dc0e4fd4ee13895ded510d671bca570f8dd6ed15f93904dd6d16c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:15": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17706,
+      "source_hash": "fdff93275ed8aca570265a28ff5efee46f36ebe85ecc3c2c8c3a425c5fbfff91",
+      "source_evidence_sha256": "2ed3f4cd78d8c4321f12bafeb97d23339dd604d485bad720525084bc077681ef",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:16": {
+      "en": "in twenty",
+      "notes": "The transcription is partially reconstructed, with the first letter of the preposition 'in' being a reconstruction.",
+      "line_id": 17707,
+      "source_hash": "806b3c6eb73646757badd1db1297422602171cc5eed9569967fcebd32591a507",
+      "source_evidence_sha256": "9b9c6b48de6ba901cf9f518d37b77e2348ee2df0bb458b9ac849d208fc5c6da0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:2": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17693,
+      "source_hash": "cd2d74c898ecdbd208b59662249ed5755544b4d8e427a8f958acd6e66f2d9600",
+      "source_evidence_sha256": "64e6cebc4d4e7d016848227dcf645f099fe33e04d401af4d910051d7f1b50c59",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:3": {
+      "en": "in six-teen",
+      "notes": "The transcription is partially reconstructed and uncertain. The phrase 'six-teen' is supported by repeated phrase evidence, though the dominant pattern support is not absolute.",
+      "line_id": 17694,
+      "source_hash": "4f13e4351eab3a9e78f20166d3e30642095b438c8c7d8ff5d7aecc16f37bc70c",
+      "source_evidence_sha256": "35c66c11240538b7ff55a0e9fa3a9a186815a70b9b98ab0e8815120bd963c9fd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:4": {
+      "en": "in sabbath",
+      "notes": "",
+      "line_id": 17695,
+      "source_hash": "9eff9598f7bb9896dfdbcbafffa7d242dc2aea20b482e07faba9927a2f801015",
+      "source_evidence_sha256": "d23c73334d80f71166ebc2420b40abb27782230b0fc7fb40c99c5d2fda5c700d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:5": {
+      "en": "in their twenty",
+      "notes": "",
+      "line_id": 17696,
+      "source_hash": "4f94d5ea2fc5fa481d0d5723ce175fe1058313f5f07a2ebd40bea74befa26069",
+      "source_evidence_sha256": "b30f4e363fe3e8d4b08f5b36c01e03e3482c7a5935b04b3910a00d3a8f1fb45e",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:6": {
+      "en": "and three",
+      "notes": "",
+      "line_id": 17697,
+      "source_hash": "553be36027bdbec1e7c280449ccb08137da19644181729731d4ffc8621d305b1",
+      "source_evidence_sha256": "135541cf90d2b92d448e30dc10bd1bfc48593440b1081d46ee07319f80f85b1a",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:7": {
+      "en": "in sabbath",
+      "notes": "Uncertainty in transcription and lexical items; phrase evidence supports 'in sabbath' as a repeated pattern.",
+      "line_id": 17698,
+      "source_hash": "b9c0224433ee4d36efaa6df503785266492a2837abcc6b001fff4dc53612d5fa",
+      "source_evidence_sha256": "03034679e0dd7e6ebea107fb17a9fb9dd15ead99c34d2e7b9ddf649476d7e520",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:8": {
+      "en": "in thirty",
+      "notes": "The transcription is heavily damaged, and the lexical gloss for the number suggests 'grandsons,' but the visible morphology and context support 'thirty' as the intended meaning. The preposition 'in' is reconstructed.",
+      "line_id": 17699,
+      "source_hash": "2457a40bdf16066acb04251535a717419a5be33f2a27a8bc29716eda38f4c6f0",
+      "source_evidence_sha256": "ae0421a874a7e0ca39434b530002935b8de696b2e09e7ab1d2797da0b7b251bd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2iv:9": {
+      "en": "in sabbath",
+      "notes": "The transcription includes a reconstructed preposition 'ב׳ו' (in) and the noun 'שבת' (sabbath). The final mark '׃' is omitted as it has no recoverable gloss.",
+      "line_id": 17700,
+      "source_hash": "55268a538ccd17361be70d1116449e9d4146edfa6d5b6682a281dd7da824ccd2",
+      "source_evidence_sha256": "eb38c7ff04fc05d5abb085c02e93c6f02df3941e3050fde4419b9041745a9ba4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:1": {
+      "en": "and one",
+      "notes": "The transcription is partially damaged, with the first word reconstructed and the second word uncertain.",
+      "line_id": 17708,
+      "source_hash": "e86671efbfb5aedb72e7217eda1bd0e2d820632819089f9aa96e2d707a9015a8",
+      "source_evidence_sha256": "9690c6f4a35f3e09f132789da1102575f6777e7efecee787d9108847db30b565",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:10": {
+      "en": "in twenty",
+      "notes": "The preposition 'in' is reconstructed, indicated by the transcription's opening bracket.",
+      "line_id": 17717,
+      "source_hash": "e8f69b8ce78af56b300d53cf3591f3b81ad9614d7ff0bea930d94c03b8d1aa00",
+      "source_evidence_sha256": "8d403ad4cb7ed4547c3c77ac612318a8a95e28328539cc1b2f3c3e61ed0c7fc1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:11": {
+      "en": "and eight",
+      "notes": "The first word is reconstructed, indicated by the transcription's opening bracket.",
+      "line_id": 17718,
+      "source_hash": "0918bcb759f2a9ea812101f3d17808948404d11a130a485330f8d62a571c1fca",
+      "source_evidence_sha256": "92c654214c64e7e564f3a885e1915fb96a7e9e58eeff50a7ebed98db51499207",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:12": {
+      "en": "in sabbath",
+      "notes": "The translation follows the repeated phrase evidence 'in sabbath' supported by canonical occurrences. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17719,
+      "source_hash": "87fb16258f8549802267d4bd9d35cab770255a7edf3153f01244f3b4578e4e57",
+      "source_evidence_sha256": "c32f16c63c59a637d34225ff89e07476768527757e83f189422d8dbd8c71dce4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:2": {
+      "en": "in sabbath",
+      "notes": "",
+      "line_id": 17709,
+      "source_hash": "307a042691a3263dff59d1e86466e29b69916332058e92222fce40727146a1b0",
+      "source_evidence_sha256": "04e9b196ac043313224e8384c3ff36379cacda8cea2d21a158ced81c5700f2ff",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:3": {
+      "en": "in twenty",
+      "notes": "",
+      "line_id": 17710,
+      "source_hash": "6a138e112bdeee3fa4d8098fc6ec8f238a0bbaedba010fb51465c4b6920a2c9d",
+      "source_evidence_sha256": "fbecadd6111a10eac4e542bec199676e341ffa528259632941f3eb4a95f96b82",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:4": {
+      "en": "and two",
+      "notes": "",
+      "line_id": 17711,
+      "source_hash": "f1b3558e880f1f6337a2331c2e71d1e40740aba47b990e79eeacb35b18a482b8",
+      "source_evidence_sha256": "c42ad32f5627341a2317dc2f354fe109d738f066216aefd4958ceb8677976058",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:5": {
+      "en": "at its appointed",
+      "notes": "",
+      "line_id": 17712,
+      "source_hash": "aa6b2fbc56f0c38be214913444756edb0b271e8157a414e4caf41c9d818d7161",
+      "source_evidence_sha256": "09fd1545d3bf491452eb716217b289f972f41b4de549d2ecc3ef16e1eb123db0",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:6": {
+      "en": "the oil",
+      "notes": "",
+      "line_id": 17713,
+      "source_hash": "2ade305596ba85e21d1c719ce60b2193e3da4d1808172cdc25a1a3db885dbf20",
+      "source_evidence_sha256": "6dc9e3daa858001c99f332a7e8d9a0e557a90cadfbdc01b8d9dd431aa5b6438c",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:7": {
+      "en": "after the sabbath",
+      "notes": "The first word is reconstructed and uncertain. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 17714,
+      "source_hash": "d7b8aa6961bc77c904ae63d430f9c80fe1afaf6cae7f4142e36cc989c72a44fc",
+      "source_evidence_sha256": "da1fd240a78810d80bcb09d9e0909670e9b7bff163c33ea639e930b7077caab7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:8": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription is heavily damaged and reconstructed, with no defensible English words surviving.",
+      "line_id": 17715,
+      "source_hash": "ade3a3489cddd1d607b95912e7cd7f2a81358488f68914f9d87ba0390710dd07",
+      "source_evidence_sha256": "33e546a5d8fef89dc358f126f7d2db7cc24e90013091043056b6304504273651",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f1_2v:9": {
+      "en": "the offering of the trees",
+      "notes": "Reconstructed and uncertain text in the first word; phrase evidence supports the translation of 'the offering of the wood(s)' but 'trees' is used here based on the provided gloss for the third word.",
+      "line_id": 17716,
+      "source_hash": "4543092c5771dc91534495a29877cb45c10468728fd54112a38371cc3ced8e61",
+      "source_evidence_sha256": "1382b257bfc11a35fb6c2213e8c662ec11e73f6c4995eab8befb8a9e0d33fdad",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:1": {
+      "en": "And eight in the sabbath upon after the sabbath and the second day the third",
+      "notes": "Uncertain reconstruction and meaning due to damage and unclear context. The phrase 'upon after the sabbath' is particularly uncertain, with 'upon' reconstructed and 'after' uncertain. The sequence 'the second day the third' is also unclear and may indicate a missing conjunction or a different structure.",
+      "line_id": 17720,
+      "source_hash": "49c9552b88e09a0207bbf5eb0dc03fa28707f8bb6ecbae3180bf7671bf3fd1e1",
+      "source_evidence_sha256": "b2545e9e91277bfd61a2889cb8e0758f6c42ac23cdf8d81e44f718cc6b6272f6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:10": {
+      "en": "of the meat of the sacrifice and in the barrier",
+      "notes": "Uncertain reconstruction and damaged text in multiple positions. Phrase evidence supports 'of the meat of the sacrifice'. Surviving fragments do not license further English connectors or participants.",
+      "line_id": 17729,
+      "source_hash": "daa3f37bcb2fc9cf0627e0ad8d8393003c94e24df25e3ff8b9a72b459b9deb71",
+      "source_evidence_sha256": "b9705cd1988de8778160b455faae64efd49e4c7260f1ba80bf0bd9444417f83a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:11": {
+      "en": "In the center of their sacrifice, and upon the sacrifice of the peoples, we consider that they slaughter",
+      "notes": "Uncertain elements include the transcription and meaning of 'מרק' (position 2) and the suffixed form 'זבח#׳ם#' (position 3). The relative particle 'ש' (position 12) introduces a relative clause, but its exact function is unclear due to damage. The final verb 'זובחים' (position 14) is reconstructed from a damaged form.",
+      "line_id": 17730,
+      "source_hash": "f44fc8493c2e91e26f1eddeeade8566b058ed907e7f7a8ffc557195093da62b7",
+      "source_evidence_sha256": "8701fe605bfb347af450e86deeb7410f1b2adcba2feb257583f9ce0e85588181",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:12": {
+      "en": "To the god who? she who? as who prostituted herself to and even upon the present sacrifice",
+      "notes": "Uncertain reconstruction and damage throughout. Phrase evidence suggests 'you acted as a prostitute to' for positions 9-10, but visible morphology requires third-person singular feminine. Positions 5-7 tentatively follow a repeated pattern 'him (dm) who?', but the source text lacks a clear antecedent for 'him' and uses a feminine pronoun. Omitted untranslatable source characters and punctuation.",
+      "line_id": 17731,
+      "source_hash": "df960b5c556ac7434f517d585e675b94ad1b926d806718733b0f5eadbba02a33",
+      "source_evidence_sha256": "4c3641fc18dfbe388db77d319a59de6ae4a62102b5d4c8e5c64b913c75c51203",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:13": {
+      "en": "The final offer of waters which they settle from day to day and also written",
+      "notes": "Uncertain reconstruction of 'final offer' (שֶׁלֶם) and 'settle' (נוח_1). The phrase 'day to day' is supported by repeated evidence. The particle 'also' (אַף_1) is uncertain. The final word 'written' is a reconstructed verb form.",
+      "line_id": 17732,
+      "source_hash": "933d7a20dd1a9b5abdf0ec988dc07d8b709c0956acdc86acb26321620904c0a1",
+      "source_evidence_sha256": "ddde38e7a23e1ace34e2d17f733405d897cf72eb7db658248b5007520aa3719c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:14": {
+      "en": "the present eaten upon the fats and the flesh on the day of slaughter",
+      "notes": "Uncertain reconstruction of 'present' and 'fats'; contextual phrase evidence suggests 'on the day of slaughter' but is not definitive.",
+      "line_id": 17733,
+      "source_hash": "9b1e5bcaeb5a5a2fb5b51c76f711a421f1de3fbd4fffaec5f33448c676e839b5",
+      "source_evidence_sha256": "0eb11a1279bb86374f5b07cbfb25ed884aa5696194cbda9305abeaee0d4be0e8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:15": {
+      "en": "The priests who saw to warn this word of this in not were",
+      "notes": "Uncertain reconstruction of 'priests' and 'saw'; uncertain gloss for 'warn/shine'; uncertain relative particle 'of'; uncertain verb 'were'.",
+      "line_id": 17734,
+      "source_hash": "1e713287a6b4a94da308e34d1c6728c67443c99e3f522ee3832063a694646744",
+      "source_evidence_sha256": "ecf990a2039676de5a32afb43971c2f5ad45e45c8891f7db8507d42e5a58f842",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:16": {
+      "en": "They will bear the sin of the people. And also the purification of the sin-offering cow",
+      "notes": "The transcription is partially damaged, with reconstructions and uncertainties. The verb 'bear' is reconstructed from 'מסיא#[ י ]ם#', and the noun 'purification' is uncertain due to damage. The phrase 'sin-offering cow' is a compound of 'פרת' (cow) and 'חטא#ת##' (sin offering), with the latter being uncertain due to damage.",
+      "line_id": 17735,
+      "source_hash": "e589b7d710a3f5d5310284cdcf8ac7bfbbc19e7c6f91780ff0b67d2049a525d8",
+      "source_evidence_sha256": "c90e3406901b43acacb58d18fcd38ca145cb9fad9a67a755d018e538591bd535",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:17": {
+      "en": "the slaughtering and the burning and the gathering the dust and the spattering the water",
+      "notes": "Uncertain elements include the verbs 'slaughter' (שוח#ט##) and 'gather' (אוסף#), and the object marker 'את#' (position 16). The phrase contains two reconstructed words: '[ א ]ת#' and '[ מי ]'.",
+      "line_id": 17736,
+      "source_hash": "917ab4a84eea9e7559b935ace0051d43f206d1e4aa48060ed6f46edba06215aa",
+      "source_evidence_sha256": "0034579aad7c13d172a2a921b109ae8f136e9372f3a907c6b38923c9a4251d75",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:18": {
+      "en": "The sin offering for all these of the evening of the sun to be clean",
+      "notes": "Uncertain reconstruction in 'of the evening' and 'to be'; unsupported gloss for 'clean' in plural masculine form.",
+      "line_id": 17737,
+      "source_hash": "5089e20ce635d80b343c51ded3dbc6225de4b51c595d803609f2e1367d7e54a4",
+      "source_evidence_sha256": "18829f05cca742b656fc31d1d98c01f9ec591d1c23de1f366ca9d710d563fad0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:19": {
+      "en": "In of which it will be the pure spattering upon the unclean that to sons",
+      "notes": "The translation follows the visible transcription and morphology strictly, preserving the order and form of recoverable words. Uncertain glosses and unsupported relationships are omitted. The final clause 'that to sons' retains the source particles and nouns without adding unlicensed connectors or possessives.",
+      "line_id": 17738,
+      "source_hash": "e76a1b2e7d0c2261c6bfd4199d7e6cb8c888b314703eabe685ee151285ba9fad",
+      "source_evidence_sha256": "d8763afedbb23eb77e9467453d2d1a90147cd20de89275ea8e8c501fe64e494d",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:2": {
+      "en": "Add and complete the year of the three hundred and sixty four",
+      "notes": "Uncertain reconstruction of 'add' (position 1); uncertain reading of 'three' (position 7); uncertain reading of 'and' (position 9); uncertain reconstruction of 'sixty' (position 10).",
+      "line_id": 17721,
+      "source_hash": "7bf01a03b5433126ebb1c935eb06abe0f0671ff66d1e5fdbc40dfb9bfad4c2a4",
+      "source_evidence_sha256": "6ffc82d52dc1b122c96a86135e041df63ed9e6c11faaa953e3b0f16bab438679",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:3": {
+      "en": "day",
+      "notes": "The transcription is heavily damaged, with only the word 'י#?ו?ם' (day) partially recoverable. The remaining characters ('׃ε') are untranslatable and omitted from the translation.",
+      "line_id": 17722,
+      "source_hash": "e5ae7051d2565411b6cd9eab14dba997aeb430c7c0bca4a9d3be109cb9ffec9a",
+      "source_evidence_sha256": "d4911e401ffc04e8c5fba589b3db03282f43f65ba2f40934c25ac04e8a402ff8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:4": {
+      "en": "These from an end of our words to they from an end of words",
+      "notes": "Uncertain transcription and reconstruction in positions 1, 4, and 6. Position 5 contains an untranslatable character.",
+      "line_id": 17723,
+      "source_hash": "51727bc0df6f14f5ec1ffd7071a5990ebaa6408838bf0a776a1d2f6cc45c2642",
+      "source_evidence_sha256": "b6d7870dc054893301d6f3b4832dcdd298288b7874ad61c86bb8f454c608248a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:5": {
+      "en": "Their deeds which we account, and all upon",
+      "notes": "Uncertain reconstruction of 'their deeds' (ם#עשים). Uncertain reconstruction of 'we' (א##[ נ ]ח##[ נו). Uncertain suffix on 'all' (׳ם#). Incomplete final word (על#[ε).",
+      "line_id": 17724,
+      "source_hash": "374e49de524835b34a8f9c4901d475d46cf82cd0a27f252858087d8562728aff",
+      "source_evidence_sha256": "85ed3e249789d632c818c7330b4e9a5f3fd8f846675c99954f9b12923b7340c7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:6": {
+      "en": "And the purification of the mountain, and the contribution of the corn of the people who are they",
+      "notes": "Uncertain reconstruction of 'mountain' and 'corn'; final 'ε' untranslatable.",
+      "line_id": 17725,
+      "source_hash": "01d01430fd4f6e1792245c1b257de545fab21fd093db9556396658bf846b6445",
+      "source_evidence_sha256": "1ae6bc17b9c026d848758ec32c5de444522618e6cb81725638d4cf9d5492a436",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:8": {
+      "en": "From corn the people and not to come to the sanctuary and upon the sin offering",
+      "notes": "Uncertain elements include the transcription of 'ד#ג?ן?' (corn) and 'ג ]ו#?י(# ם #)[ ' (people), as well as the reconstruction of 'מק(^ ד ^)ש#' (sanctuary). The final punctuation mark '׃' is omitted as it has no clear translation.",
+      "line_id": 17727,
+      "source_hash": "344f7d4b96d163871409c29a91226ea913000231498764a81ed68d02ab437f19",
+      "source_evidence_sha256": "28f97090db4f6674cff32b414da11ac26e60c1e74de51478d2c01ad0217190ef",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7i:9": {
+      "en": "which they boil in bronze tools",
+      "notes": "Uncertainty in the transcription and reconstruction of several words, particularly positions 3, 4, and 6. The phrase 'everything [was] bronze' is supported by repeated evidence, but its application here is uncertain. The verb 'boil' is reconstructed and uncertain. The object marker 'et' is reconstructed and uncertain.",
+      "line_id": 17728,
+      "source_hash": "7e05b610cfcbc75955325247a1ad59fd962dc99c954ad585cd0ee72c59831634",
+      "source_evidence_sha256": "6ca66378f40fdc8a75a79ccbc6c6c13281ed56a11909f2ef79f3f117490cb10d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:1": {
+      "en": "Aaron, seen to be, and even",
+      "notes": "The translation includes all recoverable words in order. The character 'ε' and the punctuation mark '׃' are omitted as they cannot be translated independently. The sense of 'ראואי' as 'seen' is based on its morphology and lexical gloss. The particle 'אף' is translated as 'even' based on its lexical gloss.",
+      "line_id": 17739,
+      "source_hash": "73bc0ce02f52425b0148f132e362379af4cb328d6ca750f5872c2e30cffae62f",
+      "source_evidence_sha256": "71ee8effdce783c0623fc321186cab56675d63aa1453337d1a6330735ea025ef",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:13": {
+      "en": "The priests who see to keep in all the words these in of which not they be",
+      "notes": "Reconstructed and uncertain elements include 'priests', 'see', 'keep', and 'words'. The phrase 'words (the) these' and 'all the words' are supported by repeated evidence. The relative particle 'of which' is uncertain due to the gloss '?'. The verb 'be' is certain but the overall syntax is fragmented.",
+      "line_id": 17743,
+      "source_hash": "75ccb16e17140af7fd7abaad60a4f1cbba069e68500cbe0d05ea4aa8fc889335",
+      "source_evidence_sha256": "37a5025075cf43ff319f521d927153a6964f8e5212f9a70247b0305b4f2bc57e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:14": {
+      "en": "They will carry the people's sin. And upon that, a man who slaughters in the camp",
+      "notes": "Uncertain transcription and reconstruction in 'םשיאי?ם' (position 1), 'עם#' (position 4), and 'ע ]ל##' (position 8). The translation conservatively reflects recoverable text without speculative additions.",
+      "line_id": 17744,
+      "source_hash": "6430e53f27137ec3d22fcc57f65180601e8636361556e7bad603383dcf02e6a4",
+      "source_evidence_sha256": "eceb524eda3fffb8ff5f70ec41f5c0355af052e58965cd68400a13986a844a2b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:15": {
+      "en": "He will slaughter from outside the camp a bullock and a young ram and a goat that in the north of the camp",
+      "notes": "Uncertain elements include the preposition 'from' (position 2), the noun 'camp' (position 5), and the noun 'bullock' (position 6). The final punctuation mark (position 17) is untranslatable.",
+      "line_id": 17745,
+      "source_hash": "5dd2a522165ad1b5d560aa78909923c0dc4509fd8e78124444fc66f7c696068e",
+      "source_evidence_sha256": "80c2f8db7194b30162e6f51e54944536becf6e4c0085e343a0b74127e27f028f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:16": {
+      "en": "And we account, who consider the sanctuary, the dwelling-place, the tent of appointment, he and Jerusalem",
+      "notes": "Uncertain reconstruction of 'we' (א#נ#?ח##נו), 'consider' (חושבים#), and 'sanctuary' (מקדש#[]). Repeated phrase evidence supports 'dwelling-place, the tent of appointment' (positions 7-9). Jerusalem's form is damaged and reconstructed (י ]ר#ושל#י?[ ם ]).",
+      "line_id": 17746,
+      "source_hash": "691fb08399e0678f1275d1117311bdce7087c2ae283e0334d97827b3551c0037",
+      "source_evidence_sha256": "012112ba7b31d3638134f26b878605a11cb22bbd4e6dd731ea20dfed7407d454",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:17": {
+      "en": "The camp is outside to the camp he is outside to Jerusalem",
+      "notes": "Uncertain reconstruction and damage in positions 11 and 12. Phrase evidence suggests 'outside of Jerusalem' for positions 8-10, but the translation retains literal order. No recoverable text for the final damaged word.",
+      "line_id": 17747,
+      "source_hash": "cf6d447e9d9be904b9c9d79a536a76b989a89730d2783a19c5fb88dcd3f2078c",
+      "source_evidence_sha256": "22a1926d2bba1b9a21274f6bcf7357558947c9a536f9d95051d1ade5e35df0b3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:18": {
+      "en": "Their towns outside from the camp behold the sin and they bring out fatness",
+      "notes": "Reconstructed and uncertain elements include 'towns' (ער#[ י׳ ]ה##ם), 'camp' (ם#[ חנה), and 'behold' (](^ א# ^)ר##(^ ו ^)[). The fragment ε is omitted as it cannot be translated independently. The verb 'bring out' (מ#ו?ציאים) is uncertain but translated based on visible morphology.",
+      "line_id": 17748,
+      "source_hash": "3b5eae525b18f0243ffd4e36be7b287a33faa3c7d862233b3ac487de0ea741e1",
+      "source_evidence_sha256": "5f0ea638d4e7e8164193ccedb5b860265a055009e5f7d0934fc04703a151b8df",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:19": {
+      "en": "the altar and burning there the sin that Jerusalem she the place",
+      "notes": "Uncertain terms: altar, burning, she, place. Reconstructed terms: the, burning. Phrase evidence partially supports 'Jerusalem that' and 'you the place', but 'you' is not licensed by the source. Omitted uncertain final punctuation mark.",
+      "line_id": 17749,
+      "source_hash": "be6266b8b4ee1dae717e4fbe446250d7ce934a2cd68b8a2417f3f9b630cf33a3",
+      "source_evidence_sha256": "7c3c4bf3dc9f6a2b8e139d781ec2ad778fa432462783288ee26e7328a7096251",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:2": {
+      "en": "[ Upon the skins of the cattle and the sheep that are from ]",
+      "notes": "Translation includes two reconstructed words and one uncertain word. The character 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 17740,
+      "source_hash": "ab17d3a26dc37d549afd614cc02960116668ec603e00a123cd4ef0b33d7879fd",
+      "source_evidence_sha256": "d0872f443cac61e82444e5376e156fd863db210f3c67779e64ba6e832349e8f7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:3": {
+      "en": "their skins all the tools are not",
+      "notes": "Uncertainty in transcription and reconstruction of 'עורות' and 'כלי'. The phrase 'city all' is a repeated pattern but does not fit the recoverable lexical items. The translation retains the context-free glosses and visible morphology.",
+      "line_id": 17741,
+      "source_hash": "6079eb10b14ec32c2a146d7cbb234384e763c91cd86e5fe118acead60f5f857d",
+      "source_evidence_sha256": "b30a4869d5a7ad4d6cbb5488f7445bf31aa33b5f945c6ca09b69ce1f1d8eaa97",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f3_7ii:4": {
+      "en": "to bring them to the sanctuary",
+      "notes": "The transcription is partially damaged, with reconstructions and uncertainty. The final characters 'ε' and '׃' are untranslatable and omitted.",
+      "line_id": 17742,
+      "source_hash": "ab50a51c4104c4561b790756209741b51374cf0acfd2bd2ce651fc062b3da92b",
+      "source_evidence_sha256": "0b8af48ddd01b4118e9741120937d205e1e2b5073fa57b47032ab9d4336a48ee",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:10": {
+      "en": "And the bastard, and the crushed one, and the cut one, and the uncertain female, who are coming in the assembly",
+      "notes": "The term 'שפכת' (position 11) has no trusted gloss, so 'uncertain female' is used as a placeholder. The phrase 'they [were] bringing' is a repeated phrase evidence for 'הם באים' (positions 13-14), but it is not used here as it would introduce an unsupported English participant.",
+      "line_id": 17754,
+      "source_hash": "44f8d058a833b27c37c13229dc97cb58f442d51a8bfc08e4145a3416986de06b",
+      "source_evidence_sha256": "b370ce53ac59d3bcbc15913904e30168842142a512bbfbbb282c3fa819d15e77",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:11": {
+      "en": "and women taking",
+      "notes": "The transcription contains an uncertain character (ε) and a damaged verb form (ל##ו#?קחים). The verb 'take' is translated based on the provided lemma and gloss, but the exact form is uncertain.",
+      "line_id": 17755,
+      "source_hash": "ca3c9b5594a7b2d3fb01d6083fb1b4da2b10aee389d1be58f52f8d2758304530",
+      "source_evidence_sha256": "6f97a2f5e36062dffbb9dc58ea52404951d82713ada8139c0d36531f24895da2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:12": {
+      "en": "To be one bone of uncleanness and even consider we",
+      "notes": "The translation includes all recoverable words in order. The particle 'to' (ל) is reconstructed. The form 'ε' and the following punctuation mark are omitted as they cannot be translated independently. The verb 'consider' (חוש) is damaged but translated as a whole. No uncertainty is signaled in the translation itself.",
+      "line_id": 17756,
+      "source_hash": "62f4e2fb2103d0e98f3fcc463ed918ffab2489ce7bb51aef141243a22e58c73b",
+      "source_evidence_sha256": "20851f55a36c6bf3133e5cf88e577fd270e68b19ab5816c7635c3c801c309f09",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:13": {
+      "en": "[that there is no and no to come upon them]",
+      "notes": "The translation includes all recoverable lexical items in order. The particle 'ש' is reconstructed and translated as a relative pronoun. The verb 'בוא' is uncertain due to damage, but its infinitive form is retained. The phrase 'to come upon them' is supported by repeated phrase evidence. The character 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 17757,
+      "source_hash": "277f224704aac2b6091b7f56a06ae580c233524979d45488378ac9314362935f",
+      "source_evidence_sha256": "49aa5252d86b0803b245c92180172cd4f3b849340e29d97df2a72bc8a4be9dd2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:14": {
+      "en": "and not to their midst and to make them",
+      "notes": "Uncertain reconstruction of 'midst' and 'make'; initial character ε is untranslatable and omitted.",
+      "line_id": 17758,
+      "source_hash": "f2c1893cf817610ada589b46af6d8a28282fdf39d1ce55f22d7da0f59303d43a",
+      "source_evidence_sha256": "5a9258c4d2fd4263f53b5164d1b663ec9bebe330dae704368598abf0605c483b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:15": {
+      "en": "One bone and there is no coming",
+      "notes": "The transcription includes an uncertain character 'ε' and an uncertain word 'הבי ]א#׳ם'. The translation reflects the recoverable text, but the exact meaning of the uncertain elements remains unclear.",
+      "line_id": 17759,
+      "source_hash": "de569ce29d8b004573a26fc188ca319573ffce8cd3fbafec03f7c0bcfe95eb07",
+      "source_evidence_sha256": "3ae34ebcc1f29875535b4307f7139f192738abb873941583cc9e5b1cf100323a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:16": {
+      "en": "to the sanctuary and you know from the end of the people",
+      "notes": "Uncertain character 'ε' omitted. Phrase evidence supports 'the ends of the people' but 'end' is used here for consistency with the singular form in the source. Uncertainty in the transcription is noted but does not affect the translation.",
+      "line_id": 17760,
+      "source_hash": "a2c22e899f466c928b02ece0f1814cddf04bdae3092fc0efcb999a5550d285f2",
+      "source_evidence_sha256": "2f886edc47aca833177449afdb22dc7688b56cc1772285d1d228cab52a95aed6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:17": {
+      "en": "being in the midst",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The verb 'מתוכ ]כים' is translated based on its morphology and lexical gloss.",
+      "line_id": 17761,
+      "source_hash": "387e8b6190ea3e2ac731c91cd4200696f3f57028575bc505f834b813cd363414",
+      "source_evidence_sha256": "24a0fbd8064cbb72c364d24fc2018a11ebd7aaeac26a742d37bcd0df14666563",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:18": {
+      "en": "For all the sons of Israel are worthy to be warned from the mixture of the man",
+      "notes": "The phrase 'all the sons of Israel' is supported by repeated phrase evidence. The verb 'are worthy' is a conservative rendering of the participle 'ראוי'. The infinitive 'to be warned' is a natural English construction for the infinitive construct 'הזהר'. The noun 'mixture' is a tentative gloss for the uncertain word 'ת ]ע#רובת'. The phrase 'of the man' is a conservative rendering of the construct 'ה ]ג#?בר', with the article 'ה' reconstructed.",
+      "line_id": 17762,
+      "source_hash": "57db9b9167e5662a07ff1a7b4436bd09de7bea172b9feb28980a74b25871c97e",
+      "source_evidence_sha256": "bb59714b1ded5392c6e0b0875fa8b270bfa26d8fd7cd81dd041a509ecf47c8b8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:19": {
+      "en": "And to be fearing from the sanctuary and even upon the",
+      "notes": "Uncertain reconstruction and gloss for 'סומ#[ י ]ם#'; untranslatable characters 'ε' and '׃' omitted.",
+      "line_id": 17763,
+      "source_hash": "c71a04f1b8d8de7739f516d55fb6779e977f777403ccf358ff43d76e15e528e6",
+      "source_evidence_sha256": "1b985955954baade1c030192c362165d109433bad69689b1ea978444efb94e4e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:20": {
+      "en": "[that they do not see to beware of any mixture] and mixture",
+      "notes": "The transcription is partially reconstructed, indicated by the initial bracket. The phrase 'אינ׳ם רואים' is translated conservatively as 'they do not see' based on the supplied gloss and morphology. The infinitive 'להזהר' is rendered as 'to beware' following the lexical gloss. The term 'תערובת' appears twice, with uncertain meaning, noted by the gloss '?'.",
+      "line_id": 17764,
+      "source_hash": "d5c9d45673830d01106050fa0213f06e4ec61049f406d817e0eadee0b47d6830",
+      "source_evidence_sha256": "68b865dbd63a5dc0245bdf71ef7cafb94d1b96912dffeb5c06580569295eba49",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:6": {
+      "en": "in the day",
+      "notes": "The first character 'ε' is untranslatable and omitted. The preposition 'בְ' is reconstructed and uncertain, but its gloss 'in' is used. The noun 'יום' is translated as 'day'.",
+      "line_id": 17750,
+      "source_hash": "887b872a96b9ab4248f9b51daf96dc7f02a018494c7bb5a53a72591afe930e19",
+      "source_evidence_sha256": "d20ba55963fabc2b4f0b9eb3f574890cb0e717b28b1ad3aeb477057a647a4c8a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:7": {
+      "en": "And upon the eating we consider that he will eat the child",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The relative particle 'שא' is translated as 'that' to introduce the relative clause. The object marker 'את' is not translated as its function is implicit in English.",
+      "line_id": 17751,
+      "source_hash": "f679959749b7ac3410db9d9d7f5a1476d614183bdbdabc684fe69cc9cb3d0a61",
+      "source_evidence_sha256": "ce85d7ffb736be94226792846768d83306da69852d7b34c48998c4447d2e9a71",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:8": {
+      "en": "In the mother's intestines, after its slaying, you know that it is thus, and the word is written.",
+      "notes": "The phrase 'you know' is supported by repeated phrase evidence. The term 'mother's intestines' is a literal translation of the visible morphology, though its meaning is uncertain. The word 'thus' is a conservative rendering of 'ken', which has multiple possible senses.",
+      "line_id": 17752,
+      "source_hash": "eea7417f67698eceff4a40a5e34dfec8eda080fc8faa8172f80b11d4422d6536",
+      "source_evidence_sha256": "b2bd2e1fbfbb2d2f9ecbabc786c650ac997ab99d240d53ac845240877d452d8d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iii:9": {
+      "en": "Its crossing and upon the Ammonite and the Moabite",
+      "notes": "The transcription is partially damaged, with uncertain readings at positions 6 and 7. The word at position 1 is reconstructed. The translation reflects the recoverable text, but the exact relationships between the elements are unclear.",
+      "line_id": 17753,
+      "source_hash": "2aacb44ca357f11b654d568d8982254d73fb3b1509bbd51f93fa958dd0545e1d",
+      "source_evidence_sha256": "090662ec9bb0fd8963ce083aad66e917697f9f863aeaf91e636d26fe10a19812",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:1": {
+      "en": "guilt there was not seeing",
+      "notes": "The phrase 'there was not seeing' is supported by repeated evidence. The term 'guilt' is a context-free gloss for the reconstructed word. Uncertainty in reconstruction is noted but does not affect the translation.",
+      "line_id": 17765,
+      "source_hash": "9d141a189c39613a6014c5e55503cb8b48ba9aeb8e6e352baf33cf93b6e26b53",
+      "source_evidence_sha256": "a60633fd629323991daeb90b4e33b6ae1ee604532106c35feeef5eb680a0ab5a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:10": {
+      "en": "Jerusalem she camp the holiness and she the place",
+      "notes": "Uncertainty in transcription and reconstruction affects multiple words, including 'היאה', 'ק#ד#ש', 'ו?', and 'מקו?ם##'. Phrase evidence suggests possible renderings like 'Jerusalem that' and 'you the place', but these are not adopted due to low support or lack of direct evidence. Translation retains all recoverable words in order, preserving uncertainty and avoiding speculative additions.",
+      "line_id": 17774,
+      "source_hash": "8d2a53303b707b9fcb7095fa01e35ff7a1a45d0a719f45a1ac94859ccd1be52c",
+      "source_evidence_sha256": "76e87801e304cbbffec319bd8c952b4d43bd0cf38a7c7184a010df293a582693",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:11": {
+      "en": "He examined in from all the tribes of Israel that Jerusalem she head",
+      "notes": "Uncertain transcription and reconstruction at multiple points. Phrase evidence supports 'all the tribes of Israel' and 'Jerusalem she'. Remaining syntax is uncertain due to damage.",
+      "line_id": 17775,
+      "source_hash": "1ab9eadf3a0e5e0ba56ad2c5978ece8e1ce53a5e8302ce9e6bbf73a986d64362",
+      "source_evidence_sha256": "74c937b48e476aa85196a195bf6901ae5bf9ddb633136269b3be4e67da4f1888",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:12": {
+      "en": "the camp of Israel and even upon the planted food trees",
+      "notes": "Uncertain reconstruction of 'camp' (position 1) and damage to 'food' (position 10) and 'planted' (position 12).",
+      "line_id": 17776,
+      "source_hash": "c1fa330566a07df5bf389b769d4a261985ab489631519b08126088fc4b1e5a71",
+      "source_evidence_sha256": "e72778a14c4a493856370de2163c752902048663b4b45ebb58fd37f607ce56b2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:13": {
+      "en": "In the land of Israel, as its beginning, he to the priests, and the tenth of the cattle",
+      "notes": "Uncertainty in the transcription and reconstruction of some words, particularly 'כוה ]נ?ים#' (priests), which is partially damaged and uncertain. The phrase 'he to the priests' is a conservative rendering based on visible morphology and lexical glosses, but the exact relationship is unclear. The word 'בקר' (cattle) is partially reconstructed.",
+      "line_id": 17777,
+      "source_hash": "056a767b3eae9137502f3d52f8ebad5fbbec4544e86efadc60c0fcd36e10efb0",
+      "source_evidence_sha256": "f2200065c2248acf2a01a6f2e564d2ed9d183b06b7ba3a3e27840d11c3a30a3b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:14": {
+      "en": "And the cattle to the priests, he. And also upon the diseased we.",
+      "notes": "Uncertain reconstruction and damage in 'צ ]ר#ועימ' and 'א##[ נחנו ]'. Phrase evidence partially supports 'he to serve as priest' but is not fully adopted due to strict evidence precedence.",
+      "line_id": 17778,
+      "source_hash": "46addf8642ed4cdf3986b3de5a728bdd59ca5a23a6112e0b2d3ee74fbbbc4418",
+      "source_evidence_sha256": "6cbd265570e48021ee75137d43d9792b461a9ffbad9f4c7b9bd272a0f889cd8c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:15": {
+      "en": "They say, 'He will not come with the purification of holiness, that alone.'",
+      "notes": "The translation follows the visible transcription and morphology, preserving the third-person plural subject and the relative particle 'that'. The phrase 'purification of holiness' reflects the genitive construction. No uncertainty is present in the source, but the relative clause structure is inferred from the particles 'that' and 'alone'.",
+      "line_id": 17779,
+      "source_hash": "87ecda610f702632c0f3a243f1b36a016eba9b0263f463ed8a125d7890f8b0ca",
+      "source_evidence_sha256": "c34fe846abbe0a57868a8bb3e0c31823e4297396c62d385b39577456171307d8",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:16": {
+      "en": "They shall be outside the house. And even the written account from the time of shaving and washing.",
+      "notes": "The text is partially reconstructed and uncertain, particularly around the verb 'shave' (position 14). The translation conservatively follows the recoverable words and their visible morphology.",
+      "line_id": 17780,
+      "source_hash": "4773fa0973382c1fa7d937a506a859be5546d8d0ac6cad85a91110866d07b093",
+      "source_evidence_sha256": "eb4588a89791895bf17c701b92253150f7a308f666dfe04c59f97e96dd06842e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:2": {
+      "en": "And even upon the deaf who have not heard the portion and justice and purification",
+      "notes": "The transcription is partially reconstructed, with two uncertain characters. The translation follows the visible morphology and lexical glosses, preserving the structure and meaning of the original text.",
+      "line_id": 17766,
+      "source_hash": "45361c3b81d10cff457eb876dd75b7400ca5523f8f6fbf469f7398c527ea3c3d",
+      "source_evidence_sha256": "25896928d29743561ebe9a14e9cd58a280e3bc96f8365906cc7862c43470ad21",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:3": {
+      "en": "They heard the justices of Israel that he did not see and did not hear",
+      "notes": "The transcription contains damaged or uncertain elements, including the conjunction 'כ#י' and the verbs 'ר#א#ה' and 'שמע##'. The translation reflects the visible morphology and lexical glosses, but the exact relationships between clauses remain uncertain.",
+      "line_id": 17767,
+      "source_hash": "e7ff659f0d9e514f2a8f6126f486f0a6f0f7f7e0bbe72e0550deb3211ea6ddb4",
+      "source_evidence_sha256": "b339c4d9d08e04b467e14cf750b5e8bc1bf3537b071f8f010432d28c47009260",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:4": {
+      "en": "He knew to make and they come for the purification of the sanctuary",
+      "notes": "Uncertain reconstruction of 'know' (position 1), 'come' (position 6), and 'purification' (position 8). Unclear relationship between clauses due to damage.",
+      "line_id": 17768,
+      "source_hash": "ea5372f81aa3d4824e711304d461542b665acb2fb1d501d3f834a6d1ae816e21",
+      "source_evidence_sha256": "3d006f023aaee061b6a38e337d69636792ab57bf023361235788f1f6813bb8f9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:5": {
+      "en": "And even upon the solid things we say that they have no in them",
+      "notes": "Uncertainty in transcription and reconstruction affects the translation of several words, including 'even' (א##ף), 'we' (אנח#נ#?ו#?), and the relative particle (ש#). The term 'מוצקות' (solid things) has no trusted gloss, and its meaning is uncertain. The suffix 'ב׳המ' (in them) is attached to 'אין' (no), but the exact relationship is unclear due to damage.",
+      "line_id": 17769,
+      "source_hash": "97a700942b544afadaffdc283567aea3c326e98da59da49114e9f52bc9893612",
+      "source_evidence_sha256": "f93a99dfa838918f80472d0dc40d144da4883d1fd8040df019ebb9ca23c67239",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:6": {
+      "en": "Purification and even the solidity, there is no separating between the unclean",
+      "notes": "Uncertainty in the transcription and gloss of 'מוצקות' and 'א#ינ?׳מ'. The verb 'מ#ב#ד##י?לות' is reconstructed and uncertain.",
+      "line_id": 17770,
+      "source_hash": "b0f05f426881e59a24bdee00111094c775a9b81454290395fccd6b5c34e3efa3",
+      "source_evidence_sha256": "1a3960c43d143d027f29fe33c7ee015e20c56c5824bd1bf53db14ebb3456a3a0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:7": {
+      "en": "To the pure, for the moist one of the solid things, and the one receiving from them as",
+      "notes": "Multiple uncertain and damaged words; phrase evidence partially applied; some lexical glosses unclear.",
+      "line_id": 17771,
+      "source_hash": "d83cf932958e1e10c13c6dcd9e28d9e371dc578d0cc1ea05f08eb14a8a8048c3",
+      "source_evidence_sha256": "c99dec19df5af74c0c8fb4496019f7000aecfbaa83a519808fcd71f389f431af",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:8": {
+      "en": "One moistness, and there is no coming to the camp of the holy, dogs that they are.",
+      "notes": "The transcription contains damaged and uncertain characters, particularly in positions 6, 7, 10, and 11. The lemma 'בוא' (come) in position 7 is uncertain due to damage. The term 'ק##[ ו ]ד##ש' (holiness) in position 11 is reconstructed and uncertain. The first word 'לחה' (moistness) has no trusted gloss, but its morphology and context suggest a possible meaning. The relative particle 'ש' in position 13 is translated as 'that' to maintain the semantic relationship.",
+      "line_id": 17772,
+      "source_hash": "51aeca6f5c1f55e374cbf2cf962f4b8daf03ac3884107de4f459b6cf1a02379c",
+      "source_evidence_sha256": "23c9657f831a102c97ee99dc1c3fb6789f3fc62d1a72a133983070eaac5f9b33",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8iv:9": {
+      "en": "They shall eat from the end of the bones of the sanctuary and the flesh upon them, that",
+      "notes": "Uncertain transcription and reconstruction in 'או#?כלימ', 'מ#', '[ ע ]צ##מ#ות', and 'מ##(^ ק# ^)[ דש'. The translation conservatively follows visible morphology and supplied glosses.",
+      "line_id": 17773,
+      "source_hash": "4215261d690998bcc67e21fb25fc6bf8020d7be4b45a2f615ecacebe8c68ba99",
+      "source_evidence_sha256": "229a0bcc0bfac3a091b575091a4a5dc97025b98a9386d5df669dda78136d6f39",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8v:10": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only a reconstructed fragment and an untranslatable character.",
+      "line_id": 17781,
+      "source_hash": "43fb1fc90f8256177dbaee7b1de531d6f9f93a76e622e1826d7cd32564fc7e19",
+      "source_evidence_sha256": "dceba107e3ebbcc4063c6315d4091d1f1a8b18c2d669d150e584ca11ee137b68",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8v:11": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only a partial Hebrew article (ה[) and an untranslatable character (ε), leaving no defensible English words.",
+      "line_id": 17782,
+      "source_hash": "0166c0aa1c1f706cb7a5787a1e97e88a67478f1a0150545cebe17930a6476d53",
+      "source_evidence_sha256": "16134b264c577be595c7acbc7c7c4b49939c43ced923776c1b46020db6c5200c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8v:12": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters, with no defensible English translation possible.",
+      "line_id": 17783,
+      "source_hash": "37e3f2f95b71105d67a9a6e7b338267604672ded79b3c537a0eaa178bb71e22f",
+      "source_evidence_sha256": "205436c488ab3f94819c4d8890798c98f81a0e113bbcd5513c04caf66715ff67",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f8v:13": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only a partial Hebrew article (ה[) and an untranslatable character (ε), leaving no defensible English words.",
+      "line_id": 17784,
+      "source_hash": "a010c884b80419dbeac6a031a801aa5c4571d07d1ef24d2b7e6690bcb5e4849f",
+      "source_evidence_sha256": "a91f32a7d8c9739d984b607fc19ad3b6768d04e1649d656e170f6f3e8c8f6120",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f9:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. All visible lexical items are either untranslatable or too damaged to convey meaningful content.",
+      "line_id": 17785,
+      "source_hash": "4f3327e0a9e42641d5ba65901beefaffa12346e25d52dd0ea48cc9547ebebae0",
+      "source_evidence_sha256": "8845a0c538276b7fa5545f607e1520a8470a443341b05eab6f65d19b0b6ec7f0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f9:2": {
+      "en": "was the people",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed elements. The translation reflects only the recoverable words: 'היה' (was) and 'עם' (people). The article 'ה' (the) is included as part of the noun phrase. All other elements are omitted due to uncertainty or lack of recoverable text.",
+      "line_id": 17786,
+      "source_hash": "54abea5a7707b52a2a4f7448252ffdf5f8233c6d6b1962532ca53716f8929db8",
+      "source_evidence_sha256": "f649dde1b655c6b7e729780de1a5e3586244c56b65b0d850e05696abd792658a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f9:3": {
+      "en": "make atonement on",
+      "notes": "Translation based on phrase evidence for 'make atonement on' with high occurrence count. Uncertain and reconstructed elements noted but not bracketed in translation. Visible morphology and transcription prioritized where possible.",
+      "line_id": 17787,
+      "source_hash": "4cdb6eef2aefbde4b8e02cff1edd461ab7fcfebeaf918cc763a8c765a3d783e1",
+      "source_evidence_sha256": "7b4e6927dbe1dc54ef10235edcfd3c50a178ff59008b094321c5578a0d330f17",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q394 f9:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions. The visible characters (ε, כ, ל, ׃) do not form translatable lexical units. All words are marked as uncertain or reconstructed with no trusted glosses.",
+      "line_id": 17788,
+      "source_hash": "7f8b56db028c4de49a0ea8c8ec0a7571ff2d8f5a7ad235e10cb3c44002ccbdcb",
+      "source_evidence_sha256": "ccbcbc9aefe58b11591289972b365102d62dc5dbb67f8f30e6019790a6adafa8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

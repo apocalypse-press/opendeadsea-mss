@@ -1,0 +1,1757 @@
+{
+  "id": "11Q1",
+  "label": "11Q1",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 174,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "11Q1 1+Lii:1": {
+      "en": "to the man that he may approach a sacrifice of peace offering(s) to YHWH",
+      "notes": "The phrase 'a sacrifice of peace offering(s) to YHWH' is supported by repeated phrase evidence. The transcription contains reconstructed and uncertain elements, including the preposition 'to' and the divine name 'YHWH'.",
+      "line_id": 50479,
+      "source_hash": "49e8c59ce858a74fed7a57ba572b6fd1db60f6af30fad9e49a3800cbaeb23449",
+      "source_evidence_sha256": "7af4e09dc043ed3f10cdda06df86a6c7c70058098f49c37e966426ea15c8cd2c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:2": {
+      "en": "fulfill a vow or free will or in cattle and in flock unblemished they will be for acceptance whole blemish not",
+      "notes": "Uncertain elements include the reconstruction of 'free will' (position 5) and 'acceptance' (position 15). The word at position 17 has no trusted gloss, and position 19 contains an untranslatable character. Phrase evidence guided the translation of 'fulfill a vow or' and 'flock unblemished they will be for acceptance'.",
+      "line_id": 50480,
+      "source_hash": "81ffca89abf0c829ba73447801b037eafb7dd2c69cdbd54d1fe8973d9d735f1f",
+      "source_evidence_sha256": "e7a1a6db1b83ed7a646252b3db049cb786be2752ebe00fbb0a4f1f1a743b6d82",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:3": {
+      "en": "He shall be in blindness or fracture or Haruz or ringworm or mange or wart, you shall not approach",
+      "notes": "Uncertain terms: 'blindness' (עַוֶּרֶת), 'fracture' (שָׁבוּר). Haruz is a proper noun or instrument, unclear without context.",
+      "line_id": 50481,
+      "source_hash": "ce8b818edf4d449afb5b3c766c14471cd6f23c27b653ce6b3b6be5e924e67baf",
+      "source_evidence_sha256": "20e7029a4d1644b427a181e072cc85aed24f813a5cd529b33f2b2aa83da22b05",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:4": {
+      "en": "These to YHWH and a fire offering, you shall not give from upon the altar to YHWH and a bullock and a lamb",
+      "notes": "The phrase 'upon the altar to YHWH' is supported by repeated phrase evidence. The word 'שרו' at the end is uncertain and not translated.",
+      "line_id": 50482,
+      "source_hash": "b693d73a43ee4aff967fb76c9abac0ddaed31e85c8f5d66df3f3d64084676a51",
+      "source_evidence_sha256": "8c72c303fb8762450ede9141b034491c43e532d4eeaf3572eec0f02cf4d39143",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:5": {
+      "en": "Deformed, and stunted, a freewill offering you make it, and to a vow he will not be pleased. And squeezing, and crushing, and pulling off",
+      "notes": "Uncertain transcription at 'ו?' (and?). Uncertain gloss for 'ירצה' (like / pay off); translated as 'be pleased' based on context. Final 'ו' (and) omitted from translation as it does not form a complete clause.",
+      "line_id": 50483,
+      "source_hash": "c283770f53fa0561240858dd271f3432a49d458bcbbbe25d067c36abe913ac97",
+      "source_evidence_sha256": "22e47f2d70b8739a51fab8a11581375d3cffc8cb19f4f858850ced2b125024bf",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:6": {
+      "en": "Cut not, you shall approach these to YHWH and in the land not you shall make and from hand of son of foreignness not",
+      "notes": "Uncertain elements include the transcription of the first word (כרו?ת), the preposition 'in' (ב#), and the particle 'not' (לא#) before 'you shall make' (תעשו). The phrase 'hand of son of foreignness' is supported by repeated phrase evidence, but its exact meaning is unclear. The final 'ת' is untranslatable and omitted.",
+      "line_id": 50484,
+      "source_hash": "e9e3d08a98d45fb82d5528f97cd8184f9ba32f76a82ba28425f83675f78b59a9",
+      "source_evidence_sha256": "4d146b7219d99a040d8ea46aacd6b561768d54444f23ccdf2dcdb0e360ef437c",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:7": {
+      "en": "Approach the bread of the gods from all these who destroy they in not liking",
+      "notes": "Uncertain word: 'לחמ#' (bread?). Unclear meaning of 'מומ' (no trusted gloss available).",
+      "line_id": 50485,
+      "source_hash": "e14025fe46576e1b3d259e673927fb52d4a1cdacb7c2128c085ee9917ff2c0d1",
+      "source_evidence_sha256": "5b909d44f9a6461dab0db3efe26f1bb650fc9d3ab95febf290b75b94be67684b",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:8": {
+      "en": "to them and",
+      "notes": "The transcription is partially reconstructed, with the first word containing a reconstructed prefix 'לְ' (to). The second element is an untranslatable punctuation mark, and the third word is the conjunction 'וְ' (and).",
+      "line_id": 50486,
+      "source_hash": "525f9dd449ae25c3e2dc60e84b577cc04343adf392f34786aa32a7048f41a19d",
+      "source_evidence_sha256": "e9fb381fe6306f8c793c8e3fdd70aa697939c97f82e5d363fecb928288676c53",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 1+Lii:9": {
+      "en": "He spoke to Yahweh, to Moses, saying: An ox or a young ram, a young ram or a goat, that bears and was seven.",
+      "notes": "The translation follows high-confidence phrase evidence for 'Yahweh to Moses' and repeated animal pairings. The final clause is uncertain due to fragmented syntax and ambiguous referents.",
+      "line_id": 50487,
+      "source_hash": "66e0710fca94ea094bd0be88cdcaa9a274834333277599c9f93f57beb0b9ce95",
+      "source_evidence_sha256": "5a39e59b98fa6c0ff3ddc34b40552ad36f790e296edf67abac7c39c97eb0a073",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:1": {
+      "en": "In harvesting and gleaning, the remnant of your harvest, you shall not gather. To the humble and to the sojourner you will leave them. I [am] Yahweh",
+      "notes": "The translation incorporates high-confidence phrase evidence for 'sojourner you will leave' and 'the remnant your harvest,' as well as the dominant contextual rendering for 'I [am] Yahweh.' Uncertainty remains in the reconstruction of several words, including 'harvest' (position 5), 'gather' (position 7), and 'I' (position 15), which are noted but not bracketed in the translation.",
+      "line_id": 50488,
+      "source_hash": "844bcf66ff411cfca8f6c5df9ba91c1af980c1f98a8a2311bcdd1f7b3bcd2758",
+      "source_evidence_sha256": "6e41b52faebc321f550d93e2ab766150acdd6736b64b7d6a9241b73f334ebb88",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:2": {
+      "en": "gods and",
+      "notes": "The first word is a reconstructed plural form of 'gods', uncertain due to damage. The final 'and' is a conjunction.",
+      "line_id": 50489,
+      "source_hash": "a069b87b30e49a54ade32a91b7bc63eb646ad2371d64b500218fee8e9be6b55f",
+      "source_evidence_sha256": "59420a5521614135203b779a1b10a8af34bf9050858d82e7ac1714c83653c55f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:3": {
+      "en": "YHWH spoke to Moses, saying: Speak to the people of Israel, saying: In the month",
+      "notes": "The final word 'שב' is uncertain and not translated. The phrase 'YHWH spoke to Moses' is supported by repeated evidence, as is 'to the people of Israel'.",
+      "line_id": 50490,
+      "source_hash": "07b351df1c7f15b31b18fb6332f0d1daadab0b775fbbe79a7621fc9c7596890a",
+      "source_evidence_sha256": "c4491a74e14be06a363305adc691344cb16e7adc9d3965c892db6e9e60ab9a41",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:4": {
+      "en": "In the seventh, one of the month will be a sabbatical feast of remembrance, a shouting, a convocation of holiness",
+      "notes": "The phrase 'seventh on one' is a dominant pattern for positions 1-3. 'Month it will be for' is a dominant pattern for positions 5-7, but 'to' is omitted as it is not reflected in the transcription. 'A convocation of holiness' is a dominant pattern for positions 11-12. The final two characters are uncertain and omitted from the translation.",
+      "line_id": 50491,
+      "source_hash": "0f0130662c11c88b1b665e8de9ac5124120c266197d92bba6c244087c75b772d",
+      "source_evidence_sha256": "1287bdcf0b1c4725b96df9448ee66c5ede5acf44b90954f44ce9aa536a8254c3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:5": {
+      "en": "For the work of servitude not you will do and you will present a fire offering to Yahweh",
+      "notes": "The phrase 'of servitude not you will do' is a high-confidence reconstruction based on repeated phrase evidence. The phrase 'you will present a fire offering to Yahweh' is supported by dominant contextual rendering. The word 'קרב' is uncertain and translated as 'present' based on lexical gloss and contextual evidence.",
+      "line_id": 50492,
+      "source_hash": "84aff517657ffe1af00e41528334eda9d996840d05405fbccec669e57e3b419c",
+      "source_evidence_sha256": "ede03dafdc35c9664cdfaff3fb6e0d49a261882fb98d71c11b626e954643c25a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:6": {
+      "en": "And he spoke to Yahweh, to Moses, saying: Only on the tenth of this, the seventh month, the day",
+      "notes": "The transcription contains two uncertain characters, marked with '?' and '#'. The phrase evidence suggests a high-confidence rendering for 'Yahweh to Moses' and 'the seventh month'. The translation retains the uncertain 'this' and 'the day' due to low pattern support for alternative renderings. The final clause is incomplete, with the last word 'יומ' translated as 'the day' based on the provided gloss.",
+      "line_id": 50493,
+      "source_hash": "3d268d55a59f4056efc6ca882adb70aa54bf4249a4b8df4eb25abea210551d8e",
+      "source_evidence_sha256": "dc1eac1b618d15143371b049062cc5304ba61475fd1966af3926f994ca9c3fdb",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:7": {
+      "en": "The atonements, it is a convocation of holiness it will be, and you have afflicted selves, and",
+      "notes": "Uncertain transcription and reconstruction in 'כ#פרימ', 'הו?א', 'ל׳כ#מ#', and ']נ?פשתי׳כמ'. The final word 'הקרב' is unknown and omitted from the translation. Phrase evidence strongly supports 'a convocation of holiness it will be' and 'you will afflict selves'.",
+      "line_id": 50494,
+      "source_hash": "83220014099ab775613d083561a1f0559432d2b2efe9486f0d3708ae74635e25",
+      "source_evidence_sha256": "75a7e9129a2af4bf733c4b0b019af2eee06cb2c8cd56589dad3034275feda8b6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:8": {
+      "en": "You will present a fire offering to Yahweh. And any work not you will do in the substance of this day that",
+      "notes": "The translation follows high-confidence phrase evidence for key spans, including 'you will present a fire offering to Yahweh' (positions 1-4), 'any work not' (positions 7-9), and 'the substance of the day' (positions 12-14). The final phrase 'that' reflects the particle 'כי' at position 17, though its exact function is uncertain. Untranslated fragments include a damaged verb at position 1 and uncertain particles. The translation preserves recoverable syntax and semantics without adding unlicensed subjects or connectors.",
+      "line_id": 50495,
+      "source_hash": "3f15d82b40ee5ce0432b73a43cb4e30c40862f6535ba0eba60bc95062af0ffda",
+      "source_evidence_sha256": "74c0dec9c9216a580770b80d749f1fc39f9d5a90bbaaa37942dca8d510ae4a8e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 2:9": {
+      "en": "It is the atonement to make atonement on the face before Yahweh God that every person",
+      "notes": "Uncertain reconstruction of 'he' (position 3), 'face' (position 8), and 'which' (position 16). The phrase 'Yahweh God' is a high-confidence contextual rendering of positions 9-10. The translation omits an untranslatable source character at the end of position 10 and an unknown punctuation mark at positions 11 and 17.",
+      "line_id": 50496,
+      "source_hash": "d8e3b7faee801e1f2329150ccb75ec799bec8762f836a8f49c2a7d22dfa390b9",
+      "source_evidence_sha256": "c3b8e7a95bd695672f89b796cfdcd9966cc189278872d5593f3b769ea197c20c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:1": {
+      "en": "The sons of Israel, a covenant of perpetuity, and it will belong to Aaron and his sons and all",
+      "notes": "The phrase 'a covenant of perpetuity' is supported by repeated phrase evidence. The verb 'eat' is omitted due to lack of clear context. Uncertainty in the transcription is noted for the verb 'be'.",
+      "line_id": 50497,
+      "source_hash": "158f6bcd47eb3120c8b07176a0766be88a9672ae868577e01a519abd50878096",
+      "source_evidence_sha256": "090cad4e633a4dfb98205732499e997d5f6fc156f6d943f691e0803f74b8a79e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:2": {
+      "en": "in a place holy that holiness of holy things it to from fire offerings",
+      "notes": "Uncertain elements include the suffix '׳הו?' (position 1), the word 'מ#קומ' (position 3), the plural form 'קדשי?מ#' (position 7), and the pronoun 'ה#ו?א' (position 8). The final word 'יהו' (position 12) is of unknown meaning. The translation follows the highest-supported repeated phrase evidence where possible, retaining context-free glosses for ambiguous terms.",
+      "line_id": 50498,
+      "source_hash": "1e6fc83e04c954339da728481b02bc36089042ca48ca4c34b9ca2a75500d128c",
+      "source_evidence_sha256": "40b34afaf00c519f7dc7284e1fee8ec64aa4e57a3ccd4b85f41ac76735c454e0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:3": {
+      "en": "YHWH's portion of eternity and",
+      "notes": "The phrase 'YHWH's portion of eternity' is supported by repeated phrase evidence. The final 'and' is a conjunction with no following clause, indicating an incomplete thought.",
+      "line_id": 50499,
+      "source_hash": "29c234879e1555a2ce545267a433efe1e7a7f9a8a42433122f1dc0fc23400054",
+      "source_evidence_sha256": "fb35814f1dd2ff2451102bbc247f2a762817ff370057e946db32e0ef7d6f63f2",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:4": {
+      "en": "The son of a woman, an Israelite, and he, the son of an Egyptian man, in the midst of the sons",
+      "notes": "Uncertain conjunction after 'Israelite'; final word is a damaged form with no trusted gloss.",
+      "line_id": 50500,
+      "source_hash": "2993a92c0a71d67dc83b63734563ee8cfa750f1a3ed9ed76e71bd284fabf4010",
+      "source_evidence_sha256": "06fd53973a72fc37beaad4901f34a9c7db9d393260a8624cc71442f20bd57b5e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:5": {
+      "en": "Israel and they decayed in the camp of the Israelite and the Israelite man and bore",
+      "notes": "The phrase 'of the camp of the descendants' is a repeated pattern but not directly supported by the visible transcription. The final verb 'bore' is uncertain due to the unknown lemma and morphology of the following word.",
+      "line_id": 50501,
+      "source_hash": "0d03f3910d4578f6d0a1a4b415a55458dd8f166aa2b56be20b684a42bd0b0573",
+      "source_evidence_sha256": "83f3ccc6b3ed03fcfcaa840412cb7b170a9b12556d98e9504b792f749a9fa5b2",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:6": {
+      "en": "The Israelite woman and the name and he cursed and they brought him",
+      "notes": "The translation follows the visible transcription and morphology. The phrase 'the son of the woman' is not supported by the visible text, so it is omitted. The verb 'be slight' is translated as 'cursed' based on the visible morphology. The object marker 'את' is translated as 'him' based on the suffix. The final 'א' is omitted as it cannot be translated independently.",
+      "line_id": 50502,
+      "source_hash": "b921549950925d61c246c501f0081403a9048d916a8213ed8e0fe4123edc5b07",
+      "source_evidence_sha256": "f3cca34df704a086e8b4af210912533b462b4e2d93874529629c14170a36dd37",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:7": {
+      "en": "To Moses and the name his mother Shelomith daughter of Dibri of the tribe of Dan and they settled",
+      "notes": "The phrase 'the name his mother' is a supported contextual rendering of positions 4-5. 'Of the tribe of Dan' is a supported contextual rendering of positions 9-11. The final 'א' in the transcription is omitted as it cannot be translated independently.",
+      "line_id": 50503,
+      "source_hash": "1151803cd0d1d268e0ebf18f86201b2541fc5de84b4056b2411595179bdc7ba4",
+      "source_evidence_sha256": "e578324396b40699eff4d963b38d90e567e2ce95d8b374139d73ff3bd6175315",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:8": {
+      "en": "The object marker in the guard to explain upon the mouth of Yahweh and",
+      "notes": "Uncertain transcription at position 8; phrase evidence strongly supports 'on the mouth of Yahweh' but the translation retains all recoverable elements conservatively.",
+      "line_id": 50504,
+      "source_hash": "6eddad56eafa54baecc2877b1b96546395c0430465b061b6f9e70783e19dc9a2",
+      "source_evidence_sha256": "a48584ff95486a13c60589479cf3a453e4a4d830d0e76d78c88b57d9caca6083",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 3:9": {
+      "en": "Yahweh spoke to Moses, saying: Take out the one who curses, outside.",
+      "notes": "Uncertainty in the transcription and glosses for positions 1, 6, 9, and 12. The phrase 'Take out the one who curses, outside' is a conservative rendering of the visible morphology, with 'the one who curses' reflecting the participle form of 'klal' and 'outside' as the location indicated by 'min + chuts'.",
+      "line_id": 50505,
+      "source_hash": "18770fa9846d922ce1b66330c05d12857ffe41ce687ee3b10188ef08a0373480",
+      "source_evidence_sha256": "3b2dc188e20b5aaa9f7c130c43c80f2ae619129353ef79dbe9a53f926cc990d0",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:1": {
+      "en": "It was his sale in the hand of the one who bought until the year of the jubilee and he went out in the jubilee and he will return to possession",
+      "notes": "The translation incorporates high-confidence phrase evidence for 'the year of the jubilee' and 'he will return to possession.' The verb 'create' in 'the one who bought' is uncertain due to damage and low phrase support. The final colon-like mark is omitted as it has no recoverable meaning.",
+      "line_id": 50506,
+      "source_hash": "6b75e1cfc08cdb2a9fd83daa70c8db9635c88d5141b1a2bce38d07b26200066a",
+      "source_evidence_sha256": "b93841277428b4b227f523b23058afd10cd466525fbf77015bc2d6d2a79dc404",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:2": {
+      "en": "And a man that sells a house of seat in a walled town, it will be of redemption until the completion of the year of its sale days.",
+      "notes": "The phrase 'it will be of redemption' is a high-confidence repeated phrase evidence for positions 10-11. The phrase 'the years its sale' is a repeated phrase evidence for positions 14-15, but it is not fully supported by the visible morphology, so 'completion of the year' is used instead. The final 'days' is a direct translation of the plural 'days' at position 16, but its connection to the preceding material is uncertain.",
+      "line_id": 50507,
+      "source_hash": "ed887d38d7713e50afb9922665af8ce13c44c7ad2c3640c53bf5a9a95311486c",
+      "source_evidence_sha256": "fd0ecf5b8b1e99544fb2cc58beae0163b217055526d06d2c0a4be1541932d126",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:3": {
+      "en": "It will be of redemption and if not redeemed until the filling to a year unblemished and arose the house that in city to",
+      "notes": "The translation follows visible morphology and phrase evidence where available. Uncertainty arises from ambiguous particles and an unknown final character, omitted here.",
+      "line_id": 50508,
+      "source_hash": "e4ccbd0861511fec647a1acc325b8e0591073d11d9083e9152a6a6d6c33c9311",
+      "source_evidence_sha256": "dab458fe744a5e73e7dd198771132bdbf8b75c06b114d059963ce2b7e492ee00",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:4": {
+      "en": "And what is the wall to buy his generations, he will not go out in a ram. And the houses of the courts which are not to them.",
+      "notes": "The translation of 'צמיתות' is uncertain due to lack of context. The phrase 'קנה את׳ו' is translated based on repeated phrase evidence as 'buy his'. The term 'דרתי׳ו' is translated as 'generations' based on the provided gloss. The word 'יובל' is translated as 'ram' based on the provided gloss, though it may have other meanings in different contexts. The final part of the sentence is fragmented and its meaning is uncertain, particularly the phrase 'אינ ל׳ה'.",
+      "line_id": 50509,
+      "source_hash": "0487d76c665c510d77c533eb9c1ee4288adb3faa9d6218043e21180d9e6a7dc6",
+      "source_evidence_sha256": "a46376b13be68b8be66585c31bdf82c07298b8ce3015e816551fee9784d87414",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:5": {
+      "en": "A wall surrounding the open field of the earth, they will account a right of redemption it will belong to the ram going out and the cities of the Levites",
+      "notes": "The translation follows the visible transcription and morphology. The phrase 'a right of redemption it will belong to' is supported by repeated phrase evidence. The phrase 'the cities of the Levites' is partially supported by repeated phrase evidence, with 'Levi' used instead of 'Levites' in the transcription.",
+      "line_id": 50510,
+      "source_hash": "fd3d405d8c9a5fa43815c1ea5a6ecb70c0d77dd708117463e1b4178ab8e9255b",
+      "source_evidence_sha256": "87b01853deee5981f7e1c9a8c9b94604cc57300622ad6cdd0ca017375baca161",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:6": {
+      "en": "Houses of the towns their possession of redemption of perpetuity it will belong to the Levites and who redeems from the Levites and he goes out from what is sold",
+      "notes": "The translation follows the highest-supported repeated phrase evidence for 'of the towns their possession' and 'of perpetuity it will belong to the Levites'. The verb 'redeem' is chosen over 'pollute' for 'yig'al' based on contextual sense. The final phrase 'and he goes out from what is sold' is a conservative rendering of the visible tokens, though the exact relationship remains uncertain.",
+      "line_id": 50511,
+      "source_hash": "8ec6f8f84c23aa9e72cfd67d19827c9e6b8114b98e5e8f29ac701107064f7b82",
+      "source_evidence_sha256": "9b2cc74977535482c022cdad1380a6656549f087bd87c66d0eba5bf95f02aca4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:7": {
+      "en": "The land property in the ram that the towns of the Levites, she is a land property in the midst of the people of Israel. And the open field of the pasture",
+      "notes": "Uncertain rendering of damaged or ambiguous terms: 'ram' (position 4), 'she' (position 10), 'pasture' (position 19). Omitted untranslatable characters: '׃' (position 16), 'ערי' (position 20).",
+      "line_id": 50512,
+      "source_hash": "c73e44e77e966ed437f62cf444178b32e2e152af9394e274b465abced284215d",
+      "source_evidence_sha256": "d1ce2813ae29acb7f43e4a55ae0f0619a0e019fe2e39b572530b6df665eeee66",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:8": {
+      "en": "The town will not be sold, for it is a possession of perpetuity. And he will become impoverished, brother, and totter, and with the hand of the people",
+      "notes": "Position 19 (החז) is omitted as no defensible translation is available.",
+      "line_id": 50513,
+      "source_hash": "5ac5070ca4d655eac471ac37ff73cf8800a44c72407996f1c7ad906e69a33ad2",
+      "source_evidence_sha256": "4bffa0469604d699df83bbcee29487885fd2cd3ef6df02a69c30fc46ba7dfcc5",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 4:9": {
+      "en": "Be strong in the sojourner and resident and live with. Not take from the interest and excess and fear from your God and live with your brother with.",
+      "notes": "Uncertain elements include the damaged suffix in 'with' (position 8) and the verb 'fear' (position 18). The phrase 'you will fear from God' is supported by repeated evidence. No recoverable text for the unknown punctuation marks at positions 9 and 25.",
+      "line_id": 50514,
+      "source_hash": "e0acafe07ac9d9f343991c8471fbc91ed1d3e39bb45762e0958edd75bed70237",
+      "source_evidence_sha256": "0ed871938d3c82256037327943aea060c8462e5896b2f55d9e7a41e226d08364",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:1": {
+      "en": "There is no pursuit of these you will not listen to and I will repeat to remove seven",
+      "notes": "Uncertain elements include the negation particle (position 1), the conditional particle (position 6), and the final numeral (position 17). The translation follows high-confidence phrase evidence for 'not you will listen to' and 'I will repeat to remove (et) seven', with 'et' omitted as unsupported in English. The object marker 'et' is not translated independently but is part of the repeated phrase evidence.",
+      "line_id": 50515,
+      "source_hash": "71e728345ced55660fa473786ea6a97630eaa97d621bf259a6cc3761470faec8",
+      "source_evidence_sha256": "4069228755e1e69ff437450ef935b1b92facc58bff6e54cc9ff5e9f628f19155",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:2": {
+      "en": "Upon my sins and I broke the pride its strength and I gave the heavens as iron and the earth",
+      "notes": "The phrase 'the pride its strength' is supported by repeated phrase evidence. The translation conservatively follows the visible morphology and lexical glosses, preserving the first-person singular agency and semantic relationships without adding unlicensed connectors or participants.",
+      "line_id": 50516,
+      "source_hash": "775ded5e80300cc7fc241a74a521c1653d960014a15afdeb1b1c5431f29ac35b",
+      "source_evidence_sha256": "3cf0d00814178819594f3bcc8ad4f3f814b75bb9b3f5d872a5bc8243f33c40f3",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:3": {
+      "en": "Like bronze and be complete to emptiness strength and not he gave land produce and tree the earth not",
+      "notes": "The translation follows the visible transcription and morphology. The phrase 'he gave land' is supported by repeated phrase evidence. The lexical glosses are used as aids, and the translation preserves the grammatical person, number, and semantic relationships. No uncertainty or lacunae are present in the translation, but the text is fragmented and does not form a complete sentence.",
+      "line_id": 50517,
+      "source_hash": "9f716f474eef27c25aed1fa14bf050033a3f9c25cb95402a00833652744ec992",
+      "source_evidence_sha256": "018b34764e581d8f1fc62c2af30e5925cb29237285c229953228b6a8901977c5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:4": {
+      "en": "It will give fruit and if you go with opposition and do not want to listen to and I added upon",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence informing the rendering of 'it will give fruit' and 'to listen to'. The remaining phrases are translated based on context-free lexical glosses. Uncertainty arises from the damaged state of some words and the lack of clear contextual constraints for certain phrases.",
+      "line_id": 50518,
+      "source_hash": "3ce2cf2b5d1d8f1d11b290f21c85dfacca4cf8368539e367e6a82a89f42a56ce",
+      "source_evidence_sha256": "493d5153e3939da2c9d350f2b9c75a27e1d6f53c9dd54210ec50cc9673456f8a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:5": {
+      "en": "As the blow of seven sins, I sent in the animal of the field and she was bereaved of children and",
+      "notes": "The final word is unattested and untranslatable. The phrase 'the animal of the field' is supported by repeated evidence.",
+      "line_id": 50519,
+      "source_hash": "402b35e80756965de1decc896de9a98888aef269ed0e0513b6f7350f1d100de0",
+      "source_evidence_sha256": "041105d024bbd1a4bd3c363f13ede8e7d56a16c04c7d6cc4b41a33d593cf1161",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:6": {
+      "en": "She cut off the cattle and it will diminish it. And they will be desolate roads. And if in these, not [no recoverable text].",
+      "notes": "The final word 'תוסר' is uncertain and translated as '[no recoverable text]' due to lack of clear meaning. The phrase 'it will diminish it' is supported by repeated phrase evidence. The phrase 'they will be desolate roads' is also supported by repeated phrase evidence.",
+      "line_id": 50520,
+      "source_hash": "315d1fe870fd674c41a87a06a1fc6361358c7ea94c60adba2410cab06f0180f5",
+      "source_evidence_sha256": "4fe8f9d95b56e9d0e9e01d85f5dcd0c44308e9d4d52eacbe8c234ad88052baf2",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:7": {
+      "en": "You shall turn aside to opposition and you walked with opposition and I walked with heat of opposition and I struck down even",
+      "notes": "The translation follows the visible morphology and lexical glosses, with phrase evidence influencing the rendering of 'turn aside' and 'go with'. The particle 'even' is retained at the end as per the source, though its connection is unclear.",
+      "line_id": 50521,
+      "source_hash": "e9f15ee28333af941550df7d12440d4068fb69d95014f75a40b6aadf3f71a074",
+      "source_evidence_sha256": "d6b51615dd5b5be7e9c700170680b2c180a2db7e680718fd623efd28150cd621",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:8": {
+      "en": "I sevenfold on sins and it will come on sword of vengeance covenant",
+      "notes": "Uncertain elements include the damaged pronoun 'I' and the final word 'covenant' which may be incomplete. The phrase 'sevenfold on sins' and 'on sword' are supported by repeated evidence. The verb 'avenge' is uncertain due to damage but retained as it is the best available gloss.",
+      "line_id": 50522,
+      "source_hash": "8ed4cf80eddb349d1991c2ea6427bf079e046254d4093f2d693fe1fccf5bccca",
+      "source_evidence_sha256": "893f64879e67ece708fae82476af3ed3dfe9e9656535628c37d556866c4bf667",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 5:9": {
+      "en": "You gathered to the towns and I sent a pestilence in your midst and it was given in the hand of an enemy in breaking the staff",
+      "notes": "Uncertain elements include the transcription and gloss of positions 1, 5, and 14. Phrase evidence informed the translation of positions 5-8, 10-13, and 16-18. Position 14 is an untranslatable paragraph break marker.",
+      "line_id": 50523,
+      "source_hash": "025f508219f0739e8f77351d516490535d2f86dcf867fae4aab470efebbd2ccd",
+      "source_evidence_sha256": "0db8968de6402bee9322c91f7e30ab70b08a3a04a1bf6b7f25e7c99181c814ff",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:1": {
+      "en": "YHWH and he stood the cattle before the face of the priest And he arranged the priest between good",
+      "notes": "Uncertain reconstruction in 'he stood' and 'face'. High-confidence phrase evidence supports 'the priest (et)' and 'priest (et)'. Uncertain reconstruction in 'he arranged' and 'priest'. High-confidence phrase evidence supports 'he will arrange the priest'. Uncertain reconstruction in 'good'.",
+      "line_id": 50524,
+      "source_hash": "cb2454e1c8e349aa36dcdc9a48fadaf8b36cb416b02181ede103ba33c4067307",
+      "source_evidence_sha256": "ca3d99d9eb1519aa74c297c109565f09fe6ba0d65ddfd731f9de628edf58790a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:2": {
+      "en": "Evil as the arrangement the priest thus will be and if indeed he will redeem and he added his fifth upon the arrangement and",
+      "notes": "The translation reflects all recoverable words in order, preserving uncertainty and damage without additions. Phrase evidence informed 'if indeed he will redeem' but did not overwrite visible variants. Untranslated source characters and punctuation are omitted with uncertainty noted here.",
+      "line_id": 50525,
+      "source_hash": "ac5da949dcd6352c8481ecf1f80bc06bee93bb17619c15aa2c23c0142ddf9f59",
+      "source_evidence_sha256": "0bd23100fa03917c69a3e459db7289adbaf0138f8e946aa35be817c3710c2436",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:3": {
+      "en": "A man that he consecrates the house of the holy place to Yahweh and he will arrange the priest between good and between evil",
+      "notes": "The phrase 'the house of the holy place' is a high-confidence rendering of positions 5-6. 'He will arrange the priest' is a repeated pattern for positions 10-12. No uncertainty or reconstruction is present in the source.",
+      "line_id": 50526,
+      "source_hash": "57d54dacb2464da4242aaf1fcfecc3dab984f9367dd521540087174c6b2fa3ad",
+      "source_evidence_sha256": "be56fc45008490e4167575243b1130607fcc1afed54376ecbf7ee9892f858a33",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:4": {
+      "en": "As he arranges the priest, so he stands. And if the one who consecrates redeems his house, and he adds",
+      "notes": "The translation follows the visible transcription and morphology. The phrase evidence and lexical glosses are used to disambiguate the meaning of the words. The translation is conservative and does not add any missing subjects or smooth away repetition. Uncertainty is noted in the translation where necessary.",
+      "line_id": 50527,
+      "source_hash": "bfb3eed3d5f0fcc2a1718854e7e20a9f32be42ce9fa127a1c154d225799292a0",
+      "source_evidence_sha256": "29ae3b14516de92e5b4e13f8c92f445523f41246d824a5f86107e95423eae7cc",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:5": {
+      "en": "The fifth silver, your valuation, and it was to him. And if from the field his possession, he will set apart as holy a man to",
+      "notes": "The translation follows the highest-supported repeated phrase evidence for 'of the silver your valuation' and 'the field his possession'. The phrase 'he will set apart as holy anyone' is used for 'he will set apart as holy a man' due to the highest-supported repeated phrase evidence. The remaining words are translated based on their context-free lexical glosses.",
+      "line_id": 50528,
+      "source_hash": "28b532562dd1ad98ae22960d708211376e333f2396df0c5dc36810cf9edd5a21",
+      "source_evidence_sha256": "6df58d47ce23879eb5d79c51da8c101dcbbe95ae4cf67dfe437eb9f0cbfc5e56",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:6": {
+      "en": "YHWH and it will be valuation to the mouth its offspring seed seed of a homer of barley in fifty shekels silver if from",
+      "notes": "The translation follows the visible transcription and morphology. Phrase evidence is applied where available, particularly for 'it will be valuation', 'seed of a homer', and 'shekels silver'. The sequence 'seed seed' reflects repeated phrase evidence. Uncertain elements include the gloss for 'חמשימ' (fifty) and the final 'אמ' (if) with 'מ' (from), which are translated conservatively. No recoverable text is omitted, and all visible lexical items are accounted for.",
+      "line_id": 50529,
+      "source_hash": "b2823179b6d7f932b8e634ef6536d58bd53c83970a0d2063d35c5ec88a5101e6",
+      "source_evidence_sha256": "6ad6faa4166a995226d98e95a4b3d22ceb84ae3d819c56b4470346166f84a7a7",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:7": {
+      "en": "The year of the jubilee he will set apart as holy field, as its arrangement stands. And if after the jubilee he will set apart as holy",
+      "notes": "The translation follows high-confidence phrase evidence for 'the year of the jubilee' (positions 1-3) and 'he will set apart as holy field' (positions 4-5). The lexical gloss 'ram' for 'יובל' is ignored in favor of contextual evidence. The damaged word at position 9 and the uncertain word at position 16 are omitted, with their uncertainty noted here. The translation preserves the grammatical structure and semantic relationships of the recoverable text.",
+      "line_id": 50530,
+      "source_hash": "fdfd4c473d9440474e84e3fc1beca5530b8e74fb80e4937f45e111ba8398454a",
+      "source_evidence_sha256": "60134a089af541953aede6b4df4d614604c9b451405d20bbe97956ab224c8ca7",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:8": {
+      "en": "And it will be reckoned to the priest the silver on the mouth of the years that remain until the year of the jubilee",
+      "notes": "The phrase 'the year of the jubilee' is supported by repeated phrase evidence. The phrase 'it will be reckoned to the' is supported by repeated phrase evidence. The phrase 'silver on the mouth' is partially supported by repeated phrase evidence. The phrase 'to the priests' is partially supported by repeated phrase evidence. The word 'נגר' is untranslated due to uncertainty.",
+      "line_id": 50531,
+      "source_hash": "e90bd7539ee6f26eeab4c649b018f2067c18f11e9fe1128e3a3292c75eb7b642",
+      "source_evidence_sha256": "00b57d2e2654c5fe11a259a4c6ba50cad92cd63c0f2ecea235c100b360ee76c8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 6:9": {
+      "en": "From the arrangement and if indeed he will redeem the field of the holy place and he will add the fifth silver",
+      "notes": "Uncertain reconstruction of 'מקדיש' as 'holy place' based on repeated phrase evidence. Ambiguous sense of 'גאל' as 'redeem' or 'pollute' resolved by repeated phrase evidence. Uncertain transcription of 'גא#ל' and 'יגאל׳{{ כ## }}' noted. Uncertain transcription of 'א#ת' noted.",
+      "line_id": 50532,
+      "source_hash": "1c6f1f466fb56277d0f2fa9b6f57422e970d81071de15e428ef5739fbe5ace5c",
+      "source_evidence_sha256": "e69d1be14694a9600ee3299c0b4df9574bb5bd09aaed6fc99630c34daf429cb6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fA:1": {
+      "en": "and he supported his hand upon the head of the male goat and slaughtered it",
+      "notes": "The transcription contains a damaged and reconstructed verb 'סמך' (support) and an uncertain object marker 'את׳ו'. The phrase 'the head of the male goat' is supported by repeated evidence, but the exact relationship between 'hand' and 'head' is uncertain. The translation follows the highest-supported repeated phrase evidence and context-free lexical glosses.",
+      "line_id": 50387,
+      "source_hash": "e1f91751d098520424e9f28fb7b5b7001731ce6bc9fd7c3ab332f90c212697b8",
+      "source_evidence_sha256": "7af39f346d596afbc52caf5d1fbab1bab332eba7a0ea13eacd607e094c9b4412",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fA:2": {
+      "en": "In the place where he slaughters the burnt offering before the face of YHWH, it is a sin offering. And the priest shall take some of the blood.",
+      "notes": "Uncertainty in the transcription is noted at position 9, where the form is partially damaged. The phrase 'before the face of YHWH' is supported by repeated phrase evidence, though the specific rendering 'before the face of' has moderate support. The sequence 'the priest shall take some of the blood' is highly supported by repeated phrase evidence, but the exact phrasing is a paraphrase based on the evidence.",
+      "line_id": 50388,
+      "source_hash": "52134cefd78a8676acced7985d66b04ff71846feaa9bedf85c13988aeab6952e",
+      "source_evidence_sha256": "c5913a8fc8eedbe7481f5e63f9255e63d38738e958d86806529d25cbcdac3981",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fA:3": {
+      "en": "The sin offering on the finger and he gave on the horns of the altar and slaughtered the burnt offering and he poured to the base of the altar of the burnt offering",
+      "notes": "Positions 16 and 22 are uncertain. Positions 1 and 24 are reconstructed.",
+      "line_id": 50389,
+      "source_hash": "d08b3e9b2aae151326fdec1dab26f457506439ab43aa743d0c73c98606118bea",
+      "source_evidence_sha256": "9202749c3b8765e83e586db49ad36768a9b689765cfaac81e5302f01f58931d3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fA:4": {
+      "en": "All the fat he will make smoke on the altar of YHWH and make atonement upon the priest",
+      "notes": "The transcription contains untranslatable characters (ε, ]) and a reconstructed word (כל). The phrase evidence suggests 'all fat' for positions 1-2, 'he will make [it] smoke to the' for positions 3-5, 'make atonement on' for positions 10-11, and 'on the priests' for positions 11-13. However, the translation follows the visible morphology and lexical glosses where possible, with adjustments for phrase evidence and semantic constraints.",
+      "line_id": 50390,
+      "source_hash": "7bd3c46a073105d1e0bff56d13ae461fc3e01a2cf0d387600fd63240ef7f4667",
+      "source_evidence_sha256": "0ed1cd97e8866afac058a8a5c6bf3ccf198bc03cfe5c4f4c0cfb5a5dc9f8a616",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fB:1": {
+      "en": "And to Elizaphan the sons of Uzziel, the beloved one of Aaron, and he said to them, 'Draw near, lift my brothers from there.'",
+      "notes": "The phrase 'the sons of Uzziel' is supported by repeated evidence. 'Draw near' and 'lift' are imperative verbs addressed to a plural male audience. The object 'my brothers' is explicitly plural and possessive, indicating the speaker's relationship. The prepositional phrase 'from there' is implied by the object marker 'את' and the particle 'מ', but the exact location is uncertain due to damage.",
+      "line_id": 50391,
+      "source_hash": "033c3410360f8e353fba47d047b413e2efcef91751c12ebecb7fd90128fa160e",
+      "source_evidence_sha256": "5a9a56d2b42fb7b69b10ae83aeaa6a9b34bc5f5f151da7bfc9354585bd123358",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fB:2": {
+      "en": "the front of the holy place to outside the camp and they approached and they lifted in tunics to outside the camp",
+      "notes": "Uncertain reconstruction and damage in the source text. The phrase 'the front of the holy place' is supported by repeated evidence. The verbs 'approached' and 'lifted' are reconstructed with uncertainty. The prepositions and particles are translated conservatively, preserving the source order.",
+      "line_id": 50392,
+      "source_hash": "cfd7a40966027e4652b8e9d049038f987b3a8509fc39d1a51dfd5e84ad55ae0c",
+      "source_evidence_sha256": "b5d2b4045d1fe9d8a10702446ff1fcc8244f8a82167a97d2e6e69ed68f73a00b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fB:3": {
+      "en": "As Moses spoke, and he said to Aaron and to Eleazar and to Ithamar the sons of the leaders",
+      "notes": "The translation includes reconstructed text for positions 1, 16, and 17. The phrase 'the sons of the leaders' is a reconstruction based on the provided data, with uncertainty around the exact meaning of 'ראשי׳כמ ]'.",
+      "line_id": 50393,
+      "source_hash": "d5ed1d7a9a2af0d8cc816810a39131de4282b185723392b42390290de24401b2",
+      "source_evidence_sha256": "22672451d3d659d3d83f4bf36810e1f7e7fcc30b614aadb26dcfe15476e4ca26",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fB:4": {
+      "en": "Do not let loose your garments, and do not rent them, and do not die, and upon all the congregation he will be angry, and my brothers",
+      "notes": "The translation includes reconstructed and uncertain elements, particularly in the final phrase 'and my brothers,' which is incomplete due to damage in the source text.",
+      "line_id": 50394,
+      "source_hash": "a3324083656951e0f41176695fed63f4c1b39adb255ce1b9bbc13e48166b9bec",
+      "source_evidence_sha256": "4e24d5f0487d04ae2c04c8a6eb8139aa245c71b8a51e84d32fd3c42d8b43d47c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fB:5": {
+      "en": "All the house of Israel shall weep over the burning that YHWH burned. And the entrance of the tent of meeting not.",
+      "notes": "The phrase 'of the tent of meeting not' is a high-confidence reconstruction based on repeated phrase evidence.",
+      "line_id": 50395,
+      "source_hash": "68a6f66767acf34b23517b4d4e64c042b59e092110c1e0d3d02dd077886201d4",
+      "source_evidence_sha256": "b8dff7bba34b5c9d96851c1762435d7f3111a59f9daeea81da431cf7d0f66e12",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:1": {
+      "en": "and [the whole] walking on [the bellies] in every the animal the walking on",
+      "notes": "Uncertain reconstruction of 'whole' and 'bellies'. No recoverable text for the first character. Phrase evidence suggests 'any [one which] walks on' and 'every (the) animal' but the translation retains all recoverable words in order.",
+      "line_id": 50396,
+      "source_hash": "34cc2cd57d0412e27e307131eae9d09c3aadf1f708fc750cd9c1f1a1af8bd2b9",
+      "source_evidence_sha256": "ca80a4f78fbaea82b498e792a80d391dd5d5f01727da20a5cd31171d47b218e7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:2": {
+      "en": "Four unclean they to all the one touching in a corpse will be unclean until the evening and the one lifting",
+      "notes": "Reconstructed text includes '[ ארבע' and 'יט#[ מא'. Uncertainty in 'יט#[ מא' due to damage. Phrase evidence supports 'unclean they to' and 'every (the) [one who] touches'. Translation conservatively follows recoverable text without adding unlicensed elements.",
+      "line_id": 50397,
+      "source_hash": "4c68e65c385f9f2ec608cdbb1de316c23ec83680a4471598fa1a82a2f60c8cd4",
+      "source_evidence_sha256": "ca2e8801aeff58da2ddcdfb2d6b4e93124bbd6fe74e5456e2b9b224d866f2a10",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:3": {
+      "en": "He will wash his garments because of the corpse, and he will be unclean until evening. They are unclean to this.",
+      "notes": "The phrase 'because of the corpse' is inferred from the context, and the phrase 'they are unclean to this' is a reconstruction based on repeated phrase evidence.",
+      "line_id": 50398,
+      "source_hash": "8656458c4123b58b926d41244a9a198a57e55849eafbc05b1f297c9ced5f9247",
+      "source_evidence_sha256": "3645b2b96a56f0f4fc1206516788bb7d2e034f3d9d56b153a3d44b1f894ebdb0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:4": {
+      "en": "The unclean in the swarming thing which swarms upon the earth the mole-rat and the jerboa and the lizard of its kind",
+      "notes": "The phrase 'thing [which] swarms' is supported by repeated evidence. The term 'lizard' is preferred over 'wagon' based on contextual relevance to animals. The suffix 'of its kind' is a conservative rendering of the suffixed form 'מינ׳הו'.",
+      "line_id": 50399,
+      "source_hash": "16d89841b8c554570ade2082979b7c2c12db9c0e9aaa669a70af080169de8c45",
+      "source_evidence_sha256": "25489562aac28abfe132ff6cde0fca8147462c09a89262e42461d925f3ac431d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:5": {
+      "en": "And the gecko, and the strength, and the gecko, and the reptile, and the owl, these the unclean to",
+      "notes": "Uncertainty in the reconstruction of 'לטא' and 'תנשמ[ ת'. The phrase 'these the unclean to' is based on repeated phrase evidence, but its exact meaning remains unclear.",
+      "line_id": 50400,
+      "source_hash": "e5b1a8b6fe7cbe10a46a30f97ee680a26f542b52609098b090f6b02cc4ca6667",
+      "source_evidence_sha256": "648222350d128a295b3547e460d1e81f8fbd40a90b576ac7352046e3e9debeab",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:6": {
+      "en": "In all the swarming creatures, all that touches in death shall be unclean until evening. And all which",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence guiding 'every (the) swarming thing' and 'every (the) [one who] touches'. The final clause is incomplete due to damage, indicated by 'which' without a clear referent.",
+      "line_id": 50401,
+      "source_hash": "d45acb546ee0df67e60e92c1e9ab9ba1486c6e26508cc48343d37cd86c303ba1",
+      "source_evidence_sha256": "10a89b5f25a0e64f9190d1c74681c5a97366f8638111c103383a45bb5f3a29ca",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:7": {
+      "en": "He falls upon death from every vessel of wood or garment or skin or sack",
+      "notes": "The phrase 'every vessel of wood' is supported by repeated phrase evidence. The translation conservatively retains all recoverable words, including repeated 'or' particles, without adding implied subjects or smoothing syntax.",
+      "line_id": 50402,
+      "source_hash": "364ee3bafdc2c1b988214aaafd74187eed12106146c4188d0e8149318d052947",
+      "source_evidence_sha256": "0389e2c42d3210bbacc940e4146a91c2a03401da414466af5e5b256d0121ee71",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fC:8": {
+      "en": "Every vessel which he makes, its work in the waters, and it comes, and is unclean until the evening, and is clean.",
+      "notes": "The translation follows the highest-supported repeated phrase evidence for 'every vessel which' (positions 1-3) and 'waters [were] coming' (positions 8-9). The phrase 'all that he did' (positions 2-4) is not used as it does not align with the visible morphology. The preposition 'in' (positions 6-7) is uncertain and translated based on lexical gloss. The final punctuation mark is omitted as it has no clear translation.",
+      "line_id": 50403,
+      "source_hash": "267ccfd8ad98e4f31d5150819aab582de01ac0818d71c77dca5869c5cc0ed514",
+      "source_evidence_sha256": "544fcf95d970afc21f2a5a3cf9fb082ad384da55aea9072841cd4ee58f727478",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:1": {
+      "en": "A serious skin disease it and he will see the priest and be unclean. And if a bright spot white on the skin his flesh and deep",
+      "notes": "The translation follows high-confidence phrase evidence for 'he will see the priest' and 'on the skin his flesh'. The final word 'deep' is uncertain due to the damaged state of the text, and its connection to the preceding content is unclear.",
+      "line_id": 50404,
+      "source_hash": "32f34d5f073ec8f4c2ce940e5805ad0a166fa312c205769ce5afe4ce76b90e55",
+      "source_evidence_sha256": "2921aff281e05489fa9d07859a9625b49319e4102f83d4d03d189793a05cb33a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:2": {
+      "en": "The sight from the skin and hair, it has not turned white and he will shut up the priest the stroke seven days and he saw him",
+      "notes": "Uncertain reconstruction of 'hair'; contextual rendering of 'it has turned white' and 'he will shut up the priest' used; 'seven days' is a high-confidence phrase; uncertainty in the relationship between 'stroke' and 'seven days'",
+      "line_id": 50405,
+      "source_hash": "985e46c5ff76c51dbbd6504f5034b4fd9d0d4eee5ee39212f3b42900ffe9614d",
+      "source_evidence_sha256": "b49203cd97016b18d492cf976d220673ed4ce1dd5eaf74e593535034a233423a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:3": {
+      "en": "The priest on the seventh day and behold the stroke stood in his eyes and it did not spread the stroke in the skin and he closed it",
+      "notes": "The phrase 'it did not spread the plague' is a high-confidence reconstruction based on repeated phrase evidence. The final word 'כה' is untranslatable due to damage; its meaning is uncertain.",
+      "line_id": 50406,
+      "source_hash": "c7e19ee3de40b2e4fd7a0403ebe589c0ac4b36829f90eebcbf0b347e3ad7c9f6",
+      "source_evidence_sha256": "b40ae556ef01525c576838ad91d2f07e599f5dc68d0c6481b5ad71148bde39ac",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:4": {
+      "en": "Priest seven days second and he saw the priest on the seventh day a second and behold it has become dull the plague",
+      "notes": "The translation follows high-confidence phrase evidence for 'priest seven days', 'seven days a second', 'he will see the priest', and 'it has become dull the plague'. The fragment's syntax is incomplete, and the translation preserves this without adding unlicensed subjects or objects. The final 'ל]' is omitted as it cannot be translated independently.",
+      "line_id": 50407,
+      "source_hash": "d535eafdb02b8bea9ee6ef99666d7609267c2d767a7ddc7452ac556d8c1006b4",
+      "source_evidence_sha256": "4ca1863443c068b245704513d30e18afd71f0c22a142bf6125dc8674ce0810dd",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:5": {
+      "en": "If it has spread the plague in the skin and he will declare pure the priest, the scab she will wash garments and be clean.",
+      "notes": "The translation follows high-confidence phrase evidence for positions 2-4, 8-10, and 14-15. Positions 11-12 use the context-free gloss due to low pattern support. Position 21 uses the context-free gloss for the infinitive. Position 22 is omitted as unrecoverable.",
+      "line_id": 50408,
+      "source_hash": "ce950bc1207faeb1b3c56388eb3aba571feee6aac735d721ccb326fc4f437040",
+      "source_evidence_sha256": "f077e66d9979b4b5004a98fef95f808ebbd3359b546ae23f62c4933f26984e5b",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:6": {
+      "en": "it will spread the skin rash in the skin after it is seen to the priest for his purification and he saw a second to the priest",
+      "notes": "The translation includes all recoverable words in order, preserving visible morphology and damage. Uncertainty arises from the damaged and reconstructed text, particularly the final 'רא ]' which is omitted from the translation due to insufficient evidence for independent translation. The phrase 'it will spread the skin rash' is supported by repeated phrase evidence, though its dominant pattern support is only 0.5.",
+      "line_id": 50409,
+      "source_hash": "f5e67e3f0e0db59cf74a54125963404be329aa79a8b020150f783df2cf22e9a9",
+      "source_evidence_sha256": "2fe4c2f0a747708779ae6504613078ff6b6e967956e1e93309a9e8ee533d82f5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:7": {
+      "en": "He will see the priest and behold the skin rash has spread in the skin and he will declare unclean the priest of a serious skin disease it",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence guiding the rendering of repeated patterns. The final clause reflects the surviving lexical items without adding unlicensed connectors or subjects.",
+      "line_id": 50410,
+      "source_hash": "e40f444d64f9281fa427d849c329e9b555867786f766690c599ff01f31891962",
+      "source_evidence_sha256": "984b545a7d0e4f22655d40c337675b59873810212a35bc99ff2e62c9e2f0ef53",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fD:8": {
+      "en": "A stroke of skin disease, that it be in a man and brought to the priest.",
+      "notes": "The phrase '[is] a plague of a serious skin disease' is supported by repeated evidence for positions 1-2. The translation conservatively follows the visible morphology and lexical glosses, preserving the grammatical structure and semantic relationships.",
+      "line_id": 50411,
+      "source_hash": "68efd1bc2e556800999bffcfd1b83c84412fef4c97a1febcfceeaa0dc31c762f",
+      "source_evidence_sha256": "a21c5b17b1ee602103cf7d5b7266ce5eec444e23bf428d138dae5cd3712233ca",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fE:1": {
+      "en": "In the skin, his flesh, dim white spots, a skin disease, it has sprouted in pure skin, he. And a man",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'dim white spots' is a best guess based on the provided glosses. The verb 'sprout' is chosen based on the highest-supported repeated phrase evidence, though its meaning is uncertain. The final 'he' and 'a man' are directly translated from the visible text.",
+      "line_id": 50412,
+      "source_hash": "01543e3b45423d41443083b22122d2d360643c6debe299cc128596c891edc34b",
+      "source_evidence_sha256": "ca52464e4e8eabcf75d8e3f4d2f3029b0c1ef2cefc2967f79246a60c0e43ba4b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fE:2": {
+      "en": "For his bald head will be pulled off, he [is] pure he. And if from the corner of his face, it will become bare head, bald.",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence guiding contextual renderings. Uncertainty in the gloss of 'ט ]הור' is noted but does not affect the translation of the phrase 'he [is] pure he.' The final punctuation mark is omitted as it does not contribute to the translation.",
+      "line_id": 50413,
+      "source_hash": "86bf148e912d42035136aa6ff45be004f3eeaf7158651954ec23e99ba5aee152",
+      "source_evidence_sha256": "1d70db2f936cbc1a71b3dbbd6e28101900a5160b608a14d10a555c9795d9d2af",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fE:3": {
+      "en": "He is pure, he. And that it be in his bald spot or in a bare place, a stroke white reddish skin-disease.",
+      "notes": "The phrase 'white reddish' is supported by repeated phrase evidence. The translation preserves the repetition of 'he' and the structure of the original text.",
+      "line_id": 50414,
+      "source_hash": "9367ae05692d0c59b2b309dc286c28e04b5e65b36006bfab162117f8bbc82d71",
+      "source_evidence_sha256": "b5b89df756eb871fb4fffa1254636462cd56aa70ab7c94dc237c04843ecfd7dc",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fE:4": {
+      "en": "Its breaking out on his bald spot or on his bareness, and he saw the white plague",
+      "notes": "The translation follows the highest-supported phrase evidence for 'breaking out it on' (positions 1-3) and 'a plague white' (positions 18-19). The phrase evidence for '(et) the priests' (positions 11-13) is not used as it does not fit the context. The word 'לבנה' (white) is translated as an adjective modifying 'נגע' (plague) despite their morphological disagreement, as the phrase evidence supports this reading.",
+      "line_id": 50415,
+      "source_hash": "e0115b8038ba2a1841522fb5658d997f8c40e7221bf4104b0bd7482bd492e88a",
+      "source_evidence_sha256": "cbe678c9b40e3d56f6fbdc4aa17377e936c375af7c8e204c917a43ef3c5cfe4d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:1": {
+      "en": "And he dipped the priest with the right-hand finger from the oil that was upon",
+      "notes": "The initial character 'ε' is untranslatable and omitted. Reconstructed text is included in the translation. The phrase 'he will dip the priest' is supported by repeated phrase evidence, but the visible morphology indicates a perfect tense, so 'he dipped' is used instead.",
+      "line_id": 50416,
+      "source_hash": "2b5686cba2388ce0c01d9821f3369743941f70022ecd788e13497d699f1145e1",
+      "source_evidence_sha256": "cc80d28b7e50b723324f0cf5ade638d12dac4f8bf5c65a332e576b7d4916f4a5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:2": {
+      "en": "The palm of the left hand and the spattering from the oil seven times before the face of Yahweh and from the remainder",
+      "notes": "The phrase 'seven times' is supported by repeated phrase evidence. The translation preserves the grammatical person, number, and semantic relationships. Uncertainty in the transcription is noted, particularly with the reconstructed and uncertain words.",
+      "line_id": 50417,
+      "source_hash": "445ba09e117829708ebba7480141319ff08659d0bc10ee6fe7d551e9ee1d833f",
+      "source_evidence_sha256": "68641258ab8390cb4b4fe1b107ce7e9283fb95baf82b7912a8360d2cd41e97b4",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:3": {
+      "en": "The oil that is upon the palm, he will give to the priest upon the head, the lobe of the ear of the one purifying himself, the right one, and upon the thumb of his hand.",
+      "notes": "The phrase 'the lobe of the ear of the one purifying himself' and 'upon the thumb of his hand' are supported by repeated phrase evidence. The term 'priest' is uncertain due to damage in the transcription.",
+      "line_id": 50418,
+      "source_hash": "ea2e0c47688fe0cf66b7a708f1e128849475c4d523bb570d324242d12c94e4ca",
+      "source_evidence_sha256": "e0f46c7f5021c5062662c858c1dfcc3c6bdf53c90e1f1537cd05e97d41e9183f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:4": {
+      "en": "The right-hand and upon the thumb of his foot the right-hand upon the blood of the guilt and the remaining in oil which upon his palm",
+      "notes": "Uncertainty in reconstruction and damage affects positions 10, 15, 16, and 19. Phrase evidence supported 'on the big toe his foot' and 'of the blood of the guilt offering', but these were not directly applied due to the conservative translation approach. The translation retains all recoverable words in order, with no added subjects or connectors.",
+      "line_id": 50419,
+      "source_hash": "ac454cc893186d7e60ddd8fd8f131f2943a0ff225c540d67bd8939ccac50f2c0",
+      "source_evidence_sha256": "65e0496d79c1fb2ad7219efc46e8e0f624704b7f226d08ff03be70064c7999bc",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:5": {
+      "en": "The priest gives upon the head of the one purifying himself and makes atonement upon him the priest before YHWH and he makes the priest the sin",
+      "notes": "Translation incorporates high-confidence phrase evidence for 'the priest he will put on', 'the head of the [one] purifying himself', 'priest before ', 'he will offer the priest', and 'before YHWH'. Uncertainty remains in reconstructing damaged syntax and connecting clauses.",
+      "line_id": 50420,
+      "source_hash": "756da5998834eb938c652bdda37fb2fcf199363fd19906002ac6a35272c6c47c",
+      "source_evidence_sha256": "d81f2db099fc63ff640fc089f92f696f483fff14d4a5aaf076d2e9cb004f3fb6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:6": {
+      "en": "And he covered upon the one purifying from uncleanness and after slaughtering the burnt-offering and he brought up the priest the burnt-offering",
+      "notes": "The phrase 'you are clean from uncleanness' is a repeated phrase with moderate support, but it does not fit the context. The phrase 'as came up the priests' is also a repeated phrase with moderate support, but it does not fit the visible morphology. The translation follows the visible transcription, morphology, and damage.",
+      "line_id": 50421,
+      "source_hash": "ace3b6ea22716e3addcc7121261a2ffde065fcf9f8b6a9bb0bc5ae2394de197a",
+      "source_evidence_sha256": "d97f3c546355765823350647b2a48fb38b91c62c0f6a0f5aa658d7560e1c67f1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:7": {
+      "en": "And the grain offering of the altar and he covered upon the priest and he was clean. And if he is poor and there is not her hand overtaking and he took.",
+      "notes": "The phrase 'if he is poor' is supported by repeated phrase evidence. The translation conservatively follows the visible morphology and lexical glosses, preserving the original syntax and word order.",
+      "line_id": 50422,
+      "source_hash": "26980195e74a18aa1a0599262eeec02055afb381a7821ed279f5c22b61ae7009",
+      "source_evidence_sha256": "2746df2af7645d2c1462c79a30d91bc9a799b03a85a0792e3e0cf8664f8a6616",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fF:8": {
+      "en": "One young ram as a guilt offering, a wave offering to make atonement on, and a tenth part of fine flour, one, mixed with oil for a grain offering.",
+      "notes": "The phrase 'to make atonement on' is supported by repeated phrase evidence. 'Mixed with oil for a grain offering' is also supported by repeated phrase evidence, though with lower confidence. 'One young ram' is a high-confidence repeated phrase. The translation conservatively follows the visible morphology and lexical glosses, preserving the order of recoverable words.",
+      "line_id": 50423,
+      "source_hash": "14182f88a45692d89d7c89310f47c36c860cc075f266f524cfc046d3293ae73f",
+      "source_evidence_sha256": "270e6955fe587e5654a5baff5173ff13a5f59313022175e2532d0cc57629e7b3",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:1": {
+      "en": "and missed the house in the blood of the bird and in the water (the) living",
+      "notes": "Uncertain reconstruction of 'bird (the) living' at the end; phrase evidence supports the grouping but the text is damaged.",
+      "line_id": 50424,
+      "source_hash": "256b914b1aace134ea5d7f6ad08f738b6e99398c4cc260a6304a4896a6dec9cf",
+      "source_evidence_sha256": "c4d33a84f13445ba0b48350afa562b36c20994940d01420db5f0ff031a07ff3d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:10": {
+      "en": "The one who discharges will be unclean, and all the articles which he sits on will be unclean. And anyone he touches in his bed will wash.",
+      "notes": "Source contains reconstructed or uncertain text.",
+      "line_id": 50433,
+      "source_hash": "d879bbeae17facae669e1ea8dd73982e7a2749474f6641a14d13522b2cd08a90",
+      "source_evidence_sha256": "f0f53146aad6df63152444de0f993d6ed63ba034eb1467acab385e172802b3cc",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:2": {
+      "en": "And in the wood of the cedar, and in hyssop, and in the scarlet maggot: and he sent the living bird to outside the town.",
+      "notes": "The phrase 'the wood of the cedar' and 'the living bird' are supported by repeated phrase evidence. The translation follows the visible morphology and transcription closely, with no significant uncertainties.",
+      "line_id": 50425,
+      "source_hash": "02d2879a66c65f8856302b8e54360dfdfe9527265d83966e4f4cfd3821bcba34",
+      "source_evidence_sha256": "8a9aaecd245263afad1a538a7a6cb3cc3295acb36f42f3dc620e247627eaa1d5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:3": {
+      "en": "To the face of the field and he covered upon the house and was clean. This is the instruction for any plague of the skin disease and for a scab.",
+      "notes": "Positions 2-4 reflect a repeated phrase 'the surface of the field'; positions 17-18 reflect a repeated phrase 'any plague'; positions 18-20 reflect a repeated phrase 'plague of (the) serious skin disease'. Position 21 is uncertain due to damage, but the conjunction 'and' is retained based on visible morphology. The translation conservatively follows the recoverable text without adding implied subjects or smoothing syntax.",
+      "line_id": 50426,
+      "source_hash": "6fb0442b8e4183ddc684e9df6379cf11decb3fe5697bff1967824783958ad2de",
+      "source_evidence_sha256": "fa274a929ad7d7783a56ed0c2d78339f5d4dc855ddd4e38ad7ab2334ce7fb079",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:4": {
+      "en": "To the skin-disease of the garment and to the house. And to the uprising and to the scab and to the <spot on skin>. To cast in the day of the unclean and in the day of the pure.",
+      "notes": "The translation includes reconstructed and uncertain terms. The term 'הורת' is translated as 'cast' based on the provided lexical gloss, but its exact meaning is unclear. The term 'טה' is translated as 'pure' based on its lexical gloss, but it is marked as uncertain in the source.",
+      "line_id": 50427,
+      "source_hash": "284f1142716681735f96f72a389ee3aeb949b223503d58f1cf9d35d8ebee6107",
+      "source_evidence_sha256": "bcb464d75063d7efb226d9c4c591a5a55afb8e12460450d66f0d4385aa58b6e3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:5": {
+      "en": "This is the instruction of the skin disease",
+      "notes": "The initial [ר] is reconstructed and omitted from the translation. The final punctuation mark (׃) is not translated.",
+      "line_id": 50428,
+      "source_hash": "27fad6dccdc2108dd88e9e2bd926b25fc91c6b62f71e8a99c3f271a7f8c89cd1",
+      "source_evidence_sha256": "94d7e258010c0c4ade60f5f8e6a809a2966060813b8f0c7d7ef1a960b838404f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:6": {
+      "en": "And Yahweh spoke to Moses and to Aaron, saying: Speak to the people of Israel and say",
+      "notes": "The translation follows high-confidence phrase evidence for 'Yahweh to Moses' and 'to the people of Israel.' The verb 'say' at the end is uncertain due to damage, but the context suggests a command to speak. No recoverable text survives for the final prepositional suffix, which is omitted.",
+      "line_id": 50429,
+      "source_hash": "6836305c7550c9f244b2e36e4cec1e41e8722557b6f40795ac55a0f5a9177241",
+      "source_evidence_sha256": "6bafa2f4ee17aabcba6b3f7d3955398c2f347c3cca309662c57a949e47562378",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:7": {
+      "en": "A man, a man, that he will be flowing from his flesh, his flux, unclean, he. And this will be her uncleanness in her flux.",
+      "notes": "The phrase 'a man, a man' is a literal translation of the repeated 'אִישׁ אִישׁ' in positions 1-2. The verb 'יהיה' (be) in position 4 is translated as 'will be' to reflect its imperfect tense. The phrase 'discharging it will be unclean' is not directly supported by the visible text, so it is not used. The phrase 'this it will be' is partially supported by positions 13-14 but is not fully reflected in the translation due to uncertainty in the verb form. The translation conservatively follows the visible text, preserving repetition and avoiding additions.",
+      "line_id": 50430,
+      "source_hash": "2c6070ed3ccc8039af1cf66711c3cd3280c38cd9d7fec7f841cf757e26744310",
+      "source_evidence_sha256": "71101f22570ccbcae06693c5ff360009295c344752090903db1ca4de7aaf41db",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:8": {
+      "en": "His spittle the flesh and his flux or he sealed the flesh from his flux her uncleanness in all the days of the flux",
+      "notes": "The phrase 'on every day' is supported by repeated phrase evidence with 5 occurrences and 0.8 dominant pattern support. The phrase 'all the days' is supported by repeated phrase evidence with 97 occurrences and 0.6804 dominant pattern support. The phrase 'of the discharge her uncleanness her' is supported by repeated phrase evidence with 2 occurrences and 0.5 dominant pattern support. The phrase 'all the days of the discharge' is supported by repeated phrase evidence with 2 occurrences and 0.5 dominant pattern support. The phrase 'of the discharge her uncleanness' is supported by repeated phrase evidence with 2 occurrences and 0.5 dominant pattern support. The phrase 'the days of the discharge' is supported by repeated phrase evidence with 2 occurrences and 0.5 dominant pattern support. The phrase 'in all' is supported by repeated phrase evidence with 582 occurrences and 0.3832 dominant pattern support. The phrase 'uncleanness his' is supported by repeated phrase evidence with 24 occurrences and 0.2917 dominant pattern support.",
+      "line_id": 50431,
+      "source_hash": "de05f9ef215089072ed76502285dfa1566486fe3b51604e32293fcdab63ae313",
+      "source_evidence_sha256": "20b5d8e837b60ab364e14b84efd609bf6eadfdad48a67e0da23125f2bb1d085e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGi:9": {
+      "en": "the whole couch that he will lie upon",
+      "notes": "The phrase 'the whole couch' is supported by repeated phrase evidence. The relative clause 'that he will lie upon' is a conservative translation of the visible morphology, with 'upon' reflecting the suffix 'עלי׳ו'.",
+      "line_id": 50432,
+      "source_hash": "8e1a4a1c7b3a43ef3f9728640623e0240c73e7ae012f4b12ff8f4d50a3a7a541",
+      "source_evidence_sha256": "5b7fb77c00d7129ed1db7fb2e552a2cd28f0d97242377584087aad9989d6ae5d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:1": {
+      "en": "And he spoke, Yahweh to Moses after death two sons of Aaron in approaching",
+      "notes": "The translation includes reconstructed text for 'death' and 'in'. The phrase 'Yahweh to Moses' is supported by repeated evidence. 'Two sons of Aaron' is a common phrase, but its context here is uncertain. The final clause is fragmentary and its meaning is unclear.",
+      "line_id": 50434,
+      "source_hash": "57f4ed64b38da54258bc109e6e13e9c6cce05ac239498686bebbd3b74e318c5b",
+      "source_evidence_sha256": "5295f7bd28cce72a5a203bed4ee785947ff76032300678434345b9eca2de11fb",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:2": {
+      "en": "Before YHWH they died. And he said, YHWH to Moses, speak to Aaron, my brother, and do not let him come.",
+      "notes": "The phrase 'before YHWH they died' is a reconstruction based on the visible text and morphological analysis. The phrase 'YHWH to Moses' is supported by repeated phrase evidence. The phrase 'speak to Aaron' is supported by repeated phrase evidence. The phrase 'my brother' is a reconstruction based on the visible text and morphological analysis. The phrase 'do not let him come' is a reconstruction based on the visible text and morphological analysis.",
+      "line_id": 50435,
+      "source_hash": "7b82b9c6b71cbdac0c7215555880e7ce18b80ff50db05a5313329203c3ef8c29",
+      "source_evidence_sha256": "7c7df880db037434d43f79737b906ce6a2c613f21379c8c197daf3ad0c99e12e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:3": {
+      "en": "At every time to the holiness from the house to the curtain to the face of the cover which is upon the ark and not die",
+      "notes": "The phrase 'at every time' is supported by repeated phrase evidence. The sequence 'to the holiness from the house' is partially supported by phrase evidence but its exact rendering is uncertain. The phrase 'the face of the cover' is supported by repeated phrase evidence. The final clause 'and not die' is a literal translation of the visible text, though its connection to the preceding material is unclear.",
+      "line_id": 50436,
+      "source_hash": "bd2403f9374146fe029da79a2c775b678ee70ae425b7286f6c63836f68c90264",
+      "source_evidence_sha256": "45e1151d8c6d4b205f4d1e9e3bd77a8872e435abd4e465d72a2eca2a8c1ec46b",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:4": {
+      "en": "For in the cloud I will see upon the cover in this Aaron will come to the holy in a young bull a young one of the herd",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence guiding 'a young bull a young one of the herd' (positions 17-19). Uncertain reconstructions are noted in the source but not bracketed in translation per instructions.",
+      "line_id": 50437,
+      "source_hash": "c6fd58e7ce82ca811f9ed1b2d285a1e4c8325ce2c6c165d5221f135facad9d17",
+      "source_evidence_sha256": "61d621971535c6527148d7e5a10410a1a9a692a30070c4e792e184f8f9299097",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:5": {
+      "en": "For a sin and a ram to a burnt offering. A tunic of linen, holiness he will wear and trousers of linen upon his flesh and",
+      "notes": "The phrase 'a ram to a burnt offering' is supported by repeated phrase evidence. The verb 'he will wear' is reconstructed. The noun 'trousers' is uncertain due to lack of trusted gloss.",
+      "line_id": 50438,
+      "source_hash": "789ab700963f50439ef79f6418a987d605f4ea75c8cdd929d520b9fe969a75b8",
+      "source_evidence_sha256": "c3f2b5f382f599d9b60cb65531b0ab1f45a9189dbc22ec9f4a8fe846d59e294d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:6": {
+      "en": "A scarf, he girds and in a turban, he wraps, garments of holiness they, and he washed in water the flesh",
+      "notes": "The phrase 'garments of holiness' is supported by repeated phrase evidence. The verb 'washed' is reconstructed from 'רח[ צ'. The preposition 'in' is repeated for consistency with the visible morphology of 'בְּ' at positions 5 and 14.",
+      "line_id": 50439,
+      "source_hash": "a454dbaa29c286198b6c76b9e48a0617f34b123f7d0f5a20c579e962402e1966",
+      "source_evidence_sha256": "c4ebbd10a58a8a157c9a58e74c53315b5e34a189e4325c07bacbeea738e92b97",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:7": {
+      "en": "And he shall clothe the gathering of the people of Israel, and from them he shall take two male goats of goats for a sin offering and a ram",
+      "notes": "The phrase 'of goats to a sin offering' is supported by repeated phrase evidence. The phrase 'the congregation of the people of Israel' is supported by repeated phrase evidence. The phrase 'a male goat of goats' is supported by repeated phrase evidence. The phrase 'of Israel take' is supported by repeated phrase evidence. The phrase 'they took two' is supported by repeated phrase evidence, but the context suggests 'he shall take' instead.",
+      "line_id": 50440,
+      "source_hash": "24d8454f154eabc061824995c98fa5f1e229fcfdf438e250df4e1fb2a1cb33e6",
+      "source_evidence_sha256": "6cf8bb043bf7a76d9766ed0b23c9730f79669db5fdcfd8b9b28e55b0cb3ea92f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fGii+M:8": {
+      "en": "One to a burnt offering and he will present Aaron the bull of the sin offering which is for him and he will make atonement for him and for his house",
+      "notes": "The translation follows high-confidence phrase evidence for the sequence of ritual actions. The preposition 'to' before 'a burnt offering' is supported by repeated phrase evidence. The object marker 'et' is implied by the dominant contextual rendering of positions 6-7-8. The relative pronoun 'which' is implied by the dominant contextual rendering of positions 11-12-13. The preposition 'for' is supported by repeated phrase evidence for positions 15-16. No uncertainty is signaled in the source data, but the translation relies heavily on contextual evidence to connect the ritual actions.",
+      "line_id": 50441,
+      "source_hash": "3a6ade47aa33f6e153426944336fbd40983d5c5bc5677cdc36fc63847cadfc22",
+      "source_evidence_sha256": "5db271a0c0af9c73cbdb40e3ae87039f403fca664b515c9d7c3efdbb9f9efb69",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:0": {
+      "en": "And this was a statute of perpetuity to cover",
+      "notes": "The phrase 'a statute of perpetuity' is supported by repeated phrase evidence for positions 7-8. The initial 'ε' and final 'ע ]' are untranslatable fragments; their presence is noted here.",
+      "line_id": 50442,
+      "source_hash": "1ca0cd404577e2b90cfc84694d5171b8ffb0d525b0636a275cc00e34c84facaa",
+      "source_evidence_sha256": "6a89171c6cf827fea99d9976f3ac1257d8c2bb1bf15c85065ffe625b7f1ee4e5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:1": {
+      "en": "For the sons of Isra[el from all the sin offerings, one in a year, and he made a[s he had commanded YHWH Moses.",
+      "notes": "Reconstructed text in positions 3, 13, 15. Uncertain text in positions 12, 15, 18. The phrase 'sin offerings, one' is supported by repeated evidence. The phrase 'YHWH Moses' is supported by repeated evidence, though 'Yahweh' is a more common rendering of the tetragrammaton in English translations.",
+      "line_id": 50443,
+      "source_hash": "2959066d7bcb78f879bff93f01fa6e38975e386b9ce9cfd93128c1cd3cbf3118",
+      "source_evidence_sha256": "32013ba27553222cdf199962968fea2409a64daa6809daf3c9544a6666cf0992",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:3": {
+      "en": "And he spoke, Yahweh to Moses, saying: Speak to Aaron and to all the sons of Israel",
+      "notes": "The transcription contains damaged and uncertain characters, particularly at positions 17 and 18, which are omitted in the translation. The phrase evidence strongly supports the contextual renderings used.",
+      "line_id": 50445,
+      "source_hash": "8196d9b966a26307c333c8e7521dd5aefb49ffc05f69a05deb092f4edf57d219",
+      "source_evidence_sha256": "07ae540f7e04635cb0eb32604c7a9c50c9401105a0b543e1aebc5a1c85813c4b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:4": {
+      "en": "You said to this word which Yahweh commanded to say: A man, a man from the house of Israel",
+      "notes": "The translation follows the visible transcription and morphology, with phrase evidence guiding the rendering of repeated phrases. The lacuna in position 7 is handled by reconstructing the verb 'commanded' based on the provided lemma and morphology. The translation preserves the grammatical person, number, and semantic relationships without adding unlicensed content.",
+      "line_id": 50446,
+      "source_hash": "bee5a9bc6081f007953c3a66187fe4a64dcec349f1b1fd642d13fa97c6536f0c",
+      "source_evidence_sha256": "c4bb2a3761a3ccc8c0e8414ec2a26ce78a9a1e5b1a8ca8378086c021ff10f063",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:5": {
+      "en": "Whoever slaughters a bullock or a young ram or a goat in the camp, or whoever slaughters from outside to",
+      "notes": "Uncertainty in the transcription is noted at position 4 (או?[]). The final word is incomplete due to damage (מ ]).",
+      "line_id": 50447,
+      "source_hash": "4b126d4df9d558bcb18ca2d3666d6eb90def887f99ea224dec7a923a59cdd5f7",
+      "source_evidence_sha256": "07512293f2b5e68484ac0895dfd5cc882a445eb6b227225714745c59ded5ff7f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:6": {
+      "en": "The camp and to the entrance of the tent of meeting not he brought to approach a present to Yahweh before the front of the tabernacle",
+      "notes": "Reconstructed text in positions 7, 8, and 17. The phrase 'to the entrance of the tent of meeting' is supported by repeated phrase evidence. The phrase 'not he brought' is a contextual rendering of the reconstructed text. The phrase 'a present to Yahweh' is supported by repeated phrase evidence. The phrase 'before the front of the tabernacle' is a contextual rendering with moderate support.",
+      "line_id": 50448,
+      "source_hash": "d2e653bd13a87aebe32b468c6004b51da15d99611181b82507348835be6771bf",
+      "source_evidence_sha256": "72adc31918c1bf7e247f7671f0901f2aedd2a9f83031ba23e7001384110a9d3e",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:7": {
+      "en": "YHWH will account the blood to the man who poured it, and he will be cut off from the midst",
+      "notes": "Uncertain reconstruction of 'man' (אי?[ ש) and 'midst' (ק[ רב ])",
+      "line_id": 50449,
+      "source_hash": "f43812ee2f3b68d342345852fd90932254d808f81ec32e81ac650d8218adb2bd",
+      "source_evidence_sha256": "1fd356ec681f1dd3ef41cb92a1113dca2ab602d5f1883639769e7036da7d1efe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:8": {
+      "en": "His people, because of which the sons of Israel brought their sacrifices, which they slaughter",
+      "notes": "Uncertain reconstruction of 'פנ' at the end of the line.",
+      "line_id": 50450,
+      "source_hash": "df01fd750add5b688e7db0c79b91872a6ea018b572d0b4afff22c207e7dc6d3b",
+      "source_evidence_sha256": "556b4fcacd4927512f61015851be7d5a0f837163328d246a67ac9506304b1823",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fH:9": {
+      "en": "the field and they brought to Yahweh to the entrance of the tent of meeting and to the priest and they slaughtered sacrifices",
+      "notes": "Uncertain reconstruction of 'field' and 'sacrifices'; contextual phrase evidence supports 'to the entrance of the tent of meeting'",
+      "line_id": 50451,
+      "source_hash": "67bd4bb82cd613b680ff7ffa68506ff019649de2142ad45bffddf24a70bb1070",
+      "source_evidence_sha256": "9611eb38fdb208ac87e2938517723764b0e6ff7308ae29e0ff3deda6f293cec3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains a damaged Hebrew particle 'כִּי' (ki) and an untranslatable Greek letter 'ε'. The particle 'כִּי' is partially reconstructed but lacks sufficient context for a confident translation. The Greek letter 'ε' has no clear function or meaning in this Hebrew text.",
+      "line_id": 50452,
+      "source_hash": "f726ead6378f203106b89b17afa4d0a191bad1a2a202393072c08c275b5dc08b",
+      "source_evidence_sha256": "74972ecc336aac81ef66d192e6908e06754bb8044e8a0f6b2fdbcca2e83f797d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:10": {
+      "en": "And fear your father, and keep my Sabbaths, I Yahweh your God. Not turn.",
+      "notes": "The phrase 'I Yahweh your God' is supported by repeated phrase evidence. The final two words are uncertain due to damage in the source text.",
+      "line_id": 50461,
+      "source_hash": "cb27c099e3f5115b966d6be246e352ddf70e4a936401a34b912f660ff779250d",
+      "source_evidence_sha256": "0bc4b64b3f804fd146c97cd354183b487a6cb89942a19ce2fadb86f6feabf067",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:2": {
+      "en": "the whole of the abominations these they made and I loathed and said to you who are about to dispossess",
+      "notes": "Uncertain elements include the transcription and gloss of 'abominations' (positions 4, 5, 6), the verb 'made' (position 7), and the final word 'אד' (position 17), which has no trusted gloss. The phrase evidence and semantic constraints guided the translation of ambiguous terms.",
+      "line_id": 50453,
+      "source_hash": "c8bac1b5826c4dfad55d2e89e491c8b12c4115958d9f0b6e0fda3b3bbb8ff6aa",
+      "source_evidence_sha256": "41effbad0df3b800c18c437ca15adf256ea66f84dbcf5d2f47e3bf569172d04e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:3": {
+      "en": "The soil of the men of the earth which is before their faces, it became unclean the land, and it does not vomit up the land.",
+      "notes": "The phrase 'it became unclean the land' and 'it does not vomit up the land' are supported by repeated phrase evidence. The translation retains the grammatical person, number, and semantic relationships as per the instructions.",
+      "line_id": 50454,
+      "source_hash": "8c1016e631f354070552cd0544945805d8029d1d9d65a909a2bd97bb291f0e6f",
+      "source_evidence_sha256": "abc543c7608cf11d749a9d71a097ba42a1e4f5514d5f54e9676acb575aba83b5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:4": {
+      "en": "the people who before you, as all who",
+      "notes": "Uncertain reconstruction of 'ק[ אה' as 'vomit' omitted due to lack of context. Phrase evidence for 'you will make unclean (et)' not applied due to mismatch with visible morphology. Translation conservatively retains recoverable elements without adding implied subjects or connectors.",
+      "line_id": 50455,
+      "source_hash": "747d9260588b78105ec5aa5f4e0a6bdb9823420935a2034e5f1db98a27ea9b15",
+      "source_evidence_sha256": "67ac49e52c3e1d544a4b7fc0558f1c0c9eb8e500200ff40de2aa3cd909f71723",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:5": {
+      "en": "He will make from all the abominations these and it will be cut off the person and the making from the interior of the people",
+      "notes": "The translation includes reconstructed text and uncertain elements. The phrase 'it will be cut off the person' follows high-confidence phrase evidence. The final segment 'from the interior of the people' is based on context-free glosses and may be uncertain.",
+      "line_id": 50456,
+      "source_hash": "641e5a24ce359188588ae64816d731d92b767e6dda4dc3787eb64a5349410607",
+      "source_evidence_sha256": "b97f981e588cd62324717794e47e9cc98eca889fa0fb8acb055bb4bc25e83aec",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:6": {
+      "en": "You kept my guard-post to make from the regulations the abominations which they have done to their faces",
+      "notes": "The phrase 'abominations which they have done' and 'to their faces' are supported by repeated phrase evidence. The verb 'kept' is a conservative rendering of the reconstructed form. The preposition 'to' is used for the particle 'ל' in two instances, following context-free lexical glosses. The particle 'מ#' is omitted due to uncertainty and lack of independent translation.",
+      "line_id": 50457,
+      "source_hash": "094c5e41da8454fa45233722eedc482114471429f1a5fb89b42d1e86f1558f37",
+      "source_evidence_sha256": "fb53a26b46ffaa4773c79e51f4c97f335fbccad5cdad91a395c282c3b1bb4a43",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:7": {
+      "en": "And do not defile yourselves by that I am Yahweh your God",
+      "notes": "Uncertainty in transcription and reconstruction affects the exact phrasing, particularly around the verb 'defile' and the divine name. The phrase 'I am Yahweh your God' is supported by repeated evidence but remains a paraphrase based on contextual constraints.",
+      "line_id": 50458,
+      "source_hash": "2709ae5d1f019ebbc7da5ffe5910dc703991bce3ea4b626d3ee2ea7445b6bb3e",
+      "source_evidence_sha256": "3f82655a4ae944c5890db210980cefef83519818ca455f303d910d430e5203c8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:8": {
+      "en": "And he spoke, Yahweh to Moses, saying: Speak to the congregation of the people of Israel, and you said",
+      "notes": "The transcription is partially damaged, with reconstructions at the beginning and within the text. The verb 'ידב ]ר#' is uncertain, but its context suggests 'speak'. The phrase 'Yahweh to Moses' is supported by high-confidence evidence. The phrase 'the congregation of the people of Israel' is a dominant contextual rendering with strong support.",
+      "line_id": 50459,
+      "source_hash": "194503f516549391eaf0981e072ff9b70e30edb6adb1cd5340baedb4e98a4aea",
+      "source_evidence_sha256": "747d858e684655c4e4357546cd9d90980521f9b4a3db2a0fdb68a5f8e5a956a3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fI:9": {
+      "en": "Be holy that I am holy I Yahweh your gods man his mother",
+      "notes": "The translation follows the visible transcription and morphology, incorporating high-confidence phrase evidence for contextual disambiguation. The phrase 'I am holy I Yahweh your gods' reflects repeated evidence for 'I [am] Yahweh God' and '[am] holy I Yahweh.' The final two words 'man his mother' are literal but their relationship to the preceding text is uncertain.",
+      "line_id": 50460,
+      "source_hash": "4b20cb8d362145b7773fbf8e89ba48c1bd434d1e1979cbefc2b713958d28ccd9",
+      "source_evidence_sha256": "6bd743a97b3794d282b062089d8a3899f24732a7415d4cc4f0e8535b37874bd1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:1": {
+      "en": "And he spoke, YHWH to Moses, saying. And to the people of Israel, you will say, a man, a man from the house.",
+      "notes": "Uncertain reconstruction of 'son' (position 11) and 'house' (position 17). Repeated phrase evidence supports 'YHWH to Moses' (positions 3-5), 'to the people of Israel' (positions 10-12), and 'a man, a man from the house' (positions 14-17).",
+      "line_id": 50462,
+      "source_hash": "2252e5d102ad17eef7079538755a2566e54e8532cb60f3593dfb292f5fe1b47b",
+      "source_evidence_sha256": "80e3358afc41b6668af5c05ff2fb7da3153b118a8df76d76f8fe1770839ac91d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:2": {
+      "en": "Israel and the sojourner who sojourns in Israel, who he has given from his seed to Moloch, surely he will be put to death, the people of the land",
+      "notes": "Uncertain reconstruction and gloss for positions 11, 14. Position 20 is a damaged lexical unit with uncertain translation.",
+      "line_id": 50463,
+      "source_hash": "32eb0cb24da59fb64b55ad4a2d7d4216544979ab2607de64f90eb49945099757",
+      "source_evidence_sha256": "42c168e13a8265900971b8560e283f55ab2609a01d2ec2cf1ff0cf5f64110992",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:3": {
+      "en": "They stone in a stone. And I give the faces in the man, that he and I cut off him from interior",
+      "notes": "The translation follows the visible morphology and lexical glosses, with phrase evidence influencing 'I give the faces' and 'the man, that he'. Uncertainty arises from reconstructed text and ambiguous glosses, particularly for the initial phrase and the final 'interior'.",
+      "line_id": 50464,
+      "source_hash": "fb8f28f61f28c8ec8a756b976476e2c66fb2ae1f18a913a023f60cb0be4b7505",
+      "source_evidence_sha256": "ae417935ac100f61c23eec4dac973489a7016957581d2d420e15227a6f0488ad",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:4": {
+      "en": "and his people that from his seed he had given to the king because of being unclean the sanctuary and to profane the name",
+      "notes": "The translation incorporates repeated phrase evidence for 'he had given to the king' and 'they have made unclean (et) sanctuary', but the latter is adjusted to fit the visible morphology and person. The phrase 'you will profane (et) the name' is not used due to person mismatch. Uncertain characters and reconstructions are not explicitly noted in the translation but are accounted for in the ordering and structure.",
+      "line_id": 50465,
+      "source_hash": "f84079605bc701176f6e02a48cbafbd2ba117155f2dbc70c69b8c27fab36378d",
+      "source_evidence_sha256": "2e59f414481482c39072835b2157b6f40a5e6ba3bcc074fefea4feb176ff5360",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:5": {
+      "en": "of holiness and if he hides the people of the land from the eyes of the man that",
+      "notes": "Uncertain transcription and reconstruction in 'עי ]נ?י׳המ' (position 11) and '[ דש׳י' (position 1). Phrase evidence supports 'the people of the land' and 'person (the) that'.",
+      "line_id": 50466,
+      "source_hash": "0d59cef47356b21a2c71d8f2b826f7948a194d8bfa4a653bcdcef819c0671996",
+      "source_evidence_sha256": "f141edcb92ee10059e0b1438c7d63172aa325f8ee016256d40311ee6b5917b88",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:6": {
+      "en": "In giving from the seed to Moloch to put to death and I put the face in a man",
+      "notes": "Uncertain reconstruction and gloss for 'בלתי' (position 8). Uncertain reading of 'אני' (position 14). Phrase evidence suggests '[was] there I' for positions 13-14, but this introduces an unsupported participant and is not adopted.",
+      "line_id": 50467,
+      "source_hash": "daf07133d739c0ea98fdfdeaed6c56f4ca3f657592382c8743ab7a4f1cc51b12",
+      "source_evidence_sha256": "df28eeae385cf1f3246b75cfe7bc5d33483cdbe201cd9678ae564213aac34239",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:7": {
+      "en": "That one and in his clan, I cut off all and the whole of those who fornicate after fornication",
+      "notes": "The translation includes reconstructed text and uncertain elements. The phrase 'that one and in his clan' is based on the visible transcription and morphology. 'I cut off all' follows repeated phrase evidence. 'The whole of those who fornicate after fornication' incorporates contextual constraints and lexical glosses, with uncertainty in the verb form 'זנ ]י?מ#'.",
+      "line_id": 50468,
+      "source_hash": "95f7748addb930863c1b692c2fdbffc4b662179a518c1dea192285c43646a3f9",
+      "source_evidence_sha256": "8a5a0c7acfdeed0c97debd8c6fbbaf3fe447865daadeadd9bc20affd8e26b2d9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fJ:8": {
+      "en": "After Moloch from the midst of his people and the soul that turns to the spirits of the dead and to the soothsayers",
+      "notes": "The phrase 'from the midst of his people' is supported by repeated phrase evidence. The term 'spirits of the dead' is a possible interpretation of 'אֹוב_2', which could also mean 'bag'. The translation retains the visible morphology and lexical items, with no uncertainty disclosed in the source data.",
+      "line_id": 50469,
+      "source_hash": "e7991561bcb72f203cb47aed1dc8431de928cacf6899513926f8b4de7f2f7211",
+      "source_evidence_sha256": "bb3eac686264446e1ec9dbaf8c318d275bc90cc5bfd39b51a6ca237678d74383",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:1": {
+      "en": "Let them be to the gods and not defile the name of the gods that the fire offerings of Yahweh",
+      "notes": "Uncertain reconstruction of 'gods' and 'not'; 'defile' is a possible interpretation of the verb 'חלל'; 'name' is a possible interpretation of 'שֵׁם'; 'fire offerings' is a high-confidence repeated phrase for 'אִשֶּׁה'; 'of Yahweh' is a high-confidence repeated phrase for 'יהו[ ה'",
+      "line_id": 50470,
+      "source_hash": "11c95ea25e32e205724baaeef8d58576761ca55c75ad10cc766bd68660e546aa",
+      "source_evidence_sha256": "d910b4849662762974db412805193d2fb4f00c15a4eeb8a7ccfd7eeada7710c7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:2": {
+      "en": "The gods, they who approach and are holy, a woman, a prostitute, and pierced, not",
+      "notes": "Uncertain transcription and reconstruction in multiple words. The phrase 'a woman, a prostitute' is supported by repeated evidence, but 'pierced' is context-free. The final 'not' is uncertain due to a damaged character.",
+      "line_id": 50471,
+      "source_hash": "a42783ed30dba33dc9c64281656d9c83b9735532b541136ef329fa42d86fc97d",
+      "source_evidence_sha256": "da506fe8975f113200d8797e3ba85b05654a8b3eb510b267b6919cb556024a89",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:3": {
+      "en": "They shall take a divorced woman from a man, they shall not take, that he is holy to his God(s). And",
+      "notes": "The phrase 'that he is holy to his God(s)' is supported by repeated phrase evidence. The final 'and' is incomplete and its meaning is uncertain.",
+      "line_id": 50472,
+      "source_hash": "6f94d579051c596b085887501b954f9665be5946b9c769922661afce8126791a",
+      "source_evidence_sha256": "107fb4e5f2c967ff149938f167f20eaff6ffdc7288a1ebf85749dd50dd121506",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:4": {
+      "en": "You were holy, for the bread of your God, he who brings near the holy, will be to me, for I am holy",
+      "notes": "The translation reflects the visible morphology and phrase evidence, with uncertainty in positions 9 and 12 noted but not bracketed in the translation.",
+      "line_id": 50473,
+      "source_hash": "234f508fd95490c989eeccdfff383f8ca5f4bea487974c0edff7e85da8b802ef",
+      "source_evidence_sha256": "d733e1ac3ffa56927e27eaf500cdf1f842b5d056b1d8fd4a20204b1f3ee38406",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:5": {
+      "en": "Yahweh sanctifies and a daughter of a man, a priest, that she begins to fornicate with her father",
+      "notes": "Uncertain elements include the object marker 'א#ת' and the final 'מ#ח' fragment. The phrase 'a daughter of a man' is supported by repeated evidence, and 'her father' is a plausible reconstruction of the suffixed form 'אבי׳ה'.",
+      "line_id": 50474,
+      "source_hash": "7a718198646e10289efacbac3e85c5b2b7b0e025a25b5e85a85ddf8fddf8b255",
+      "source_evidence_sha256": "4618ae192a629b7673759f4bd75ee5474e3baa936315a733dd026f8f362a3dd6",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:6": {
+      "en": "to defile in fire, she will burn",
+      "notes": "Uncertainty in the transcription of 'א#ש' (fire) noted. Phrase evidence supports 'fire it will be burned' but visible morphology and lexical gloss are prioritized.",
+      "line_id": 50475,
+      "source_hash": "1a91ddd0fc8f6de05f68af470703b5832476bd3ca186a2021f5305325e628e2a",
+      "source_evidence_sha256": "a4f4439b0c7ea343b6ab509b2ceec8ae859733448bfeb97f14d5c237f9d01edf",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:7": {
+      "en": "And the great priest from his brother, who will pour upon his head the oil of anointing, and he filled",
+      "notes": "Uncertain reconstruction in 'יו?[ צק' (position 9) and unknown lemma at position 17. Phrase evidence supported 'priest (the) great', 'the oil of (the) anointing', and 'you will pour [it] on head'.",
+      "line_id": 50476,
+      "source_hash": "95548ad94c8f8937a7675a12c12e27ea2354a24bd837c14b411e15df9da24cc8",
+      "source_evidence_sha256": "46de7d0525842febd1c38da85b2c3dc13f49b11e1ff6304d3c2e567f0e37fbe6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:8": {
+      "en": "To clothe the garments of his head, he will not let loose and his garments will not be rent.",
+      "notes": "The translation reflects the visible transcription and morphology, with uncertainty in the verb 'פרע' (position 11) due to damage. The phrase 'יפרמ' (position 15) is translated as 'will not be rent' based on the provided lexical gloss and morphology. The final punctuation mark (position 16) is omitted as it cannot be translated independently.",
+      "line_id": 50477,
+      "source_hash": "39c50ca78b286952eef05d30b2501b1e04c07561a6c57e5764cbae0fc6fbca5f",
+      "source_evidence_sha256": "d6ad12c6cef6783c590ca56bc5e992c2f2c9da70c546c18b1891b742787b0c5c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fK_Li:9": {
+      "en": "Every soul dying shall not come to father and mother, nor be unclean and from the sanctuary not.",
+      "notes": "The phrase 'Every soul dying' is a reconstruction of the damaged initial words. The sequence 'father and mother' is uncertain due to the damaged transcription. The final 'and from the sanctuary not' is a conservative rendering of the surviving tokens, though its syntax is unclear.",
+      "line_id": 50478,
+      "source_hash": "3ef83ce42e04bf804600200673cb050523de9c1945290ae99eb833fbed8720fc",
+      "source_evidence_sha256": "cec78734604c4af31d9ddd06e92f64b185fcdabb43f77090d70bb5d7a79e7941",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fa+b:1": {
+      "en": "he turned aside fat",
+      "notes": "The phrase 'he turned aside fat' is supported by repeated phrase evidence. The initial and final 'ε' are untranslatable and omitted.",
+      "line_id": 50533,
+      "source_hash": "4082fd67cb296b80e4f4e64f8fac7d3094bbc521bfec8a253b475e273c610df4",
+      "source_evidence_sha256": "82e04e853757edb4063eef58a639a05aa6cbe0bf249eb464997562c6b1b298cd",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fa+b:2": {
+      "en": "he will make smoke the priest",
+      "notes": "Translation follows the dominant contextual rendering of the phrase evidence for positions 2-4. Positions 1, 5, and 6 contain untranslatable characters and are omitted.",
+      "line_id": 50534,
+      "source_hash": "5c924487e904e11c589726dacdfcf30f4b94213af975d04da8542ff51b2bb369",
+      "source_evidence_sha256": "fa19b06bc083515090ce45adcbbc3ef21d9aa44c9ade0a0fa593b956799ee44a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 faf:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and punctuation. No defensible English words survive.",
+      "line_id": 50559,
+      "source_hash": "3839b466554f5155b622c0d8a26c25b26df4a29e6d6852677324b12561487dc9",
+      "source_evidence_sha256": "0e02147fd1bba4e5779f8cb6abccc3028ad3a36b590ca70d9155dd265da53a02",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fag:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and punctuation marks. All visible characters are either damaged or untranslatable independently.",
+      "line_id": 50560,
+      "source_hash": "966afabe204dc3dd0d8acfdddf17b6ec7ed56589a28b9eb93bf770435182a09a",
+      "source_evidence_sha256": "de468c4dcdd588537c1a8f6b36baad4ec526b01b2b51784122994841229d1846",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fai:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 50561,
+      "source_hash": "fe9f42d72e0f7999872eac3c569e6b154bd1471c20dbfb51ac4598d65451b395",
+      "source_evidence_sha256": "5ca19d9ec22e1f90a613f17efcc2fc8480f0765f31fc6d0d4e9c212d00e34242",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fc:1": {
+      "en": "The anointment and he spattered",
+      "notes": "Uncertain characters and reconstruction present in the transcription are not translated. The translation reflects recoverable lexical items only.",
+      "line_id": 50535,
+      "source_hash": "ec7cb3b4bad331137d1b632699b2935138e01adfa87f4edd94c92d274533b21f",
+      "source_evidence_sha256": "736c32cd3e7582835a3fa992c6b02b8f1afdad9bfc53c9528e1dc6d276744e9f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fc:2": {
+      "en": "and the whole articles",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed term (כלי[). The phrase 'all articles' is supported by repeated evidence.",
+      "line_id": 50536,
+      "source_hash": "695e72458ff97ed39d363f223276b26fb8f4d03fc883f04663854725ec123901",
+      "source_evidence_sha256": "5611ccb905519462e33edc7dc08a309d0e81f706570ceb40f88b0b516b77f80c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fe:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary Greek letters (ε) and reconstructed placeholders, with no recoverable lexical content in Hebrew or Aramaic. All visible forms are either uncertain or lack trusted glosses, preventing defensible translation.",
+      "line_id": 50537,
+      "source_hash": "3178d4a8820ce128e8adc9e49988f3aec4481801971485c087f6162af5f496e4",
+      "source_evidence_sha256": "7f80a76f60e9ec29347a86238f7ae2738caa1dbeb49bde0d0adaa23e9a482d15",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fe:2": {
+      "en": "the priest",
+      "notes": "Uncertain characters and punctuation omitted.",
+      "line_id": 50538,
+      "source_hash": "1bd5e22a32e735a72e7854ac6930fd432f3b238c049ef8a14740242920bdf3a8",
+      "source_evidence_sha256": "859571a9d51e70d502947a0e2a30af440134d3bc8a0db99bf444c44805df1227",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fe:3": {
+      "en": "not spread",
+      "notes": "The transcription contains untranslatable characters and damage. The verb 'spread' is reconstructed from 'פש[ ה'.",
+      "line_id": 50539,
+      "source_hash": "b78a23ddac5b1a3eac414b6df3e1ad06ead7239ac86dca6c22f45a73ba4a3b7f",
+      "source_evidence_sha256": "5f3678d7236729c10eff82b242038fa0f5b6bd7a5fca97535d1871e5b16c17b4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 ff:1": {
+      "en": "and",
+      "notes": "The transcription contains two unrecoverable characters (ε) flanking a conjunction (וְ). The unrecoverable characters are omitted from the translation.",
+      "line_id": 50540,
+      "source_hash": "889d4c71123e132d3ff040d50e12e5f184f1b567a8e722955bd7f4536b1ec9f0",
+      "source_evidence_sha256": "817241a168b9b4f85ccf49e95b885bc09b801ff696b01f08e636fb6624775c74",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 ff:2": {
+      "en": "his sons",
+      "notes": "The transcription contains untranslatable characters and a reconstructed suffix indicating possession and plurality. The translation reflects the recoverable material, omitting unsupported elements.",
+      "line_id": 50541,
+      "source_hash": "d77f7b80ca9fff5dfd0e2393d814b8c3245bebd32d6e0cfd3e37b753a79939c8",
+      "source_evidence_sha256": "e95d77c576d42fcb3e4d3a3886c95a40f002929ceb26e63747a404e74ebf2368",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fl:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only untranslatable fragments (ε, #, and reconstructed/uncertain markers) with no recoverable lexical content.",
+      "line_id": 50542,
+      "source_hash": "d898ad863f35449b18a9d6038ba723305eabfb903a70163ba317839b6314dfae",
+      "source_evidence_sha256": "9590f235ed6504f6c6c7e0d9d608c83821895d50603ae8f58e29c66aaec63b6b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fl:2": {
+      "en": "she",
+      "notes": "The translation is based on the reconstructed pronoun 'היא' (she). The surrounding characters 'ε' are untranslatable and likely represent damage or editorial marks.",
+      "line_id": 50543,
+      "source_hash": "0e456db128bd50318caccc28f70096d164a09b8e2b789c618f1a1c0cbe24174f",
+      "source_evidence_sha256": "82a5c28709df63a2a550a45d555577f010df2d9e2c4ad5d31daa75d32642865c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fl:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments (ε, ]מ, ׃) with no clear lexical or grammatical meaning in Hebrew. No defensible English words can be derived from the visible characters.",
+      "line_id": 50544,
+      "source_hash": "efb5b5aa73c7b368ab9689de428807cffb444a158f64177a96b82376dd48e2c8",
+      "source_evidence_sha256": "cb1fd0c9b601ae4538f85792f710130bc98ceb0bf48dc3768db9758ae889c21f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fm:1": {
+      "en": "and <object marker>",
+      "notes": "The first and last characters are untranslatable and omitted.",
+      "line_id": 50545,
+      "source_hash": "124133b44fb389fe86aeee3be0f45e3f884a1499772f4b4c1782545946ab036d",
+      "source_evidence_sha256": "1a06ae416f87e1ca93e84641e5c0169ff80743ec03ba34d5cfa38238c3de506e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fm:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and reconstructions with no defensible English equivalents.",
+      "line_id": 50546,
+      "source_hash": "df3f8d13a8d3192eb8d31a3374d4d01456856a03cbdef9164b536b8bf0ab17b8",
+      "source_evidence_sha256": "babb768df25b5d38ad0b314c9405f787fe7f20228f299114ce5d71238d2fb646",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fn:1": {
+      "en": "you and your sons",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged suffix and unknown characters. The translation reflects recoverable words in order, with 'sons' representing a reconstructed plural form.",
+      "line_id": 50547,
+      "source_hash": "05c4054c8072b25feccb0be7dc2ce6f925c87ff179e83bb90f7e01d21d96fa22",
+      "source_evidence_sha256": "cddcb683b1c13d4b7e11572bd84d281d05562d0afc2d0d5ce15181fc77639602",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fo:1": {
+      "en": "to swing a wave-offering",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed word (נופה). The phrase 'he waved a wave-offering' is supported by repeated evidence, but the translation retains the infinitive form to match the visible morphology.",
+      "line_id": 50548,
+      "source_hash": "a16c9854e522075b771083190fa3c472e25bcfdaf9a0e430ad9a0a00124fbf60",
+      "source_evidence_sha256": "fd32e2a66b651752b4cafca16f336ae46b5e4da6b2f309729426e63bc22fca67",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fo:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and a reconstructed fragment, with no recoverable lexical items.",
+      "line_id": 50549,
+      "source_hash": "4e02c5fa6f3ef4bf05455d9039278692cf909f919fed5661501eee3fdbb69df2",
+      "source_evidence_sha256": "570d3cd03ed832f3c5b6fead7196efa94ba70235fefc7827b10ff0374b58d9e9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fp:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 50550,
+      "source_hash": "fb3493183b243cfeeb2dde03601a984cb264bb21f7469a04d55a76c194c14608",
+      "source_evidence_sha256": "ae166cd18a38982da589d518509f78bfe6d99db56b71977840679bb62ecca526",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fp:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and reconstructions with no clear lexical meaning. The visible characters do not form defensible English words.",
+      "line_id": 50551,
+      "source_hash": "c2178d377bcee4ee47363bb599816b837414a1f06216c822f562fec395300c80",
+      "source_evidence_sha256": "9ab86228c5094c034796f3759e40b238d0433755ede81e782982f82d2a231a8d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fq:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and reconstructions.",
+      "line_id": 50552,
+      "source_hash": "c3d4e28bf4e2bb9d01885692455288049bdd94b8e898831cfbe6c26e54a1fa69",
+      "source_evidence_sha256": "1bb67e61b586912629590f8761b0c2b13a270efdee69ac23f718a93525bd7fac",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fq:2": {
+      "en": "and",
+      "notes": "The transcription contains multiple untranslatable characters and one uncertain token. The only recoverable word is the conjunction 'and' (ו[), which is translated directly. All other elements are omitted due to insufficient evidence.",
+      "line_id": 50553,
+      "source_hash": "3f3b176df093207bca2c5a06ad5c87106d9eb8be8a6c68a9d3a6e327ad0264a8",
+      "source_evidence_sha256": "c2984cbe26d2279f86227f074a323f9e4df61622bb9e9c30eaeb38cd7d7c4977",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fr:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and a reconstructed element, with no recoverable lexical items.",
+      "line_id": 50554,
+      "source_hash": "e44ff2f642ce56892f750cefebaf0e8fec0d7caff3df4f7cdeaaba8561641ee5",
+      "source_evidence_sha256": "c7259987463edfc7ceb94edf44e43500286246b5d95bd0aa08c55d6fbaf5cb0f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fs:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and fragments, including Greek and Hebrew letters that do not form coherent words. The reconstructed and uncertain elements do not provide sufficient context for translation.",
+      "line_id": 50555,
+      "source_hash": "22defcd3d58b650377533fc0abf352f35cac6a729d5b61683b6e8901c50f4d4d",
+      "source_evidence_sha256": "b90b9be09fe7933903ba8c1c24750d935e3772145ec79e690660d9470c62be93",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 ft:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and uncertain marks. No recoverable lexical items survive for translation.",
+      "line_id": 50556,
+      "source_hash": "39d4837a50afb33dd6eb86ea3f850afdee16af45bab225c467aecd77bc9582d6",
+      "source_evidence_sha256": "03011eb1dbdd13fffad7eddd4e9f8b75e827dee4c58e1866150ddeeb6653268d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fu:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable fragments and punctuation marks with no clear lexical meaning.",
+      "line_id": 50557,
+      "source_hash": "cf54efc3625403e1ae5353ba3bafdfc058d126582565299822ee25b57027a5e5",
+      "source_evidence_sha256": "af480d99bd549ff4696679fd6c6ee98af8b68d5876f1bae8565b6b7277fadef2",
+      "source_condition": null,
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "11Q1 fv:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew or Aramaic words, only fragments and punctuation marks. The visible characters (ε, י, ׃) do not form translatable lexical units. The reconstruction is speculative and cannot be translated with confidence.",
+      "line_id": 50558,
+      "source_hash": "7edcee4739c17229d2aceef6df9313d880ca60bd20bf47d216b0b3a1fc199eb3",
+      "source_evidence_sha256": "6a0fdd4bd9c4019736a6585b7fbfee6a6dc7bb39c182451a3300888ec9cca09b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

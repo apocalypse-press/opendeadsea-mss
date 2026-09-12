@@ -1,0 +1,52 @@
+{
+  "id": "7Q2",
+  "label": "7Q2",
+  "name": "7QLXXEpJer",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": true,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 1,
+  "line_count": 1,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 21,
+  "iaa_url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/7Q2-1",
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q2/",
+  "lines_with_text": 1,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q2 frg. 1, EpJer 43-44",
+          "text": "οὔτε τὸ σχοινίον αὐτῆς διερράγη. Πάντα τὰ γινόμενα αὐτοῖς ἐστι ψευδῆ· πῶς οὖν νομιστέον ὑπάρχειν αὐτοὺς θεοὺς ἢ κλητέον αὐτοὺς θεούς;",
+          "source_text": "[οὔτε τὸ σχοινίον]\n[αὐτῆς] δ̣ι̣[ερράγη. Πάντα τὰ γι-]\n[νόμε]να αὐ̣[τοῖς ἐστι ψευδῆ·]\n[π]ῶς οὖν νο[μιστέον ὑπάρχειν]\nαὐτοὺς θ̣[εοὺς ἢ κλητέον αὐ-]\nτο̣[ὺς θεούς;]",
+          "book": "EpJer",
+          "chapter": null,
+          "verse": null,
+          "printed_page": 143,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

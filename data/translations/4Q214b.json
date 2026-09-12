@@ -1,0 +1,237 @@
+{
+  "id": "4Q214b",
+  "label": "4Q214b",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 22,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q214b f1:1": {
+      "en": "kind from",
+      "notes": "The transcription contains untranslatable characters (ε) and a reconstructed fragment (כי[). The phrase 'kind from' is based on recoverable words, but the overall meaning is uncertain due to damage and unclear context.",
+      "line_id": 7607,
+      "source_hash": "f2f2fe99c4f707a44292ac9b580109881e32d8299486e94e07f562f784078d99",
+      "source_evidence_sha256": "4f2f4f2c2c81d84f100fc01d2ec9e36197231548774892e8abd76f06379ee789",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f1:2": {
+      "en": "all heart",
+      "notes": "The transcription contains uncertain and unknown elements, but the phrase 'all heart' is supported by repeated phrase evidence.",
+      "line_id": 7608,
+      "source_hash": "04f7a8984b407d8c189f16444cd59d1cb71e4efbecbe64e8c4402f560523b277",
+      "source_evidence_sha256": "0d3d64fd646a652c0389ced84486025532116d0571c12f19877ede1be8a69bb2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f1:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain fragments with no defensible English translation. Visible characters include Greek epsilon (ε), Hebrew ד##י#? (possibly relative particle 'di'), and כ##ו?ל# (possibly 'kol' meaning 'whole'), but none form a coherent or translatable unit.",
+      "line_id": 7609,
+      "source_hash": "0eab4408425d8d45bf81232ebabc6cf46ee882fe95080271a4b49dc3907b6e66",
+      "source_evidence_sha256": "793467de3790dc5eb1c4af75e97d280aa07990d247c35d31ed45a9cb5b348152",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:1": {
+      "en": "men prospering",
+      "notes": "The transcription contains uncertain and reconstructed elements, including an unknown character 'ε' and damaged forms. The verb 'צלח_1' is reconstructed and uncertain, but its gloss 'be strong / prosper' is used. The subject 'עעי ]ן#?' is uncertain but interpreted as 'men' based on morphology.",
+      "line_id": 7610,
+      "source_hash": "b07046c643880873937bf8f407f1f606733971686e1747cbc74fc323e3ab4725",
+      "source_evidence_sha256": "ce4e65484126661f6378714b3428c34647ebbec110b6c87389910e08628c9e4e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:2": {
+      "en": "And attend to them from the worm and in then ascend they as Dan I saw to Abraham",
+      "notes": "Several words are uncertain or reconstructed: 'לקדמין' (position 4), 'א' (position 7), 'אדי' (position 10), and 'אברהם' (position 18). The lexical glosses for 'לקדמין', 'א', and 'ארי' are unclear. The translation follows the visible morphology and recoverable words, preserving the structure despite uncertainties.",
+      "line_id": 7611,
+      "source_hash": "070895b4361884b1f9a8897b029548a9720420ea8b5e90638b613fdbf2adf642",
+      "source_evidence_sha256": "01922c8de28399466cb4afb9ba453bc8ac7400e2f87c9cdf50eb0a3bfb7c4c33",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:3": {
+      "en": "Father, warn from two plus ten eyes he said to those who see to take up from the altar",
+      "notes": "Uncertain reconstruction at positions 9, 10, 14, 17. Position 3 is an untranslatable punctuation mark. Position 8 has no trusted gloss. Phrase evidence supports 'two plus ten' (positions 6, 7), 'he said to' (positions 9, 10), and 'take up from' (positions 14, 15).",
+      "line_id": 7612,
+      "source_hash": "eabc913806e8b7ef0a9e2a878bdc7e0c6f7aa15827d3019cbe86925fa895fb33",
+      "source_evidence_sha256": "ba2870c244f478aacdcfcb4d1d48b6f92ce405061980bfabb9d3d0c06a393621",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:4": {
+      "en": "The scent of their fragrant ascent, and these names: cedar, and, and, and the unknown, and the unknown.",
+      "notes": "Several words are uncertain or reconstructed, including 'תננ׳הון', 'בשים', 'ס#ל##ק', 'אל##ן', 'שמ##ה##[ ת׳הון', 'ארז', 'דפ ]רנ', and 'סיגד#'. The translation attempts to preserve the structure and content of the original text, but some parts remain unclear.",
+      "line_id": 7613,
+      "source_hash": "c3f3c060ce9ed41b7b3f02160fc13b9c7495073648ce81aa7fcb3acd8e2ed9f1",
+      "source_evidence_sha256": "102d6797d8d838472fa182c6c910fabac99b4678d9e15be8b09386f79238e2cf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:5": {
+      "en": "And Atul and run down and Orn and juniper and Takak and and oil and and Adas and",
+      "notes": "Several words have uncertain meanings, including 'Atul', 'Orn', 'Takak', and 'Adas'. The text is fragmented, and the translation reflects the visible lexical items without adding conjectured connections or subjects.",
+      "line_id": 7614,
+      "source_hash": "6ba218248df79d5417b3c5b4bf32c1b97538ec264759c4e56a42a8342cecf82b",
+      "source_evidence_sha256": "1f37155fa748430880cea2d4fcde7ead54ebf2a58848a457d8bb54287769a488",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:6": {
+      "en": "The temple, these they who said to those who see to take up from underneath",
+      "notes": "Significant uncertainty due to damage and reconstruction. Phrase evidence suggests 'he said to' and 'take up from', but the overall syntax is fragmented. Untranslated elements include uncertain particles and a possible feminine singular noun 'עלת' with no clear gloss.",
+      "line_id": 7615,
+      "source_hash": "712bb0093482e1cfb690323a8ce9da47d855af7b85c9345885713aadc522bd01",
+      "source_evidence_sha256": "960afc6bef4b8533a745b7039bcd4b97409237637c652c21bdd3c4a05f99fb33",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:8": {
+      "en": "And behold in then you let loose to toss blood upon the walls of the altar and return your hands",
+      "notes": "Uncertain elements include the preposition 'upon' (position 10), the noun 'walls' (position 11), and the particle 'and' (position 16). The verb 'return' (position 16) is reconstructed. The lexical gloss for the verb 'toss' (position 7) is ambiguous, and the glosses for positions 9, 11, 13, and 17 are uncertain or unavailable.",
+      "line_id": 7617,
+      "source_hash": "89d2108f062668c04587b4b06bc22b0a9d6b3cb4af18972f78fc6d0235999dc3",
+      "source_evidence_sha256": "78576c038c1495da131d204fab80a1e7e461c8f89fe0caf068b6caa8ab9593c9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f2_6i:9": {
+      "en": "And your feet from blood and loosen to ascend the wing let loose the head",
+      "notes": "Several words are reconstructed or uncertain, including 'wing' and 'head'. The particle 'א' and the unknown character 'ε' are omitted from the translation due to uncertainty. The phrase is fragmented and its syntax is unclear.",
+      "line_id": 7618,
+      "source_hash": "a1d29bcee0cbc025c772dad3b9bbeb98e8e07373b61dcb1d7083b6121033f4dd",
+      "source_evidence_sha256": "18edc80a683633c1a2f6c937b9859084a0d41a292a3d3ecd9909a250d7214978",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'ε' in an Aramaic context, with no recoverable lexical content.",
+      "line_id": 7619,
+      "source_hash": "5053f42510f2f360faadf1f2e7e5b20ecdde4443badc9c57f87c56db4db23429",
+      "source_evidence_sha256": "e2b7a67bd29dd5c445e4fd53e0717cd479c2aca79f3ad40931ad626b4c6b512b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'ε' in an Aramaic context, with no recoverable lexical content.",
+      "line_id": 7620,
+      "source_hash": "4415e722a624050180ccabe6343fff0af7d48e134244cde67132f3889037d71e",
+      "source_evidence_sha256": "bbb4b5c41442dd3bb219042a269b00dd5325cab065dc235034349666e2778ac1",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of damaged and uncertain fragments (כ##[ε) with no defensible English translation.",
+      "line_id": 7621,
+      "source_hash": "13c43179a3aa74565ae9c184a3de2f997bf3ce57fdb2d24bca5e88003284c4f8",
+      "source_evidence_sha256": "794b34fad26dffb49cf081bbed656c8b1b46c8f988078c60961c14af0c50da72",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:4": {
+      "en": "heart",
+      "notes": "The transcription is fragmentary and uncertain, with a reconstructed word 'לב' (heart) and an untranslatable character 'ε'. The translation reflects only the recoverable lexical item.",
+      "line_id": 7622,
+      "source_hash": "429a638e146ff65335bb996a2c3cf61b8cac333294d6cf3e9455a4d204d4dc50",
+      "source_evidence_sha256": "a47858f7fc49a67c87b07665ca1ec987e7c6bd78eaada5eaff6c97e0c2c207b7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains only fragmentary characters (א[ε) with no clear lexical or semantic content. The first character is a reconstructed aleph, and the second is an unidentifiable symbol. No defensible English translation is possible.",
+      "line_id": 7623,
+      "source_hash": "122fcc289a086e0d68804ce1baf62756d71babbb4980ceaf3ddea082ba1cb8c0",
+      "source_evidence_sha256": "e7f4c7686fec7593c26cfc74d2c59c0bbc6dc75f1dee1b3179928cbefef03579",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f6ii:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains a Greek letter epsilon (ε) and a Hebrew/Aramaic paragraph separator (׃), neither of which can be independently translated into meaningful English.",
+      "line_id": 7624,
+      "source_hash": "bfacd8cd80ec9b33d0e706c6e55fd9b4585cbbbda45a5788afab60b39ff8562d",
+      "source_evidence_sha256": "88a4ee6d7924cee2617806c7f9d6b331f11f3d8d39f7b8017b62cfd9adaa2893",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f7:1": {
+      "en": "from all flesh",
+      "notes": "The translation is based on the visible transcription and phrase evidence. The particle 'מן?' is translated as 'from', and the phrase 'כ#ו?ל## ב#ש#ר#[' is supported by repeated phrase evidence as 'all flesh'. The final characters 'אε' are omitted due to uncertainty and lack of translatable content.",
+      "line_id": 7625,
+      "source_hash": "0d62145df7eec6ee6650ecb6c2d520e8fd14707417c4d2b44789b194fd88609f",
+      "source_evidence_sha256": "53790c47e1611dd45c61a25e16617175e689ad42a76f21d77aa733a1c01fc915",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f7:2": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains heavily damaged and uncertain characters with no clear lexical or syntactic recoverable content. The only translatable element is a reconstructed relative particle (ש##[), but it lacks context for meaningful translation. All other elements are either unknown or too damaged to interpret.",
+      "line_id": 7626,
+      "source_hash": "bf2b0e90a2e1959823e96b66d8fde23bc45d2ca7ac345c145245b3bbd3fffe00",
+      "source_evidence_sha256": "8fb714031e8a41ed4b59214430aa6c10ce28ef562bb073db9d7f56407e9d43d3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f8:1": {
+      "en": "There is the whole price",
+      "notes": "Uncertainty in transcription and reconstruction of several words. The translation is based on recoverable lexical items and their context-free glosses.",
+      "line_id": 7627,
+      "source_hash": "2da61072238a790ab973304bbc532325a8d46d06b04f0899955aa64a7be6c31c",
+      "source_evidence_sha256": "d845cec8099b200996dc0d342f8b8be3d837d203ad38e5757a3cfdd89e27c880",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f8:2": {
+      "en": "those who are hidden from",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and unknown elements. The translation is based on the recoverable words, but the overall meaning remains unclear. The word 'טמרי' is translated as 'hidden' based on its morphology, but its exact sense is uncertain. The particle 'א' and the suffix 'מנ׳ה' are translated as 'from', but their relationship to the rest of the text is ambiguous. The reconstructed and unknown elements are not translated, as they do not provide sufficient information for a defensible English rendering.",
+      "line_id": 7628,
+      "source_hash": "f2b90c50f8808fd8d955888c142326e09cd82dd7f5ba9194d3b09faeac0e12a1",
+      "source_evidence_sha256": "cb3580097d08e6575adfcefd0a750145140dbd6774e85132a0db2f3d8ae4161f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q214b f8:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible lexical content, with only fragmentary symbols and punctuation marks surviving.",
+      "line_id": 7629,
+      "source_hash": "a52faf402a820aca293c378b50251c80afe3f0bbc01590e7810e31605b7ec430",
+      "source_evidence_sha256": "0b3e74603caf991d82be6bfbfedda3a1ed35ff021fa4b4a0ead17c05a81a9bfe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

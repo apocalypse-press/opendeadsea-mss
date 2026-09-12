@@ -1,0 +1,48 @@
+{
+  "id": "7Q5",
+  "label": "7Q5",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 4,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q5 frg. 1 line 2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of two uncertain and incomplete Greek characters (τῷ and α) with no identifiable lexical or grammatical meaning. No defensible English translation is possible.",
+      "source_hash": "3277c966b0eca9b2b3ad05d533c577dd627c1c4a6e854cfe557663d6381b0b6e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q5 frg. 1 line 3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment consists of three Greek words with no trusted gloss or contextual evidence. The characters 'η', 'καὶ', and 'τω' are uncertain and cannot be translated independently. No defensible English words survive.",
+      "source_hash": "35ce00a85fb77eca83c215e524fac49891008b07a5a74dd9827d811e0e811205",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q5 frg. 1 line 4": {
+      "en": "[no recoverable text]",
+      "notes": "The Greek transcription 'ἐγέννησεν' is a reconstructed and uncertain form with no trusted gloss available. Its meaning cannot be confidently determined, and no defensible English translation can be derived.",
+      "source_hash": "2f91fe7e77b4a579e04316d63fdffadb2a3153f78a183964ed7001d282e8424c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q5 frg. 1 line 5": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription 'θηεσ' does not provide sufficient information for a defensible translation. The word is uncertain and lacks clear morphological or semantic context.",
+      "source_hash": "8f32c03b10e4bebc18bd76a5c9c20423d2dad04d668c41b0b421d641c56424f8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

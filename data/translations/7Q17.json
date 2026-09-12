@@ -1,0 +1,24 @@
+{
+  "id": "7Q17",
+  "label": "7Q17",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 1,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q17 frg. 1 line 1": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'α' with no recoverable meaning or context.",
+      "source_hash": "e1908acd02d615f555314d338abd8e23bb1290a0bdf2edf3923cc4cefb8fb756",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

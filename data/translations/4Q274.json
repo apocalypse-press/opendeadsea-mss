@@ -1,0 +1,537 @@
+{
+  "id": "4Q274",
+  "label": "4Q274",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 52,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q274 f1i:0": {
+      "en": "not",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The second word 'אל' is translated as 'not' based on its lexical gloss.",
+      "line_id": 11288,
+      "source_hash": "dd36ee1a8845a68310b76e1072a0ea7c20a8cd71f2f36e2e5178dd348823b496",
+      "source_evidence_sha256": "76e7107d70261e2e29c0f052fc358a530cf69df0c27abcffedfc48296eb4f591",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:1": {
+      "en": "He will defile to fall the supplication, a couch of grief, and he lies down and a seat, sighing, he sits. Alone to all the unclean, he sits and remote from",
+      "notes": "Uncertain terms: supplication, couch, seat, remote. Reconstructed terms: grief, lies down.",
+      "line_id": 11289,
+      "source_hash": "e8f5a6ea66e372c2f60e03dba9d8f53759e912b583bb168633c6e6a208a38da6",
+      "source_evidence_sha256": "959856c8f603c771470e34e9b904f2da0b011be3a5163f6ab641c936e8c7f084",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:2": {
+      "en": "The purification of two plus ten in cubit, speak to. And sunset north to all the house, seat sits remote as the measured stretch this.",
+      "notes": "Uncertain elements: 'teen (position 4), in (position 5), speak/push back (position 8). Phrase evidence supported 'two plus ten' and 'speak to'. No recoverable text for two unknown punctuation marks (positions 10, 24).",
+      "line_id": 11290,
+      "source_hash": "0140a435c75d47ddbf29537e7bd50e7f165799155bfd27c78f5e62f404a06540",
+      "source_evidence_sha256": "6948dc43c3f4054ec2625fbf112a0eb55f11d388b3c092ce82fc355fd6f28fa3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:3": {
+      "en": "A man from all the unclean who touches in it and washes in water and washes his garments and afterward eats. That he who said unclean unclean.",
+      "notes": "Positions 6-8 and 19 are reconstructed. Position 8 is uncertain.",
+      "line_id": 11291,
+      "source_hash": "5c87f0aca522d7858d85d3cab7c59227a90d6faee8a1c82a3b620e820b3227c1",
+      "source_evidence_sha256": "827f6c6716d412fcf47d2b55444493f361f5e0665ae60d49f920e00d9d01d094",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:4": {
+      "en": "He will call all the days of being in the stroke and the flowing blood to the seven days not to touch in the flow and in every vessel which touches it and lies down",
+      "notes": "Uncertain elements include the infinitive construct 'being' (position 4), the preposition 'in' with a damaged suffix (position 5), the noun 'stroke' (position 7), the verb 'flowing' (position 11), the relative particle 'which' (position 25), and the verb 'lies down' (position 31). The phrase 'the seven days' (positions 14-16) and 'all the days' (positions 2-3) are supported by repeated phrase evidence. The translation avoids adding unlicensed pronouns or connectors and preserves the visible syntax.",
+      "line_id": 11292,
+      "source_hash": "bda30bc7ced1ee9474a25fd73f42432d1684d65c63298a147081380b142c5d78",
+      "source_evidence_sha256": "ef03ea60fa625af12045fbac80821d9afb3ab6d4b1f6c109abdf1284a7511108",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:5": {
+      "en": "upon it (or) which he will sit upon it and if she touched she will wash her garments and she washed and after she will eat and in all strength not mix in seven",
+      "notes": "positions 21-22: reconstructed. positions 8,22: uncertain",
+      "line_id": 11293,
+      "source_hash": "64687c385dd26d5c1e14e8f5974bce0be3312b9a3bbbc90bb4de82c5af3d1ea2",
+      "source_evidence_sha256": "25607cc9fdb1447ec0b607c37ff5cc3104c0b0e39751828a34612d2e2827df8e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:6": {
+      "en": "The days in the way that will not redeem the camp of the holy ones of Israel. And also do not touch any woman who flows blood for many days.",
+      "notes": "Uncertain elements include the reconstruction of 'ל[ ו ]א##' as 'not', the verb 'ת#ג?א#ל' which could mean 'redeem' or 'pollute', and the phrase 'מח##נ#?י#?' translated as 'camp'. The phrase 'אשה#[ זב ]ה##' is reconstructed as 'woman who flows' with uncertainty. The phrase 'ימים רב[ ים ]' is supported by repeated phrase evidence as 'many days'.",
+      "line_id": 11294,
+      "source_hash": "a2f2f12bd7453980be8c8bbbcbfd8c2e1bb472c5ff3c7350cab49d1cdd1e2a19",
+      "source_evidence_sha256": "d886095de0e08744251bcdc9414e3ed20e1e5d4d4802d32549ddf393545a0b55",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:7": {
+      "en": "And the counting, if male and if female, not to touch in flux, unclean in her unwellness of menstruation, that if she is clean from menstruation. Behold blood.",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'discharging it will be unclean' is supported by repeated evidence for positions 13-14, but is not directly reflected in the translation due to the conservative approach. Uncertainty in the transcription is noted for positions 5, 7, 10, 22, and 27.",
+      "line_id": 11295,
+      "source_hash": "cafad98b1971da68662922bdd9d24e86b66277ab3eea51f604eedd23afd8e6a0",
+      "source_evidence_sha256": "de3567d88ab00c6ec928ee61b2011fb9963cc751f290ea6042c06b5adf1d2f33",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:8": {
+      "en": "Menstruation as a flux, and whoever touches it; and if she goes out from the man's lying down of seed, he will be unclean. The man who touches in Adam from his whole.",
+      "notes": "Uncertain reconstructions and damage affect the relative clause (position 6), the verb 'go out' (position 12), and several prepositions and particles (positions 27, 28). The translation omits unrecoverable characters and assumes a coherent but uncertain textual flow.",
+      "line_id": 11296,
+      "source_hash": "b30e0768bf64577b3a06b4801cf1772c5225aa3ebee2d77c363dfdfa42c8c320",
+      "source_evidence_sha256": "8b33461c2d67b08bb9d7f522ef9a2fcf793a6e6d913f0f8ddb0e20ffe5a0b687",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1i:9": {
+      "en": "These unclean ones in seven days of his purification shall not eat as one unclean to a corpse of the human and washed and laundered and after",
+      "notes": "Reconstructed text in positions 8, 15, 23. Uncertain gloss in position 19. Phrase evidence supported 'seven days', 'the day his purification', and 'unclean to a corpse' as contextual renderings.",
+      "line_id": 11297,
+      "source_hash": "0b0144c188849dc3125a1aa0183844f291b6f08c2615c868d96e975219b8c0d6",
+      "source_evidence_sha256": "1d2ca40bc307b7b7fd2fecb46a948eaebe5758ae7b5388faa8611ed93df1ddf4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1ii:1": {
+      "en": "he will eat",
+      "notes": "The transcription includes a reconstructed verb form 'יא[ כל' (position 1) indicating 'he will eat'. The following characters '׃ε' (positions 2-3) are untranslatable and likely represent damage or editorial marks.",
+      "line_id": 11298,
+      "source_hash": "7e13e36b3e1231dc6654f73c279d27de7492172219f79131c3411db3d84b9db7",
+      "source_evidence_sha256": "99d957991c1bc29fd0d79b5632903529dced05d243183e6ff06449c3ffccb7c8",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1ii:2": {
+      "en": "and elder",
+      "notes": "The transcription includes a damaged lexical unit 'שב##[' with a reconstructed form 'שׁב #' glossed as 'elder'. The final character 'ε' is untranslatable and omitted. Uncertainty is noted due to reconstruction and damage.",
+      "line_id": 11299,
+      "source_hash": "6e450c3811d3fea57725c12f502712bf33bcbba5eecc871ed03b2306777d72e3",
+      "source_evidence_sha256": "040c4c1302aeabd512aac7a63a2323ea692138866cde718d284a4bb43ff73c75",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1ii:3": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter epsilon (ε) with no clear Hebrew or Aramaic context. No recoverable text can be defended.",
+      "line_id": 11300,
+      "source_hash": "729f0ba129f63e88f1d81af733f80965dc4e889a45918cab3c83a41b4d41fdd9",
+      "source_evidence_sha256": "aa62a0a9b9c61185ceed90fccc96b2516a39c2d8b29b6a7d638f8a43b4b0d05d",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1ii:6": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists of a single Greek letter 'ε' with no clear Hebrew or Aramaic context. No recoverable text can be defended.",
+      "line_id": 11301,
+      "source_hash": "d299395c88f5a716f130e5b9f71f283f34c7230b36f5f5b1a195152e1e0a2933",
+      "source_evidence_sha256": "dd697c6ce9d92b7ecbd275bd58211c85137fb4da8b92b772f048d08811e0a256",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f1ii:7": {
+      "en": "and",
+      "notes": "The second character is untranslatable; it may be a damaged or incomplete letter.",
+      "line_id": 11302,
+      "source_hash": "f73b5e2ff57693d9d25761021b8b93eb3f4a3aa8c9590c27b4351f0961759db7",
+      "source_evidence_sha256": "c2f02fff0d9d70eefb2293bb1de11feae8ef0f8601d390bea9ee2e01a1a21566",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:1": {
+      "en": "As which he will spatter upon the first and washed and he washes beginning",
+      "notes": "Uncertain transcription and reconstruction in multiple positions. Phrase evidence supports 'he will spatter on' for positions 4-5. Translation conservatively retains all recoverable words in order, but syntax is fragmented and uncertain.",
+      "line_id": 11303,
+      "source_hash": "5e7ae680ab5ee4f19eafda1867d5c43b86bc68ec8d188e4b44576907ffe0e0e1",
+      "source_evidence_sha256": "9641965c5692b14207377ca610e5906a1d19debec4e751c6651828eb8296bcf0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:2": {
+      "en": "He may eat, and if he whirl over the seventh in the day of the sabbath, not spatter in the sabbath, that",
+      "notes": "Uncertain elements include the verb 'dance' (position 5), the article 'the' (position 11), and the noun 'sabbath' (position 12). The phrase 'the day of the sabbath' is supported by repeated evidence, and 'let them whirl over' is partially supported for positions 5-6.",
+      "line_id": 11304,
+      "source_hash": "9eff5cc5beaa3933c9d0d4e46e099de2e6acaf0fe4129c0f8ef539dd32b91df0",
+      "source_evidence_sha256": "b66793497496c8c1bc48ed405606cdfa1f4120dda2b98efe1248037060f16f15",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:3": {
+      "en": "He said, 'Guard the Sabbath: only do not touch purification until it is changed.'",
+      "notes": "The transcription contains uncertain and reconstructed elements, particularly in the object marker 'את' and the particle 'ה##'. The phrase 'he said guard (et)' is supported by repeated evidence, but the exact sense of 'guard' is uncertain. The translation conservatively retains the structure and recoverable words, with uncertainty noted here.",
+      "line_id": 11305,
+      "source_hash": "acaf7e8768e9f7dc44ad085b9b879beb401394093ed60cc49b7d4fa8d910b9b1",
+      "source_evidence_sha256": "7dc3d60b79aa2819c62d920f250e456353d362f8898c522083e467044dfb4832",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:4": {
+      "en": "All who touch in the lying down of the seed from mankind until all articles will dip and the [one who] carries (et)",
+      "notes": "Uncertain reconstruction of initial 'כול##' and final 'אות#׳ו?' markers. Phrase evidence supports 'all articles' for 'כול כלי' but context is unclear. 'נושא אות#׳ו?' rendered as '[one who] carries (et)' based on dominant pattern, but object marker is uncertain.",
+      "line_id": 11306,
+      "source_hash": "b9fde026958671364a7d501db87ae4b949a0c5aef14ae5afb50fb1ae70f53996",
+      "source_evidence_sha256": "e6baaecde6a598203fa51d43f7a5254e7de048fda37f75847b8f0ee4b27943f8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:5": {
+      "en": "He will dip and the garment which will be upon him and the tool which he will lift will dip",
+      "notes": "The phrase 'which will be upon him' is a reconstruction based on repeated phrase evidence. The verb 'dip' is uncertain due to damage in the transcription.",
+      "line_id": 11307,
+      "source_hash": "a152fc56b0288386791b2348992f8b7e90d551ee9b5687b56c8a17254c06ec3d",
+      "source_evidence_sha256": "755ad4e53027b7ccd28d490e08de8649b44bae7c7782adba41db39c8831c52fd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:6": {
+      "en": "In waters and if in the camp a man will be who not it will reach hand and washed",
+      "notes": "Uncertain transcription and reconstruction in 'waters' (מי ]ם##), 'overtake' (השי?גה), and 'wash/trust' (רח##[ ץ]). Phrase evidence supports 'not it will reach hand' for positions 11-13. No high-confidence constraints alter visible variants.",
+      "line_id": 11308,
+      "source_hash": "59952f700e36884bce962f84eee7ca2829b30400a46cd3598cbc66606a14372e",
+      "source_evidence_sha256": "647ee9191b61745a71cf7b51f55bdbb7a728e90ae54b717d1c3ca797bd703f08",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:7": {
+      "en": "And clothe him with the garment which has not been touched by it. Only do not touch it with the bread. And the touching [no recoverable text]",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'not it will touch (in)' is supported by repeated evidence for positions 7-9. 'Do not touch (in) my' is supported for positions 12-14, but 'my' is omitted as unlicensed. The final verb is partially unrecoverable due to damage.",
+      "line_id": 11309,
+      "source_hash": "b054ba66c4a697252694a8837272d8edd93b902c3599c01ef6236977e9715de3",
+      "source_evidence_sha256": "747f7992e59f5004c9e2c95de78609aa32ed70ff6c68c47d321406c63ce80b40",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:8": {
+      "en": "[in a] couch and [in a] seat if not touched in [a] garment and washed in water and if",
+      "notes": "Reconstructed and uncertain terms include 'couch', 'seat', and 'garment'. The phrase 'not touched in' is supported by repeated evidence. 'Washed' could also mean 'trust'.",
+      "line_id": 11310,
+      "source_hash": "d5907385704d5019020b2dc83da905979696a0e6da80a5fbf9913cb361fc9a18",
+      "source_evidence_sha256": "5ed95cf048808d1bdca1f1664307d8437ac72ecfb067cfe77b0113b5310474c1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2i:9": {
+      "en": "He touched in his garment and washed, and for all the holy articles he will wash, a man in water",
+      "notes": "Uncertain reconstruction at positions 12 and 13. Phrase evidence suggests 'in clothing' at positions 2-3 and 'the articles of the holy place' at positions 9-11.",
+      "line_id": 11311,
+      "source_hash": "5a1ec5627a1980993c324826681301b85091d306dcbc7beb10fdd118ef67bf09",
+      "source_evidence_sha256": "cf75a777a908eaae257c1b851f3d4ac4c6fa0183dd2c408eff5044c402f39d65",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:1": {
+      "en": "his flesh. And thus",
+      "notes": "The final character 'ε' is untranslatable and omitted.",
+      "line_id": 11312,
+      "source_hash": "6f1adf34f584c263afa3d9efe88595238de179e84cdc89290d0d899e6d32c556",
+      "source_evidence_sha256": "3c77cb661188ff0b1bcdd003c163d2366d13682f5fd7cef8a4ee5acf8dd74a14",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:2": {
+      "en": "And if",
+      "notes": "The final character 'ε' is untranslatable and omitted.",
+      "line_id": 11313,
+      "source_hash": "f164e2739ee10e649d16844cefb1053d92db3bf426a1569f033f3fea7cb86567",
+      "source_evidence_sha256": "2024733d0253d069abfdcc6062e46cb17359058c703382a930609ba9521e0fc1",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:3": {
+      "en": "he said",
+      "notes": "The transcription includes an uncertain character 'ε' at the end, which cannot be translated independently and is omitted here.",
+      "line_id": 11314,
+      "source_hash": "3f510cba80281b0c3cc4fb7bb0e861ed12f8f85164e6acb5110b71390ec81986",
+      "source_evidence_sha256": "2a564a25ec8c0821d975cec19dfec5a9b41f3300d0d06cea907e00301d29af15",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:4": {
+      "en": "fresh",
+      "notes": "The transcription is heavily damaged and reconstructed, with only the adjective 'fresh' (feminine plural) recoverable. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 11315,
+      "source_hash": "f6dd9b14ff67ba6cf311bef427083b4ef4160b901288681369365cb1c1356f9a",
+      "source_evidence_sha256": "81245ff05ac4be58205218d764dd05116b3b7c158e98f110b9ed4d3d8c6574c7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:5": {
+      "en": "swarming creature unclean",
+      "notes": "The transcription is damaged, and the second word is reconstructed with uncertainty. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 11316,
+      "source_hash": "11e8d1b264727d8c0d1e2e177bf2932e6210c37c6113158f3b4cd8f451f50f49",
+      "source_evidence_sha256": "fe265a68ed4dd2cc575735e8c8b657d6413e0f9292b8ab2e357f38349b72479d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:6": {
+      "en": "and the touching in",
+      "notes": "Uncertain reconstruction and transcription damage affect the verb and preposition. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 11317,
+      "source_hash": "e9b8c962c5f2eb1c87a4b51c3df3eb97d3720a950574985b607a4956a23358d6",
+      "source_evidence_sha256": "440dd25cb66d9c36d091c761f528aade932ba523009ebc6290bcb835c8ddfd69",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:7": {
+      "en": "and all",
+      "notes": "The transcription includes a damaged character 'ε' at the end, which cannot be translated independently and is omitted. The word 'כול' is reconstructed and uncertain, but translated as 'all' based on its visible form and lexical gloss.",
+      "line_id": 11318,
+      "source_hash": "1e5f5b2bdb9a3e0d8cd9aaac413566b2d18997b8e3a20a7f06eccd109dee1488",
+      "source_evidence_sha256": "517f2f37214bd8186766aa3d017e709a22a6ac556392038c647114c5cd6f8d0e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:8": {
+      "en": "And if [no recoverable text]",
+      "notes": "The transcription contains damaged and uncertain elements, including a reconstructed word and an untranslatable character (ε). The translation reflects the recoverable particles 'and' and 'if', but the remainder of the text is irretrievably lost.",
+      "line_id": 11319,
+      "source_hash": "3a7c88b5c4b33372faf8f6b1fa3e86c2c90f417207bc93ebbefb5a7f23ecbf3f",
+      "source_evidence_sha256": "f0490292a0a8eebd64c369a2d2b8100ec4817af8b75ce83c25c151c593646821",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f2ii:9": {
+      "en": "Blessed [no recoverable text]",
+      "notes": "The transcription is damaged, with only the word 'Blessed' (אשרי) clearly recoverable. The remaining characters (י[ and ε) are incomplete or unclear, and the final punctuation mark (׃) is not translated. The reconstruction of the text is uncertain, and no additional context is available to clarify the intended meaning.",
+      "line_id": 11320,
+      "source_hash": "56fcdace0f9c7efebd3c2baf0f199ea6c474d9dcf21b227de6c58a1a808464d6",
+      "source_evidence_sha256": "fa2ecaa44265ce0a6ebb8ac3c34e3fca957caf2db37799377143f6dc757a1943",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:1": {
+      "en": "in [uncover / reveal] god <object marker> the pupil of his eye because I called",
+      "notes": "Uncertainty in transcription and glossing affects positions 1, 3, 5, 7, and 8. Position 1 is untranslatable due to damage. Position 3 is uncertain due to damage and ambiguous gloss. Position 5 is uncertain due to damage. Position 7 is uncertain due to damage and ambiguous gloss. Position 8 is uncertain due to damage. Phrase evidence and semantic constraints were used to resolve ambiguities where possible.",
+      "line_id": 11321,
+      "source_hash": "b99eeb1af630f96606f94dcd7f4a54ca53816788f189d2bb19de5b301cdbf0fd",
+      "source_evidence_sha256": "f68ff4c2421ddb6345f1b96bbf7bce3c3879c77a5d23a9504b5fe6acc1720fdd",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:2": {
+      "en": "to their faces and the whole of their portions",
+      "notes": "Uncertain reconstruction and damage throughout. The initial 'ε' and final 'ים' are untranslatable fragments. The preposition 'לְ' is reconstructed. The noun 'פָּנֶה' is uncertain but visible morphology indicates plural. The conjunction 'ו' is clear. 'כֹּל' is singular masculine. 'חֹק' is reconstructed and plural, with uncertain suffix.",
+      "line_id": 11322,
+      "source_hash": "1b2d2113a923071a4bf99c14f9f41b2f20b27bac35166431021bbf587a33a5f9",
+      "source_evidence_sha256": "26d425b5196e59fedada9591621c8371c391fc474d50dfc3210ea23a08aa2520",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:3": {
+      "en": "to eat",
+      "notes": "Most text is damaged or uncertain. Translation retains only the recoverable verb form 'to eat' (לְאָכֹל), with reconstruction and uncertainty in the source.",
+      "line_id": 11323,
+      "source_hash": "e683effcc39a2e46ab91c208c216eda18fc07d6d4aa53a0bdc31dca57b1a2001",
+      "source_evidence_sha256": "9d49127b74e478295c8f85f6a5c3b114c3d13b07128751b92370764d96a98b55",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Hebrew words, only fragments and uncertain reconstructions.",
+      "line_id": 11324,
+      "source_hash": "b0d6d166ff720e3ca360c791298345352a72665d1b2a8b071df458e528b31244",
+      "source_evidence_sha256": "648993bdfd87db154707514e7d3919c0d4f71eeb09e2ff508c8bd58a5472a409",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:5": {
+      "en": "he and she unclean",
+      "notes": "Uncertainty in transcription and reconstruction affects positions 2, 3, 4, and 6. Phrase evidence suggests possible connections but does not override visible morphology. Omitted untranslatable characters and retained recoverable words in order.",
+      "line_id": 11325,
+      "source_hash": "134663309981f273328e4531388fea2b94ed39da48cae1fba808141a1b45babe",
+      "source_evidence_sha256": "1e6517b9e6e6f0c4fa6dcdcd9cecccabc2e37d444baae1a2401ea75d99a5cfa7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:6": {
+      "en": "If he does not go out from the butler, he may eat in purification and all",
+      "notes": "Uncertainty in the reconstruction of 'מ#שק׳ו[' (butler) and ']יוכ#ל##׳הו' (may eat).",
+      "line_id": 11326,
+      "source_hash": "6e0bc576f1cf1c4659b52d2d1972ae8c2172914a326f338f3521baf3f8e0d6c2",
+      "source_evidence_sha256": "497bb0f1b488ea1d307e0062abf4b2275523e8e9e9ac1742baf066f4b4d51d5c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:7": {
+      "en": "who will squeeze and go out butlers and not eat a man",
+      "notes": "Uncertain reconstruction of 'which' (position 1), 'butlers' (position 5), and 'man' (position 9). Phrase evidence suggests 'eat everyone' for positions 8-9, but the visible morphology of 'a man' is binding.",
+      "line_id": 11327,
+      "source_hash": "fc437b86afd713897652edf84000d678014b9245ac83d09654d990c7c861b079",
+      "source_evidence_sha256": "f760e591dc39ae8c8cbf22b75ae1d09889146056926fb30a056b2d5e4e6d4c77",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3i:8": {
+      "en": "If he touched the unclean among and even from the greens",
+      "notes": "Uncertainty in reconstruction and transcription affects 'even' (position 7), 'from' (position 8), and the final segment (positions 11-12). The phrase 'the unclean among' is supported by repeated evidence but remains tentative. The final segment is untranslatable due to damage.",
+      "line_id": 11328,
+      "source_hash": "329800d4ff3458c0b6311ca2cceb9140b61817bdb53df28e634e748dbc4ec107",
+      "source_evidence_sha256": "ea3decc72e1474f4d11a7a485148a7995ef4025b1de1aba7d62980a7d6f34ef7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:10": {
+      "en": "All articles of earthenware which fall to swarming creatures in its midst will be unclean",
+      "notes": "The phrase 'a vessel of earthenware' is supported by repeated evidence for positions 2-3. The relative pronoun 'which' is added based on the repeated evidence for positions 2-4. The verb 'fall' is reconstructed and uncertain. The preposition 'to' is added based on the lexical gloss. The suffix 'its' is added based on the morphology of 'midst'. The verb 'will be unclean' is a conservative translation of the imperfect verb form.",
+      "line_id": 11338,
+      "source_hash": "9cda6f4af4605ced3f2f98c3c5fa3700de83373ce6ef1760b22f1ca0842d25da",
+      "source_evidence_sha256": "556021413540e84c023c1a9009308557d9e4cc354cd1e7c1b1e15513064e8019",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:11": {
+      "en": "which in its midst all",
+      "notes": "The transcription includes an untranslatable character 'ε' and a damaged word 'תוכ׳ו'; the latter is rendered as 'midst' based on the provided gloss. The final word 'כול' is translated as 'all' despite being singular in form, as it is a known usage in Hebrew.",
+      "line_id": 11339,
+      "source_hash": "201e5d48570040f28049d9ee2573ff1d003fd7a46ad53e4dcb8beba020000abb",
+      "source_evidence_sha256": "33373fd0d22fd4f942587fe3b70226dcb284cf6304ab26fa884dc577221348a8",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:12": {
+      "en": "The butler is unclean",
+      "notes": "Uncertainty in the reconstruction of the verb 'be unclean' and the presence of an unknown character 'ε' at the end of the line.",
+      "line_id": 11340,
+      "source_hash": "35aeb9cf8919136fc35f136afc634004f9bbb843eac37410a83145c80039709f",
+      "source_evidence_sha256": "a3df9f99d4bf27659e4a04fa85775efbc70b72bcee7506b935715a752f775bd3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:2": {
+      "en": "Unclean are the days",
+      "notes": "The transcription includes uncertain and reconstructed elements, particularly in the phrase 'י#?[ מים', which is tentatively translated as 'days' based on the lemma 'יֹום_1' (day). The character 'ε' and the final punctuation mark '׃' are omitted from the translation as they cannot be independently translated.",
+      "line_id": 11330,
+      "source_hash": "624d77a6856b1e94ca61db677676a13361ed178b1e1d329e5563e83b682a15bb",
+      "source_evidence_sha256": "5070bc844acc0dd82994db895b31b2dc5a5ee06b33c5873ef369afec578a1f6b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:3": {
+      "en": "And all that exists to him seal will be unclean",
+      "notes": "Uncertainty in the transcription and gloss of 'י?ש' and 'ε'. The translation reflects the visible morphology and lexical glosses, but the exact meaning of these elements is unclear.",
+      "line_id": 11331,
+      "source_hash": "15dac002747e40bd8e80ff31aaf64df650a8bab31ae92585b5bdc11c46547427",
+      "source_evidence_sha256": "4409711e064c00ff499360200c93ed306bf7b0793a73ff42cdd4b010beb7e3de",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:4": {
+      "en": "to the pure rest of all the greens which is not upon it",
+      "notes": "Uncertain reading in 'pure' (טהו?ר#). Reconstructed text in 'which' (אשר).",
+      "line_id": 11332,
+      "source_hash": "209aaaea7929ece0febcedea28ce4a95b7d47c379f87064cc5dd2068cb27b8ae",
+      "source_evidence_sha256": "e53fa1a4ad6394d2d5239b637f50c918835fc7c21e52405116894d334521f815",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:5": {
+      "en": "From fresh dew he will eat and if not he will eat it",
+      "notes": "Uncertain reconstruction of 'א##ם' as 'if'; reconstructed 'ל[ וא' as 'not'; 'יתנ׳הו' has uncertain final character but is translated as 'he will eat it' based on context.",
+      "line_id": 11333,
+      "source_hash": "4e4be80142cf4ea46c1adcf8590e36fb0f238609364f1e6b396bbff491e67316",
+      "source_evidence_sha256": "70454b7da369f9978f7fc010ed462c99e55ba1272bbadb329f5e677d1c31e838",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:6": {
+      "en": "in the midst of the waters that if a man gives it upon",
+      "notes": "Uncertain gloss for 'כ##י' and damage to 'איש#'. Reconstruction of 'יתן'.",
+      "line_id": 11334,
+      "source_hash": "3088ed4c0f163fae4dd20eb4335b2af42392f9a20688a4ca4754abf7a50a4d19",
+      "source_evidence_sha256": "e2de2a20cf1fbd196153360982b91724edf84b18bf3394400a2ecc22d251d5c6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:7": {
+      "en": "The earth, if they come upon the waters, as it descends",
+      "notes": "Uncertainty in the transcription and reconstruction of 'א#ם' and 'מ##['. The phrase 'at the waters' is supported by repeated evidence, but 'upon the waters' is chosen to align with visible morphology. The relative pronoun 'which' is implied by the context but not explicitly present in the source.",
+      "line_id": 11335,
+      "source_hash": "11f5a76348da83b86a0468d358a79f0ed9df3a19b7fa2bb4547a0da4c072a784",
+      "source_evidence_sha256": "d90e72f1e5f42fb16af87117b4baa67930886fc71e6a4cbb6d5b37af8fe93b03",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:8": {
+      "en": "The rain upon if touch in the unclean not eat",
+      "notes": "Reconstructed text and uncertainty in position 8. Phrase evidence suggests 'rain on' and 'who touches (in)', but the exact phrasing is uncertain. The translation conservatively preserves all recoverable words in order without adding implied subjects or connectors.",
+      "line_id": 11336,
+      "source_hash": "8dd69986b3d445116bd01adc47f3c4442801b3b33ca8daa5360d06ca1268e0b2",
+      "source_evidence_sha256": "c0ec6657d62ea104facea7fe5bb87b67ca39488271787f7d1de756549c8858b7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q274 f3ii:9": {
+      "en": "in the field in all strength to the turning point of its purification",
+      "notes": "The phrase 'in all strength' is supported by repeated phrase evidence. The final 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 11337,
+      "source_hash": "4164c4f6144f17021f2918db7b415bb56527420f124843f7d63a227a26be0f63",
+      "source_evidence_sha256": "a412539adf289dc301fab68154dd3db7f6fa376d9a681d94227d405dafe627fe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

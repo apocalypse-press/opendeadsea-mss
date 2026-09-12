@@ -1,0 +1,97 @@
+{
+  "id": "4Q176a",
+  "label": "4Q176a",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 8,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q176a f1_2:1": {
+      "en": "And in the great name they will remember, not in trustworthiness, and not in justice",
+      "notes": "The transcription contains an uncertain character at the beginning (ε), which is omitted from the translation. The word 'א ]מ##ת##' is marked as uncertain, but its gloss 'trustworthiness' is used in the translation. Phrase evidence suggests 'the name of the great [people]', but the translation follows the visible morphology and glosses directly.",
+      "line_id": 5800,
+      "source_hash": "a1280501022707cb898c742866b96e45d96fd1b80be8d79bc1d845df00589988",
+      "source_evidence_sha256": "90872dcd74ed0c498f9f748565b830730c74ce27f31f22cfaefb8d3dca56ca97",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f1_2:3": {
+      "en": "He is before the Lord. And he will give them in his sword and to justice and to captivity and to spoiling and to [no recoverable text].",
+      "notes": "The phrase 'the presence Lord' is supported by repeated evidence for positions 5-6. Positions 24 and 27-28 are heavily damaged, with no defensible translation possible for the surviving fragments; '[no recoverable text]' is used for the final phrase.",
+      "line_id": 5802,
+      "source_hash": "d587755cf95498224e8d18d81241f36219a15ff4abfcea6aeb9d50872a01d087",
+      "source_evidence_sha256": "627ca3ec12fe29ed7222ac17c1f7986661430dc17d7ea7a88af48766da58bcb2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f1_2:4": {
+      "en": "Guilty peoples who have no loyalty and compassion upon them and on the surface of all the men not bearing",
+      "notes": "Uncertain reconstruction of 'compassion' (position 8), 'upon them' (position 9), 'and' (position 10), 'face' (position 12), 'whole' (position 13), 'lift/take' (position 16), and 'not' (position 17). Phrase evidence supported 'in your covenant' (positions 5-6), 'the surface of all' (positions 12-13), and 'all the men' (positions 13-14).",
+      "line_id": 5803,
+      "source_hash": "bb167763fc7234fbe2640e068620bff4452b5665c6cb44fa9fcaa601fb06d536",
+      "source_evidence_sha256": "529afe9e7dc1d36fde5911ca49ccfc12ac248164e2b891868f42a15dae19defd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f3:1": {
+      "en": "And they saw who hate all their judgments",
+      "notes": "Uncertainty in transcription and reconstruction of some words. The phrase 'all their judgments' is supported by repeated phrase evidence.",
+      "line_id": 5804,
+      "source_hash": "d76e370b0542142a785b52a21a9145e46f275513c1547904c33d1ad1f6909b40",
+      "source_evidence_sha256": "43a678f15096bffd66c6db3b91b9791f79f23019d75d84d79f34aa665ffc7341",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f3:2": {
+      "en": "In all their curses and they shall settle their bones in the earth",
+      "notes": "The transcription is partially damaged, and the word 'קללת##׳[ ם' is reconstructed and uncertain. The verb 'ינוחו' can mean either 'settle' or 'lament', but 'settle' is chosen here as it fits the context better. The suffix '׳הם' is a third-person masculine plural suffix, which is reflected in the translation.",
+      "line_id": 5805,
+      "source_hash": "b80854758bd34e7293f4aade9718b2e933783bbffcd17d4dea996b1355227ebd",
+      "source_evidence_sha256": "8dee803070dabedee8b720d478920e109425d97edea9c2b48c9ea824fba2f5ae",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f3:3": {
+      "en": "And my winds, they will increase in joy and know that",
+      "notes": "Uncertainty in the reconstruction of 'י#?[ רבו' and the meaning of 'כיא' at the end of the line.",
+      "line_id": 5806,
+      "source_hash": "8317021dc12c721eee8d22d203074c079509a5e3081e174197ad9ba98ba4caf0",
+      "source_evidence_sha256": "a75634baac1aa1196d8c836b03cea6f0f6eebd5132d33c100f77486d65e571cf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f3:4": {
+      "en": "There is a god who acts justly and does loyalty",
+      "notes": "The phrase 'he will do justice' is a high-confidence contextual rendering for 'עושה משפט'. 'Does loyalty' is chosen over 'shame' or 'Ben-Hesed' based on repeated phrase evidence.",
+      "line_id": 5807,
+      "source_hash": "8d5216681f7f98601145dac044a524a872e3f674be595592cfd4fecb9b58a10e",
+      "source_evidence_sha256": "089e480345425c8344232c3b765e82ffee1edcfd108f2e33e2cf8a9e7710b2f0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q176a f3:5": {
+      "en": "to thousands and to multitudes of all lovers",
+      "notes": "Uncertainty in transcription and reconstruction affects the exact meaning. The phrase 'to all friends' is a possible alternative rendering for part of the text, but 'all lovers' is more strongly supported by repeated phrase evidence.",
+      "line_id": 5808,
+      "source_hash": "7c0e8810ebf60b2622c61c11e40f7e7c1a184caae8b3a8db30e223d07df0d8c5",
+      "source_evidence_sha256": "edb3cefd9a4b9a796113ef285581ff664a8963260ee623fe8e164531edb3ffde",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

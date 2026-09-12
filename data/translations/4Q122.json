@@ -1,0 +1,113 @@
+{
+  "id": "4Q122",
+  "label": "4Q122",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; not the edition translation.",
+  "line_count": 12,
+  "generator": {
+    "model": "command-a-03-2025",
+    "audit_model": "command-a-plus-05-2026",
+    "backend": "cohere_v2",
+    "prompt_version": "greek-diplomatic-english-v1",
+    "response_contract": "greek-diplomatic-english-v1"
+  },
+  "lines": {
+    "4Q122 1:1": {
+      "en": "[…] as […]",
+      "notes": "The Greek includes the word ως (\"as\"). The preceding and following brackets are missing text. The initial ντ (with dot) is uncertain and cannot be read as a word.",
+      "source_page": 195,
+      "recoverability": "partial",
+      "source_hash": "705c5936b371b3f8117c7b0dfb0b7fe85470e0c84be0dd4177bfc1affd7b5768",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 1:2": {
+      "en": "[…] of red on […]",
+      "notes": "The Greek contains ερυθρας (\"of red\") and επι (\"on\"). The leading bracket and trailing bracket are missing text.",
+      "source_page": 195,
+      "recoverability": "partial",
+      "source_hash": "e267663325e19b7b5d54cd56ca16a3b272f9d2189404fc4aa20f3d059f42a5cd",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 1:3": {
+      "en": "[no recoverable text]",
+      "notes": "The visible letters do not form a definitively identifiable Greek word; the text is too fragmentary to yield any recoverable lexical content.",
+      "source_page": 195,
+      "recoverability": "insufficient",
+      "source_hash": "33aadb8a78e297f2c7468775d76e05243a1917f26d2f33c8ef7883e27ed081e3",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 1:4": {
+      "en": "[…] and […]",
+      "notes": "The Greek includes the conjunction και (\"and\"). The surrounding brackets represent missing text.",
+      "source_page": 195,
+      "recoverability": "partial",
+      "source_hash": "5b5b777932ef6cdcfde35116255d70d0f42e20771e2a220706510f941489af8b",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 1:5": {
+      "en": "[…] today […]",
+      "notes": "The Greek contains the fragment σημερ (beginning of σημερα, \"today\"). The leading and trailing brackets are missing text.",
+      "source_page": 195,
+      "recoverability": "partial",
+      "source_hash": "cd66a5cba7dc9b2f5e63909f97c493b9693ad3e93bed4d54a84579c20856fff8",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 2:1": {
+      "en": "[…] him […]",
+      "notes": "The Greek includes the pronoun σεν (\"him\"). The surrounding brackets are missing text.",
+      "source_page": 196,
+      "recoverability": "partial",
+      "source_hash": "ad724063b0a99279911e483d901415866802bd4cddd6c0779c31f4cff3628a05",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 2:2": {
+      "en": "[…] of the […]",
+      "notes": "The Greek contains the genitive article τξο (\"of the\"). The leading and trailing brackets are missing text.",
+      "source_page": 196,
+      "recoverability": "partial",
+      "source_hash": "0de12ab5c960771305761828d5cbba41541d3eb4108634890a84fc7c2e1c4f2f",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 3:1": {
+      "en": "… if …",
+      "notes": "The fragment εδαν (ean) corresponds to the conditional conjunction ειαν (ean) meaning \"if\" or \"when\"; the reading is uncertain due to a dot under the epsilon. Missing text before and after is represented by ellipsis.",
+      "source_page": 196,
+      "recoverability": "translated",
+      "source_hash": "4ca3e469a30cdb7a7c65830d2488df7010c15f2d927b4b9d9cbe020da412eb24",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 4:1": {
+      "en": "[no recoverable text]",
+      "notes": "The source contains only the single letter ν (nu) and an incomplete word ηπξ; neither forms a complete Greek word, and the surrounding brackets indicate missing text. No defensible English translation can be extracted.",
+      "source_page": 197,
+      "recoverability": "insufficient",
+      "source_hash": "32dd30fa3da7a5cf68a0408f0e7d6358aca247d2c65989ba9d7abcf225ab60b3",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 4:2": {
+      "en": "… is …",
+      "notes": "The word εστιν (estín) meaning \"is\" is recoverable despite a dot under the final nu indicating uncertainty. Missing text before and after is represented by ellipsis.",
+      "source_page": 197,
+      "recoverability": "translated",
+      "source_hash": "c8cce8dcb13967cf8bc66d9a09e693779eb2d20c07b863fd14c57c9f2d3785af",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 5:1": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment τηα (tía) is too short and uncertain to identify as a complete Greek word; it cannot be safely translated.",
+      "source_page": 197,
+      "recoverability": "insufficient",
+      "source_hash": "1fc579d41e904632dc4996b184421032c101998e5a04bb5548ea9685f3751a12",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q122 5:2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment ηθ (ēth) is incomplete and does not correspond to a known full word; no translation is possible.",
+      "source_page": 197,
+      "recoverability": "insufficient",
+      "source_hash": "af8a03a5370a47d900d94932dbef3cee73663664d17425e8889c2b7f582c86df",
+      "source_condition": "fragmentary_uncertain"
+    }
+  }
+}

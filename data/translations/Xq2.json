@@ -1,0 +1,267 @@
+{
+  "id": "Xq2",
+  "label": "Xq2",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 25,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "Xq2 1:1": {
+      "en": "The words, these he spoke, YHWH with all the assembly in the mountain from the midst of the fire, darkness, cloud, and fog",
+      "notes": "Uncertain elements include the definite article before 'these' (position 4), the final letter of 'these' (position 5), and the final letter of 'fog' (position 20). Phrase evidence informed the rendering of 'the words, these' (positions 3-5), 'he spoke YHWH with' (positions 6-8), 'all the assembly' (positions 9-10), 'mountain from the midst' (positions 12-14), and 'the midst of the fire' (positions 14-16).",
+      "line_id": 51238,
+      "source_hash": "9641626ed25b7da2daf3f009bb06bc634d400e2ac7824c463104c7dd0c641c44",
+      "source_evidence_sha256": "7f65422d934017a90a3eaa3960a0965de56afbff525d29632d02172fc323ee71",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:10": {
+      "en": "The sound of your words in your speaking to him? And he said, Yahweh, I have heard the sound of the words of the people",
+      "notes": "Uncertainty in the transcription is marked by '?' and '(?^ ם ^)' which are not translated. The phrase 'Yahweh, I have heard' is supported by repeated phrase evidence. The phrase 'the sound of the words of the people' is supported by repeated phrase evidence.",
+      "line_id": 51247,
+      "source_hash": "6c1f338f5dcdc11d6241f2f348c70514c43bebbe4eb4068baffed114f780ed70",
+      "source_evidence_sha256": "dc9919c62d5f1d13463d19f72d67e332704393ac1dd0b0bbc4ca84ccd30a34ca",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:11": {
+      "en": "This which they spoke to you, they have done well all that he has spoken. Who will he give and it was heart this to fear",
+      "notes": "Uncertain reconstruction of damaged verbs 'h#ytb?' and 'l#bbm'; uncertain infinitive construction in 'l yr#(^ ah ^)'; phrase evidence guides rendering of 'mi ytn' and 'hyh l#bbm zh lhm'",
+      "line_id": 51248,
+      "source_hash": "3972d184a46318b7bab69db9066005ea6af45df70012cb6f6dbdeac26ef165cd",
+      "source_evidence_sha256": "aeca9a354208358214e4d00718cb639f4a720a17869a62d5cfccb77a2522cd06",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:12": {
+      "en": "And to keep the commandments of all the days, so that it may go well for them and their sons forever. Go say.",
+      "notes": "The phrase 'so that it may go well for' is a high-confidence paraphrase of 'because of' (position 9) + 'be good' (position 10) + 'to them' (position 11). 'Go say' is a high-confidence paraphrase of the imperative verbs at positions 18 and 19. The object marker at position 1 and the final punctuation mark at position 17 are omitted as they cannot be translated independently.",
+      "line_id": 51249,
+      "source_hash": "32929ac95c7603c26d22e156d2dc32ec510a1cfb420630c60b141ca261e049d6",
+      "source_evidence_sha256": "dca7ea4f41285e08eca7529925162e6e84f27a55f0c5764dca47c83deacac831",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:13": {
+      "en": "Return to your tents and you here stand with and I will speak to you all the commandment",
+      "notes": "",
+      "line_id": 51250,
+      "source_hash": "350b436e914a69e1d201c18a3dd1c90e7291064f828dcd98b6590dd392e02036",
+      "source_evidence_sha256": "27e79736f6b343ee4870b92c6d8dddd590f29d3844da9998f0f80fc2c0339af5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:14": {
+      "en": "And the portions and the justic[es] which you will learn and do in the land which I [am] about to give to them",
+      "notes": "Uncertain reconstruction in 'justic[es]'; uncertain suffix in 'to them'; phrase evidence supports 'which I [am] about to give' and 'land which I'",
+      "line_id": 51251,
+      "source_hash": "cec2edc53b4999efaa6661f392331a30fafb522a934780d741efde758bd9a7e5",
+      "source_evidence_sha256": "6ddd4d1eea5ad0b5f4f9e79d08c38bf6eb60289a71a128258a66855c6e4d3c3f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:15": {
+      "en": "To trample down and keep to make as all that he had commanded Yahweh God you do not turn aside",
+      "notes": "Uncertain elements include the preposition 'to' (position 6), the object marker 'you' (position 14), and the negation 'not' (position 15). The phrase 'Yahweh God' is supported by repeated phrase evidence.",
+      "line_id": 51252,
+      "source_hash": "0eb0d36615551653239e6a19bebb1eb00d7e6c41e1acb671772530a45f647c9b",
+      "source_evidence_sha256": "da6172c4e1ae06b3edbb1c3bbd2548431571d841c7462d4626a62d2b83318ecf",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:16": {
+      "en": "Right and left. In all the way that Yahweh your God commanded you, you shall walk, because of life.",
+      "notes": "The phrase 'because of life' is uncertain due to damage in the source text. The phrase 'Yahweh your God' is supported by repeated phrase evidence.",
+      "line_id": 51253,
+      "source_hash": "bda1c6ce03a25db8b5ae5baa7a4dc5438729039e29d3444274f98cd6e99a3fb1",
+      "source_evidence_sha256": "802971d3a915aae26ad2814bc146603d6654ed57e41c4481f4aecd8b7942a41d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:18": {
+      "en": "Judgments which he commanded, Yahweh your God, to teach you, to do in the land where you",
+      "notes": "The verb 'commanded' is uncertain due to damage in the source text.",
+      "line_id": 51255,
+      "source_hash": "a4dd250c1085ce912a91f6c114ad5d8e6f5e1c860380d4ec7ae8e5b8cde5704d",
+      "source_evidence_sha256": "346403284dfcbe347a5ccc9970bcb0285e6ad091caf8c5d22210d42e9b10d548",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:19": {
+      "en": "Coming there to trample down, and because of fearing Yahweh your God, to keep his statutes and his commandments",
+      "notes": "Uncertain elements include the form 'חקתי׳ו?' (statutes) and the following 'ו?' (and), as well as 'מ#צותי׳(^ ו? ^)' (commandments), which are partially damaged or reconstructed.",
+      "line_id": 51256,
+      "source_hash": "52272713b6067af1c3c4a25875c9f03c70a5f118d5ddc656b7b36622c30cf164",
+      "source_evidence_sha256": "a1640ce259d4055b6d576613654f7eb0b296cf661ac1cb8c08de97436a23d554",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:2": {
+      "en": "A great sound, not adding, and he wrote them upon two tablets of stone, and he gave them to. And it was as heard.",
+      "notes": "Uncertain elements include the verb 'add' (position 4), the particle 'upon' (position 7), the verb 'be' (position 16), and the particle 'as/like' (position 17). The phrase 'two tablets of stone' is supported by repeated phrase evidence. The translation conservatively follows the visible morphology and lexical glosses, preserving the original syntax and semantic relationships.",
+      "line_id": 51239,
+      "source_hash": "9bd347813b7c49068a2e1366d570a7d0a598c945b8d80e85130e3170cad88f80",
+      "source_evidence_sha256": "5252bec93367157dc555b682109ef5223083daba7562fda62ea9ac0067a87d30",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:20": {
+      "en": "And the judgments which I command you the day, you and your son and your grandson all the days of your life, and because of",
+      "notes": "Uncertainty in transcription at positions 6 and 16.",
+      "line_id": 51257,
+      "source_hash": "41960d9180c6a50727ece8ab897548ac431a1226b210bbe5b2d0651673fbaf7a",
+      "source_evidence_sha256": "81a37a927c45ed3b174f84a27bb4bbf0a0e3ce5cd3ab40aa3af8dd3e66c4170a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:21": {
+      "en": "May your days be long, and hear, Israel, and keep to do what is good for you",
+      "notes": "The transcription contains a reconstructed relative particle (אֲשֶׁר) and an uncertain verb (שׁמר). The phrase 'hear, Israel' is supported by repeated evidence. The rendering of 'length of days' is preferred for the first two words based on repeated evidence, though 'be long' is the context-free gloss.",
+      "line_id": 51258,
+      "source_hash": "76ade6ab6205c5c80ef85996f152d67ced5a9403efeea6e92ce2f5dd8333d707",
+      "source_evidence_sha256": "816dadb1eda9bd729bc9da0041617abb347433c2c22c48cb955d0a5786d558e5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:22": {
+      "en": "You will be very mighty, as Yahweh God spoke, to a land flowing with milk and honey",
+      "notes": "The phrase 'a land flowing with milk and honey' is supported by repeated phrase evidence. The rendering of 'Yahweh God' is supported by phrase evidence. The verb 'be many' is uncertain and translated conservatively as 'will be very mighty' based on the context-free gloss and semantic constraints.",
+      "line_id": 51259,
+      "source_hash": "b0961b6c58f514093802d9ca310b2b445cde1e65cf6894afdfdce75db1c92db5",
+      "source_evidence_sha256": "7c743f0146be0fb83f1b1666c56205d7b84a5240f3cfbff3273294b96df5a9f8",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:23": {
+      "en": "Hear, Israel, YHWH our God, YHWH is one. And you loved YHWH your God with all your heart.",
+      "notes": "The phrase 'with all heart' is supported by repeated phrase evidence. The phrase 'YHWH God' is supported by repeated phrase evidence. The phrase 'Hear, O Israel' is supported by repeated phrase evidence. The phrase 'love YHWH' is supported by repeated phrase evidence. The transcription contains uncertain characters and damage, particularly around the divine name and some prepositions, which may affect the exact rendering of the text.",
+      "line_id": 51260,
+      "source_hash": "a93fbeaadfb87325fd6024105750463c6be29317a4983fe69de1cea576a4359f",
+      "source_evidence_sha256": "17430c053292e24f58856029d712a7d225ce43d082688db9c0bfcc2d158606f7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:24": {
+      "en": "And with all your being and with all strength. And the words these which I am commanding, they shall be upon your heart.",
+      "notes": "Uncertain elements include the conjunction 'and' at the start, the plural form of 'word', the definite article before 'day', and the suffix on 'heart'. Phrase evidence supports 'with all being' and 'with all strength' as established renderings for their respective positions.",
+      "line_id": 51261,
+      "source_hash": "53ba23409019178d77aa816653dedd91341825a0dc05545513a2d7a58af3c25e",
+      "source_evidence_sha256": "7bf79752056c38b823ec1333d98ff3f9ba1ed1ac70212f9cd52dbb166ce77aa7",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:25": {
+      "en": "And you shall repeat them to your sons and speak in them when you sit in your house and when you walk on the way and when you lie down and when you arise.",
+      "notes": "Uncertainty in the transcription is marked by '?' and '#'. The phrase 'when you walk on the way' is supported by repeated phrase evidence. The phrase 'when you sit in your house' is supported by repeated phrase evidence. The phrase 'speaking with' is supported by repeated phrase evidence, but it is not used here due to lack of context. The words 'and when you lie down' and 'and when you arise' are uncertain due to damage in the transcription.",
+      "line_id": 51262,
+      "source_hash": "a44d3b1d9c96df47664034be12f31738c8eea7711e804fa5788c570bb5e50cd8",
+      "source_evidence_sha256": "d894fa1baafdc0c5f4a80d8fa3640e2c9cb6c1bb29ffc76901d510faae10c524",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:26": {
+      "en": "Tie them for signs upon your hand and they will be for marks between your eyes. Write them upon the doorposts of your house and in your gates.",
+      "notes": "The phrase 'marks between eyes' is supported by repeated phrase evidence. The phrase 'they will be for marks' is also supported by repeated phrase evidence. The phrase 'on the doorposts your house' is supported by repeated phrase evidence. The phrase 'a sign on hand' is partially supported by repeated phrase evidence, but 'them' is used instead of 'a sign' for consistency with the context. The word 'טטפת' has no trusted gloss, but its contextual rendering is used. The word 'בין?' is marked as uncertain, but its contextual rendering is used. The word 'כתב#ת׳ם' is marked as uncertain, but its visible morphology is used. The word 'שער#(^ י׳ך ^)' is marked as uncertain, but its visible morphology is used.",
+      "line_id": 51263,
+      "source_hash": "83b59f7203fd2131cbaa2562c9519d5b837cdb56b1aa8fa37c4eb5685135d7ae",
+      "source_evidence_sha256": "8ad5aed3207310341ed722033e16b6c18fae83c8e0677a57da07f1008eb1ef08",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:3": {
+      "en": "The sound from the midst of the darkness and the burning mountain in fire, you approached to all the heads of your tribes and your elders",
+      "notes": "Uncertainty in the transcription is noted at positions 18 and 20, where the text is marked as uncertain. The phrase 'the mountain [was] burning' is supported by repeated phrase evidence. The translation follows the visible morphology and lexical glosses, with 'approach' and 'say' rendered as verbs in the second person plural to match the morphology.",
+      "line_id": 51240,
+      "source_hash": "3853d83c14a0fc328f9a498673be8ae22ede4d693c481996fb80fe0d19dc661f",
+      "source_evidence_sha256": "d9095f5946e8db982054121db6fafa98acb824ebbe9073051c98ad819aa1ae63",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:4": {
+      "en": "Behold we have seen Yahweh our God his weight and his greatness and his sound we heard from the middle of the fire",
+      "notes": "Uncertain transcription at positions 1, 3, 6, 7, 12. Phrase evidence supported 'the middle of the fire' and 'Yahweh God' but not other multi-word renderings. No constraints overrode visible morphology.",
+      "line_id": 51241,
+      "source_hash": "42419ae2a0f118410455bb6b39abb37027fcbd00412a6a2a117322540be09dcf",
+      "source_evidence_sha256": "62a1db99e98f46042838efaf211ef0cfb3c45accb234e54a435c7b017778c8a9",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:5": {
+      "en": "On this day we have seen that God spoke with the man and he lived. And now why should we die because she eats?",
+      "notes": "Uncertainty in transcription marked with '?' is reflected in the translation where possible. The phrase 'היום הזה ראינו' is translated following the dominant contextual rendering 'this I have seen' with adjustments for grammatical number. The sequence 'כי תאכלנו' is rendered as 'because she eats' based on the provided morphology and lexical gloss, with the feminine singular suffix reflected in the translation.",
+      "line_id": 51242,
+      "source_hash": "be4c684c323b4347f75d5ffe389ed5097a575eb827435011b5e1780df4b66fdc",
+      "source_evidence_sha256": "6bec58585d64096308d83d5a2c2b0a77cf10d69b8f1e7684f073837607f6f0c0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:6": {
+      "en": "The great fire, this if we add to hear the sound of Yahweh God",
+      "notes": "Uncertain reconstruction and damage affect 'if we add' (positions 7-10), 'to' (position 10), and 'Yahweh God' (positions 14-15). The phrase 'the great fire, this' is supported by repeated evidence. 'The sound of Yahweh God' is a high-confidence pattern, though 'God' is uncertain.",
+      "line_id": 51243,
+      "source_hash": "629955ed399fc6e45b636fd5060bcd3a2098791f04ded35576d7047fe7b41550",
+      "source_evidence_sha256": "aec7024a05ad0dff1e1a1847b69b527fb0587150187eda69eab0af8d2670222c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:7": {
+      "en": "Still we died. That who? all flesh which heard the sound of the living God speaking from the middle of the fire",
+      "notes": "Uncertain elements: 'מי?' (who?), 'בשר#' (flesh), 'חי?ים' (living), 'מדבר#' (speaking), 'מ#' (from), 'ה#' (the), 'א# ^)ש' (fire). Phrase evidence supported 'the middle of the fire' and 'speaking from the middle'.",
+      "line_id": 51244,
+      "source_hash": "9043b998d710e92fb232b54f119acaddf73e840aed0ac8ade0e2727ce91e6247",
+      "source_evidence_sha256": "3ec3d80c26a8978f350af2697e4dd4839979cd52f4e60d1ef0d761e1d6fff2e1",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:8": {
+      "en": "As and live approach you and hear all that he says Yahweh the God and you will speak",
+      "notes": "Uncertain elements include the object marker 'א#ת' (position 9), the suffix on 'אלהי׳נ?ו' (position 14), and the final verb 'ת#דבר' (position 17). The phrase evidence strongly supports 'he says Yahweh the God' for positions 12-14, and 'you will speak' for positions 16-17. The sequence 'approach you' is supported by repeated phrase evidence for positions 5-6.",
+      "line_id": 51245,
+      "source_hash": "e16748196d50772480b7df2fc81829b9324f11a13ea2fe06a4365ef7af83f2a7",
+      "source_evidence_sha256": "2bebc2071f6c4ac010dbfdfdbfaf0fe1adcda169d9b9cac01f708cc4ee46bfa9",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "Xq2 1:9": {
+      "en": "To us, all that he spoke, Yahweh our God, to you, and we heard and did. And he listened to Yahweh.",
+      "notes": "The phrase 'he spoke' is uncertain due to damage in the source text. The phrase 'Yahweh our God' is supported by repeated phrase evidence. The final 'Yahweh' is uncertain due to damage in the source text.",
+      "line_id": 51246,
+      "source_hash": "854c71da30eda2ed65ff6898898686accffe891463b097e182cc68eac095e2c3",
+      "source_evidence_sha256": "4f3db2df43b8e1ae3d3843a9c7ec3da227f76c2aa0e6c8768dc0b083f99d49ea",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

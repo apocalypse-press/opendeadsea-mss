@@ -1,0 +1,40 @@
+{
+  "id": "7Q1",
+  "label": "7Q1",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; source reconstruction remains visibly uncertain.",
+  "line_count": 3,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-cohere-v2-single-line-object-v1",
+    "source_pipeline": "Cave 7 sealed source-clean cohort"
+  },
+  "lines": {
+    "7Q1 frgs. 1-2, Exod 28:4": {
+      "en": "They will make sacred garments for Aaron your brother and his sons to serve as priests for me",
+      "notes": "Translation based on visible Greek transcription and context from Exod 28:4. All words are reconstructed and uncertain, but the phrase aligns with the biblical passage.",
+      "source_hash": "56cba6d0df110e26469873244fcf3dae19b66ffa32f4b7cf098d0bc34f613818",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q1 frg. 1, Exod 28:5": {
+      "en": "And they shall take the gold and the hyacinth and the purple and the scarlet and the fine linen",
+      "notes": "Translation based on visible transcription with high uncertainty due to reconstructed and uncertain words. No trusted glosses available for most terms.",
+      "source_hash": "e632ccacd0b17743b1e803f29ee5ed57893f09ceb462367c7f16e70040ffcf07",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "7Q1 frgs. 1-2, Exod 28:6-7": {
+      "en": "[no recoverable text]",
+      "notes": "All words are reconstructed and uncertain. No reliable translation is possible.",
+      "source_hash": "c27eaa26e742e53285a273ab11f569bd43cc15afd4acc5534582d75e76469bd6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

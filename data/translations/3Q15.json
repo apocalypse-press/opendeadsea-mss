@@ -1,0 +1,1797 @@
+{
+  "id": "3Q15",
+  "label": "3Q15",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 178,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "3Q15 10:1": {
+      "en": "South in the upper room the second his descent",
+      "notes": "The final word 'ירידת׳ו' has no trusted gloss, but its morphology suggests a feminine singular noun with a 3ms suffix, translated as 'his descent' based on visible form.",
+      "line_id": 4349,
+      "source_hash": "01d8bfb0930e6daf2c736524242d6cf98a2482e1de3201243cb04403c1a8cd1b",
+      "source_evidence_sha256": "52db8386ff06ac0ff38b110a78ef3ce5485084f64473e13add22d378da01aca9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:10": {
+      "en": "She is the opening of the disks, three hundreds",
+      "notes": "The phrase 'three hundreds' is supported by repeated phrase evidence. No uncertainties or reconstructions reported in the source.",
+      "line_id": 4358,
+      "source_hash": "30aaa0386ae3514166d1879516154114249b3d17e58679b2dd3e89eb22cca061",
+      "source_evidence_sha256": "6aa06148c96d7e49983121aab71414c84877e274573c5d6f97b580eaedfd10d6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:11": {
+      "en": "Gold and tools of atonement, twenty",
+      "notes": "",
+      "line_id": 4359,
+      "source_hash": "100138101ed543e76df206751639063254f8e8b654b4ff74b5f044a42a03bfae",
+      "source_evidence_sha256": "1ba7578ed83b0f1939a0234076f9ddaeb6b2033cdb597bd80c8b1bbcb82f63ae",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:12": {
+      "en": "under the hand of Absalom from the side",
+      "notes": "",
+      "line_id": 4360,
+      "source_hash": "5706b881608d8184bd0450cdf3ce838b048abad80abd64a92422ced3126a3fdc",
+      "source_evidence_sha256": "4a22111248a05c059122a7831a832858c1483dab05ae238b0f7f51917bdb8afa",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:13": {
+      "en": "The western one, dig two cubits and ten",
+      "notes": "The verb 'dig' is uncertain due to damage in the source text. The phrase 'two cubits and ten' is supported by repeated evidence.",
+      "line_id": 4361,
+      "source_hash": "88ca8a9a146254c092b40b56ea02b04cad6f47706d3f7bf56ef778f6a824aa79",
+      "source_evidence_sha256": "82cb6b5d8fdce8fb21d1ddbfa45e76ffa8d06ce24e85a60f807193f6b6eb59b9",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:14": {
+      "en": "disks eighty",
+      "notes": "The numeral 'eighty' is uncertain due to the repeated and damaged form of the source text. The final character is a punctuation mark and is omitted from the translation.",
+      "line_id": 4362,
+      "source_hash": "6a858aeae5d533a89b0c4b31b8888248e34629d0abda8ee082df5a8dfcaaf3c7",
+      "source_evidence_sha256": "2ae6c5be38d75130c05e9b4e08a02c807602e96fa094419cd4df89c96f04c1df",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:15": {
+      "en": "in the sea of the house of Ham of Rachel under",
+      "notes": "Uncertainty in reading 'י(^ ם# ^)' as 'sea' and 'ב#ית' as 'house'; 'ח#מים' could refer to 'Ham', 'father-in-law', or 'hot'; 'של' has no clear gloss; 'רחיל' is identified as 'Rachel' or 'ewe'; 'תחת' means 'under part' or a proper name 'Tahath'.",
+      "line_id": 4363,
+      "source_hash": "cbf0a439450653b97c901a17c17114af3dc612b1d01d121b4351862e902b1657",
+      "source_evidence_sha256": "0abd9e297e6dd3cf798a2591d1439e8cc9eac14e4e7bb1028a22d0a42694a399",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:16": {
+      "en": "The watering trough, disks, seventeen",
+      "notes": "The final numeral is uncertain due to damaged transcription. The sentence structure is fragmented, and the relationship between the elements is unclear.",
+      "line_id": 4364,
+      "source_hash": "20ed259a69d1d7bf92b0bd45063b4fa259f423c07134a537a312bcb2da22c798",
+      "source_evidence_sha256": "968416df3ff53fb2dfd57ec15cbcb582d9715a55764f4be3f05d8da972cdd3ac",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:17": {
+      "en": "in the upper pool in four",
+      "notes": "The phrase 'the upper pool' is supported by repeated evidence. The preposition 'in' is reconstructed at the beginning.",
+      "line_id": 4365,
+      "source_hash": "186153af5ac826091be68d512a822eb242959ea5d9abebb128c27dbeb37cda20",
+      "source_evidence_sha256": "5ae8d89a2532f20e8df4d37f1c6e141d05cbdd83d0f28a56d75d445cb9a27e75",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:2": {
+      "en": "from above disks",
+      "notes": "The final sequence 'א֜א֜א֜א֜א֜א֜א֜א֜אׄ' and the punctuation mark '׃' are not translated due to uncertainty in their meaning. The term 'מעל׳א' is translated as 'above' based on the provided gloss, but its exact sense is unclear. The term 'ככ' is translated as 'disks' based on the provided gloss, but its exact sense is unclear.",
+      "line_id": 4350,
+      "source_hash": "dc4a1d79a4045e0b6b7e6a5343463a05e72ee9f819f1843373ba113f0ff30ed7",
+      "source_evidence_sha256": "ef4e8270360e96b8434b2e58a7e433c0def4ff2b1e9eeab2da0ea53d47578eab",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:3": {
+      "en": "In a cistern of chalk, they drank from the wadi",
+      "notes": "The term 'מזקות' has no trusted gloss and is omitted from the translation. The relative particle 'ש' is not translated as it does not contribute to the overall meaning without further context.",
+      "line_id": 4351,
+      "source_hash": "ff04fd0c04154b39bd9d855789292037280246a6194a045bb72120f12aa21d42",
+      "source_evidence_sha256": "8e0d10fe39afab4581acb8a17c81b2e6b67f3802fe010e2a9ad37e98ea2a5bb0",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:4": {
+      "en": "The great in floor disks",
+      "notes": "The final characters 'י֜א֜' and '׃' are untranslatable and omitted. The term 'קרקע׳ו' is treated as 'floor' based on lexical gloss, but its exact meaning in this context is uncertain.",
+      "line_id": 4352,
+      "source_hash": "38cefc8cd4ac6660a4dc33a52b529d83174adafc02a5f39b55f879c267f14115",
+      "source_evidence_sha256": "c0011b3e65bf76254211bff4245397b624b9ab212acbc7fca9785231bf076c32",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:5": {
+      "en": "In Ashi, in the vineyard, when you come",
+      "notes": "The terms 'Ashi' and 'house' are uncertain due to unclear lexical glosses. The translation follows the visible morphology and transcription.",
+      "line_id": 4353,
+      "source_hash": "d5f1409037136b61281565100cb872fc71a755e802dfa691a3eb56b306005db5",
+      "source_evidence_sha256": "116d45966d23003210c07bfb43181ce3f2f5f120506766e909dfbde281e921ad",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:6": {
+      "en": "to his left-hand side dig ten cubits of silver",
+      "notes": "",
+      "line_id": 4354,
+      "source_hash": "127983c49c687aa4df2f913bc1fa7c6b8af0dcfbd6ad801bc25d2cd2d777f630",
+      "source_evidence_sha256": "e3f955830406e013be4b9cee65856942efa87ff1c55894576393e70c5de4d7bc",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:7": {
+      "en": "disks sixty and two",
+      "notes": "The first word is uncertain due to damage, but its gloss is 'disk'. The second word's gloss is unclear, but its form suggests 'sixty'. The final word is clearly 'two'.",
+      "line_id": 4355,
+      "source_hash": "cc1d88f2006a18476e9e8caef634e13c361e3b5a113fb9179efd2479ae943d2c",
+      "source_evidence_sha256": "75171d8ece959b31c807f604d40adb4d46cf073a26af6d28f41ba98862755c9f",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:8": {
+      "en": "In the sea of the valley of Zered on its side the western",
+      "notes": "The lexical gloss for 'של' is uncertain, and the final word 'מער#ב##י' is marked as uncertain in the source. The translation preserves the visible morphology and order of recoverable words.",
+      "line_id": 4356,
+      "source_hash": "4d577667ae46486404ed41d1477c84857d890c848778d33c3a991da5b79d6c05",
+      "source_evidence_sha256": "2eb723e892a899ee61c22229788072fe4daef1db8f19776ddb4048efeb2ad006",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 10:9": {
+      "en": "black stone two cubits",
+      "notes": "",
+      "line_id": 4357,
+      "source_hash": "c1cb5b18e3b1b8157f390ddb53b6deebfd3fb3bb9a856d73841040bf91b11b19",
+      "source_evidence_sha256": "db8f4e7c274ca91c41c7061e25e46f137f079ab71dda58532e71901e74f5f0cf",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:1": {
+      "en": "Corner posts of gold, tools of abundance, their writing at their side",
+      "notes": "Uncertainty in the transcription of 'ז#?הב' (gold) is noted but does not affect the translation. The final punctuation mark is omitted as it has no recoverable meaning.",
+      "line_id": 4366,
+      "source_hash": "abbfb6d8303353452f95d3d282fd3e71051cedab18235a6712d9c840f66e4d4f",
+      "source_evidence_sha256": "58aa09e9a0e6fd48fb21548e20593b74b993a5da3ef1425205b1076a787248ea",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:10": {
+      "en": "in all the abundance of four-teen",
+      "notes": "",
+      "line_id": 4375,
+      "source_hash": "7ee0f0def2c409d0970f6f680227e0f9e34743fa9dc96626985c76bab2d64fea",
+      "source_evidence_sha256": "b309f359aa8c27e469215ee4ee42da130bdc30b4c569d49b0e4b74afa18c5cef",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:11": {
+      "en": "their writing at their side",
+      "notes": "",
+      "line_id": 4376,
+      "source_hash": "fc745ba5fc85b36eff3b90610ace690b296fc3ad9b5e974bb3c74c35eff5443f",
+      "source_evidence_sha256": "90641060f5314eb10fdddf23ab5e05a3ec7aee6c5a4555311a6553240eddc698",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:12": {
+      "en": "in the house of the ashuhin in the ashuh",
+      "notes": "The terms 'ashuhin' and 'ashuh' are of uncertain meaning due to the lack of a trusted gloss.",
+      "line_id": 4377,
+      "source_hash": "10298e52b112c47ffdc8cde723600778d81300632f0ed31bcc3478fe0b97b5ed",
+      "source_evidence_sha256": "8f794d96cf2813024232b39e3ea368da2a75494067154be9058ab24605807a59",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:13": {
+      "en": "in your entrance to the Benjaminite",
+      "notes": "",
+      "line_id": 4378,
+      "source_hash": "abd46157378b07d332efb73c95abe8eda4bf1debab3d8e988bfd8c750fb59c05",
+      "source_evidence_sha256": "8e349909a30d714e202b46ae4135ab94665658dae4e499a19a5f013e493a7255",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:14": {
+      "en": "to all the tools of abundance to one of the teens",
+      "notes": "Uncertainty in the transcription and gloss of 'ד#מ(< ע >)' (position 4) and '{ מ }' (position 7) may affect the translation.",
+      "line_id": 4379,
+      "source_hash": "82404802cbb69a239d72abd6f0a5585ab4ae3a58981ad378d34b5416c55a468d",
+      "source_evidence_sha256": "6d4735d90e54c6c75bcd7d7cd0ea4fd52957f7688416abc0e844ca909696c949",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:15": {
+      "en": "their writing at their side",
+      "notes": "",
+      "line_id": 4380,
+      "source_hash": "b0ca261ef80ff70fb0ac8baecd20c1ecba4f2fef45c998748f1d719a513d9f3d",
+      "source_evidence_sha256": "4eb2a6df2f4ea08b909e1d6b7171ff3fc2b25ca7b2cd4cfb882b7e7a768649ea",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:2": {
+      "en": "from under the corner of the southern",
+      "notes": "The meaning of 'אסטאן' is uncertain, and 'דרומית' is likely an adjective meaning 'southern' but lacks a trusted gloss.",
+      "line_id": 4367,
+      "source_hash": "6e27ffb671ddbbc610306ed8f6129fefb7111fa7a8cf865597762a0dd3c0aa6a",
+      "source_evidence_sha256": "bb489202f34fa679cb3c6a37c118b1e9a3b7d653aef3c65cfec7795cbc81dcd0",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:3": {
+      "en": "In the grave of Zadok under the pillar of the portico",
+      "notes": "The term 'אכסדרן' (portico) is uncertain due to lack of trusted gloss, but the visible form and morphology are preserved in the translation.",
+      "line_id": 4368,
+      "source_hash": "fd9643da9fb7b5bfdfdb71f01520837a5af700a032bca76f16e9142aab1811c8",
+      "source_evidence_sha256": "2af6240ef8d2f3fa8d016464abd7a50599d0e6ee807524cee83f9fa3e7e5952b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:4": {
+      "en": "Tools of abundance, ten abundances, and their writings by them",
+      "notes": "Uncertainty in the transcription and gloss of 'דמע' (abundance) is noted but translated as given. The final punctuation mark is omitted as it has no recoverable gloss.",
+      "line_id": 4369,
+      "source_hash": "8cd89f7d99bb7cd1676681aef5493f93498e716ab89d3e7f97760a9de42526c8",
+      "source_evidence_sha256": "58ab4365c1684a007c295a20433cd27d6184df84ac670f3c5cd84fc87d9f2e18",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:5": {
+      "en": "In the seat of the head of the rock, the one looking out to the west",
+      "notes": "The phrase 'the top of the cliff' is a repeated pattern with moderate support, but the visible transcription does not license 'cliff'; 'rock' is retained from the lexical gloss. The verb 'look out' is used for 'צופא' based on its context-free gloss, as no contextual sense is required.",
+      "line_id": 4370,
+      "source_hash": "e3a0afa50a3fbba23ec61c21ca76cc58ae3944112bb70f7a6be32252ac047bf4",
+      "source_evidence_sha256": "e4b879b70bb8412a483edb225b24ce5720dae01053d321a9c05be917d146d2d5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:6": {
+      "en": "Counterpart garden Zadok under the ?",
+      "notes": "The final word 'מסמא' has no trusted gloss, so its meaning is uncertain. The translation retains the visible lexical items in order, preserving the uncertainty in the final term.",
+      "line_id": 4371,
+      "source_hash": "846aa496c30f60bf0e5b97a865a8d872ddcbcef6c3fa2fbb2ad797ee21fd85af",
+      "source_evidence_sha256": "088f90189ad09e5b0348618c4f0f9c5f4f52d9f566b49856b861988efad241d9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:7": {
+      "en": "Great which in the hem of gold ban in grave",
+      "notes": "Uncertain reconstruction of the final word 'grave' due to damage in the source text.",
+      "line_id": 4372,
+      "source_hash": "cf798d73e9f99cfda4a215bc9cbe050a71091df39fad60facfe5b3264d9d23d8",
+      "source_evidence_sha256": "34b7b52dac101261bcea57112b6ae5bc9b60395310a95840e07829957a8b78eb",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:8": {
+      "en": "In the grave which is under the knife, disks forty-one",
+      "notes": "The transcription contains damaged or uncertain elements, including the word 'סכ#ין' (knife) and the numerical form 'ך֜ך֜א֜' (forty-one). The final character '׃' is untranslatable and omitted.",
+      "line_id": 4373,
+      "source_hash": "2f6c8172b4dac030b28ebeaa98048d37dd8dd7fdf9f77d4cea7d9bb772adbd29",
+      "source_evidence_sha256": "7f008ca21a6db7ba3f27d07063a4a4ee5a95898bd1b41ab6fb431d95561220e3",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 11:9": {
+      "en": "in the grave of the sons of the people he [is] pure",
+      "notes": "The phrase 'the grave of the sons of the people' is supported by repeated phrase evidence. The final two words 'he [is] pure' are based on high-frequency phrase evidence, but the meaning of 'pure' remains uncertain due to lack of a trusted gloss.",
+      "line_id": 4374,
+      "source_hash": "d5bfa67d0ee027a076d251e9d74c8035aa07a6881dcef548b2da402e21d60be9",
+      "source_evidence_sha256": "a028b7e73f359fa0c20f5b97d5ccec5ff38c6f1832e2adb07c79b25e3546c350",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:1": {
+      "en": "Gold talents five talents sixty from the west",
+      "notes": "The sequence 'א֜א֜א֜א֜אׄ' is treated as 'five' based on visible morphology and position. 'ששין' is rendered as 'sixty' following its lexical gloss. 'ביאת׳ו' is omitted due to uncertainty in its translation. The final mark '׃' is not translated as it is a punctuation symbol.",
+      "line_id": 4383,
+      "source_hash": "56ad977b4814211b2005e4dc7051cc4314f70efc53c64e5d097e8aa635532ea0",
+      "source_evidence_sha256": "5fee64215aef48aaff87b66fc575ba375f834e56bf1f20248757f53ac514634f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:10": {
+      "en": "In a garment that is in clear north, she opened north",
+      "notes": "The term 'כחלת' has no trusted gloss and is omitted. The damaged term '{ צ#ח }' is translated as 'clear' based on the provided gloss, but its meaning is uncertain.",
+      "line_id": 4392,
+      "source_hash": "01db291abc08620e11125be131f1f48b143b6acc018e18f0da00079a988d8879",
+      "source_evidence_sha256": "817df6bf794db6275e98d7daff1cf0e82ca2161ee8e3f44055eecf63f28f3003",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:11": {
+      "en": "And graves upon the mouth of the second writing this",
+      "notes": "The transcription contains a damaged lexical unit 'פי׳ה' which is translated as 'mouth' based on the provided gloss. The exact meaning of the phrase remains uncertain due to the damage.",
+      "line_id": 4393,
+      "source_hash": "d50278e487f049412e212dd7e6b6d2998bede6aeae1c4a9a1cd6d0f77e0ac62f",
+      "source_evidence_sha256": "3b9e2ebe7ae730d6ba35f5ad2ae7abb65c077b95f1e8b33364388a7669dfdaf5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:12": {
+      "en": "And their interpretations, and their anointments, and a detail of the whole",
+      "notes": "Uncertain terms include 'משחותי׳ה#ם' (anointments) and 'כל#' (whole).",
+      "line_id": 4394,
+      "source_hash": "fa92c8ab587f244ed873d3ce923076a03a238c3a12b5889ec91709a1a23f7e23",
+      "source_evidence_sha256": "28691a48dcd15925fc50857c4edb4683a4598791c273fad31b750a6abedd3b77",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:13": {
+      "en": "One and one",
+      "notes": "The final sofit dalet (ד) in 'אח[ ד' is reconstructed, indicated by the transcription. The steno mark (׃) at the end is omitted from the translation as it cannot be translated independently.",
+      "line_id": 4395,
+      "source_hash": "e209f50c6445d9333b8d3b270fe32786f487cdf988fd898a1ee31dab903a55a8",
+      "source_evidence_sha256": "fdf2a7ffb96f138e0d0410be2d4208e84d886a58ff5c827b8377d320997b36c3",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:2": {
+      "en": "Under the black stone, Koz under the basin",
+      "notes": "The term 'כוזין' (Koz) is of uncertain meaning, as indicated by the lexical gloss '?'.",
+      "line_id": 4384,
+      "source_hash": "0b443126a360d8319e0763af879877a8318a383443f627fdc789ad6b85589738",
+      "source_evidence_sha256": "30295fb59d642322d872fd873b0c99557c1c74bae2682bafd5216e3d2e0dd4c8",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:3": {
+      "en": "the cistern disks 42",
+      "notes": "The numeral '42' is uncertain due to damaged transcription. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 4385,
+      "source_hash": "62bdc9e2261e60fff1eda8047d0ada6d1a9cd87653692556b62b43537eaca062",
+      "source_evidence_sha256": "336e7d26a3499aa964dd65a440590be85d5ceceb126023a2a01847c7b85f12ea",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:4": {
+      "en": "in the mountain of Gerizim under the ascent of the upper",
+      "notes": "Uncertainty in the transcription of 'גר#יזין' and the gloss of 'שיח'. The phrase 'the mountain of Gerizim' is supported by repeated evidence.",
+      "line_id": 4386,
+      "source_hash": "5d9494df6931201d59a94f98756548c04c8674c151e81108d4a09a04da49e75c",
+      "source_evidence_sha256": "93bf08c484d6b045ebe1642335e88045f0dd1a23d9bbe9d047ab928750f28ba9",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:5": {
+      "en": "A field, one, and all the articles, and silver talents",
+      "notes": "The transcription contains damaged or untranslatable characters at the end. The phrase 'silver talents' is supported by repeated evidence, but 'all articles' is less certain due to lower pattern support.",
+      "line_id": 4387,
+      "source_hash": "7778f6456e1f3d06b034d22379e0f99789c61ac10c0e5a0e0f52b488126b64eb",
+      "source_evidence_sha256": "8d0cee7d33381a189871085728f6ec6ada2410711f3ce8f9083df9a2090ea257",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:6": {
+      "en": "In the mouth of the spring of the house there all the articles of silver and the articles of gold",
+      "notes": "The phrase 'articles of silver' and 'articles of gold' are supported by repeated phrase evidence. The words 'של', 'בית', and 'שם' have uncertain glosses, but their positions in the sentence structure are maintained.",
+      "line_id": 4388,
+      "source_hash": "48d799d8cf5e3477f23e54fcf1135fdb7d86b2172a5cd61178c52ef624b43b2a",
+      "source_evidence_sha256": "ab96b0e1d7235fb0cf3981fac08019e99dece436a99f33f0e8d2ee5bb4e70e2f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:7": {
+      "en": "of abundance and silver the whole talents six hundred",
+      "notes": "Uncertain transcription at position 6 (כ#ל). Phrase evidence suggests 'all the valley' for positions 6-7, but this conflicts with the visible morphology and lexical gloss. Translation retains visible lexical items in order, but the relationship between 'whole' and 'talents' is uncertain.",
+      "line_id": 4389,
+      "source_hash": "773ae9d0ffaaf95abb3f28306ac8b9e681f1a4b0b8d18446417f43648ccb5d52",
+      "source_evidence_sha256": "4e1bb77e394c5385b9a5d204fbe43c24149dd882de648e783fac89c1530ef9e2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:8": {
+      "en": "In the great ? of the cistern from the house of the cistern",
+      "notes": "The term 'ביבא' (bibba) has no trusted gloss, marked as '?'. The phrase 'מ ל בית' (min le bet) is translated conservatively without adding implied subjects or relationships. The repeated phrase 'בית הבור' is rendered as 'the house of the cistern' based on phrase evidence.",
+      "line_id": 4390,
+      "source_hash": "cfae0c6559d7bdf23c16cd1ba30df21ab73a952fa4a0d45570b920f55113f7ce",
+      "source_evidence_sha256": "0b517d6af69c630bbbe2cf7a309ef7fbcaf91f78551d90d1941caab6ddc2e3da",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 12:9": {
+      "en": "The whole weight of the disks, seventy minas, twenty.",
+      "notes": "The numeral 'seventy' is inferred from the damaged form 'ך֜ך֜ך֜י֜א֜' with no trusted gloss. The final '׃' is a source-script punctuation mark and is omitted from the translation.",
+      "line_id": 4391,
+      "source_hash": "6734784ca145870e505080a18e9f7e4a7a9d990c683f603ca1a3cad9605b407d",
+      "source_evidence_sha256": "594c28c411a33331f66f5fd4c868116a77e11d97b18c43a12bb253d8f0073594",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:1": {
+      "en": "In carob which is in the valley of Achor under part",
+      "notes": "The phrase 'the valley of Achor' is supported by repeated evidence. The gloss for 'חרובא' is uncertain, but the transcription suggests 'carob'. The final phrase 'תחת' is translated as 'under part' based on its lexical gloss, but its exact meaning in this context is unclear.",
+      "line_id": 4215,
+      "source_hash": "b6b3ceffd9b771dc5ec3745b21191c40659bd4c22eb207f1d096c5c996d6748c",
+      "source_evidence_sha256": "e3e5c0850522a32687bd7291589a7b900cae84fcaab763117a157a655f06cc3e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:10": {
+      "en": "The whole of the abundance and the seventh of the tithe",
+      "notes": "The lexical gloss for 'של' is uncertain, and 'אצר' has no trusted gloss. The translation retains the visible morphology and preserves the order of recoverable words.",
+      "line_id": 4224,
+      "source_hash": "2b38bb4da14e1e92a488ea24fb210093324032a073d52a391ce5186aee9c036c",
+      "source_evidence_sha256": "075ac81c55e231a3cb9c51bd07659e0545362e78c371e06af4f3c61378f18f6f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:11": {
+      "en": "Second, [no recoverable text] opening in the skirts of the cubit from the north",
+      "notes": "The verb 'מפוגל' has no trusted gloss and is omitted. The transcription includes an unknown punctuation mark (׃) and a damaged form ('פתח׳ו'), which are handled conservatively.",
+      "line_id": 4225,
+      "source_hash": "ae43054e20fad6d936239d50e9575f1de9820b0af5af536a40e0b8182cbda378",
+      "source_evidence_sha256": "6b3c08f64df8ca4a9053c40343fcff7d96dc9519e052af2b2c38b604edb82fcb",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:12": {
+      "en": "cubits six unto the hollow of the immersion",
+      "notes": "The phrase 'cubits six' is supported by repeated phrase evidence. The term 'hollow' is a conservative translation of 'ניקרת' based on visible morphology, though its gloss is uncertain. 'טבילה' is translated as 'immersion' based on its lexical gloss, but its uncertainty is noted. The Greek characters 'ΧΑΓ' and the final punctuation mark are omitted as they cannot be translated independently.",
+      "line_id": 4226,
+      "source_hash": "ecd4ffe0eb458e829a3a458ff406d9d565b6d15c4420e5056adc97664897a054",
+      "source_evidence_sha256": "dff92e8f1c0278bcd7e9745d67437b34083285620a0664ec30d6501554e91023",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:13": {
+      "en": "In the shrub of the being thick of the platform in descending to the left",
+      "notes": "Uncertain readings in 'שי?א' (shrub/concern) and 'מעב##א' (be thick). The word 'מנס' has no trusted gloss. Translation preserves all recoverable elements but remains fragmentary.",
+      "line_id": 4227,
+      "source_hash": "70b4a07bc25300681cd28fbf1767164d850a120ec97165d5cf52a66ab351bea2",
+      "source_evidence_sha256": "af69de73881eb4ad7a5fc66288410b22baf831c8457eb0be77dd33ebaa088dcc",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:14": {
+      "en": "Height from the floor three cubits silver forty",
+      "notes": "Uncertain transcription in 'floor'; reconstructed text in 'silver'; no trusted gloss for 'forty'",
+      "line_id": 4228,
+      "source_hash": "e9d2248043c92d1bbd808b16e2cb45ff073f7a1d9beeced7a3948f2839626fc1",
+      "source_evidence_sha256": "8ed0cf9721472a25bcf78395dd71a24c758ccd93cf7c8ef73566f63990f08526",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:15": {
+      "en": "disk forty",
+      "notes": "The second word's lexical gloss is uncertain, and the final character is an untranslatable punctuation mark.",
+      "line_id": 4229,
+      "source_hash": "d4acaf20c11323e53a071816eb58524b82c475608f275275dfa728b8506f467a",
+      "source_evidence_sha256": "c82c7a1152c838c79c810bc2ec19af98b8af53c0b45b5354c6209098c6b627cb",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:2": {
+      "en": "The ascents of the entrance to the sunrise, cubits",
+      "notes": "Uncertainty in the transcription affects the word 'ב##יאה' (entrance), which is marked as uncertain.",
+      "line_id": 4216,
+      "source_hash": "8658f24471717c8c7b025e6ff900079ed1e0ae284300074b6d9e126703060432",
+      "source_evidence_sha256": "25fa46dc7d21a979fefc320d1b776f05079fda0ba527dff13328eb43126d6447",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:3": {
+      "en": "stall forty field silver and tools",
+      "notes": "The first word's gloss 'stall' is uncertain. 'ארבעין' is a damaged form of 'forty'. 'שדת' is a singular feminine noun with no trusted gloss. 'כסף' is clearly 'silver'. 'כלי׳ה' is a plural masculine noun meaning 'tools', with a damaged suffix.",
+      "line_id": 4217,
+      "source_hash": "2e75648089bf9dc257fa65ade07cf3559392743bb60e95eca10e88b3675934fc",
+      "source_evidence_sha256": "98cfb5026f133b1f9725a24d3fc1c9a66b963f1f28e40dfa866c67b2405081a3",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:4": {
+      "en": "weight of seven-teen disks",
+      "notes": "The Greek fragment 'ΚΕΝ' and the final punctuation mark are untranslatable and omitted. The phrase 'seven-teen' is supported by repeated phrase evidence.",
+      "line_id": 4218,
+      "source_hash": "7b7b3b7e1d54aea883a603bf361a57de951733aca3a656eddd4b67df19cf8308",
+      "source_evidence_sha256": "92ede1144627895c72dbbd0fd4a8623ec97c601b59ce4e9f3a3ffcc3a28cd45a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:5": {
+      "en": "in soul in layer the ? plates",
+      "notes": "Uncertain reading of 'נדב#ך' (layer) and 'ש##ל##ש##י' (?). The phrase is fragmented and lacks clear context.",
+      "line_id": 4219,
+      "source_hash": "b11b8949236b32aed61534412992a9801fd19f853069bee74e946f2d20a6698f",
+      "source_evidence_sha256": "7a09157b4f677894a2b04156fc10c987311e6afbc13c3a138624b16e8d18819a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:6": {
+      "en": "Gold one hundred in the great cistern that is in the court",
+      "notes": "The numerical value 'one hundred' is uncertain due to the ambiguous form 'א֜ק֜'. The relative particle 'ש' is translated as 'that is' for clarity.",
+      "line_id": 4220,
+      "source_hash": "35325c76a50698d0aab4a91db775d90cdddc75412f3f7fa9c7c427575f5da1e9",
+      "source_evidence_sha256": "21c7f1cfe20ae6d050c951b93a2c55e22a7ba4d38e6ebe631325792ea122a587",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:7": {
+      "en": "The prestalins, a cistern in its floor, stop up in the ornament",
+      "notes": "The term 'prestalins' is of uncertain meaning (glossed as '?'). The phrase 'in its floor' reflects the suffixed form of 'קרקע׳ו' (floor / Karka) but the possessive relationship is implicit in English. The verb 'stop up' is a participle, and the final preposition 'in' introduces the object 'ornament'.",
+      "line_id": 4221,
+      "source_hash": "ac9821228a847878f6d3c256ec79d9a739f91e03d10985c660906ba506bcd430",
+      "source_evidence_sha256": "c62c208be547e4c5bc4e284eb9701ea6f748d6f2d8f31bc5e13951284635c689",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:8": {
+      "en": "Toward the opening of the upper disks, nine hundred",
+      "notes": "The phrase 'nine hundred' is supported by repeated phrase evidence. The term 'disks' is a translation of 'ככרין', which is glossed as 'disk' in the lexical data.",
+      "line_id": 4222,
+      "source_hash": "ec709aa8a790a9d644251bec295f4ae7c5f922a0d893a4a6a7172004f6bfee4e",
+      "source_evidence_sha256": "9fe79db8511da9f0b89786b785a44b2608d9ee5da4042f29a344e141a00d6f26",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 1:9": {
+      "en": "In a mound of tools of abundance of gleams and coverings",
+      "notes": "The transcription contains overlapping characters and uncertain lexical items, particularly 'כחלת' and 'של', which lack clear glosses. The translation preserves recoverable words in order but notes the ambiguity and potential textual corruption.",
+      "line_id": 4223,
+      "source_hash": "17607697ebe642677087db5b25d928b9b46bb2ebdbfc41ba7acb78b1b6d94352",
+      "source_evidence_sha256": "ede97646af67bfc99b9d6a3a551d4c3f74eff77b9b63214cd4fdd578a362154e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:1": {
+      "en": "In the cistern of salt which is under the ascents",
+      "notes": "",
+      "line_id": 4230,
+      "source_hash": "52c14556807bde59f32af2ccc344a7082c5873485011cfe1f0b286a30a4234a3",
+      "source_evidence_sha256": "616625f6e650610a0eade3459c81a628ed0af3b735d1b70aeaa0dce204db59fe",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:10": {
+      "en": "In the cistern which is under the wall from the sunrise",
+      "notes": "Uncertainty in the relative particle 'ש#'. The phrase 'תחת חומא' is translated as 'under the wall' based on visible morphology and lexical glosses.",
+      "line_id": 4239,
+      "source_hash": "e93c3ac8b7da729f423f51400f42e5af7a7f19874aaa012bc0a2d8cb95ff80cb",
+      "source_evidence_sha256": "15ffff5d00928415be4059cd4990a6ff99c61abf5c62e3428632e6929bf88435",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:11": {
+      "en": "In the tooth of the rock, pitchers of silver six",
+      "notes": "The phrase 'the tooth of the rock' is supported by repeated phrase evidence. The sequence 'silver six' is partially supported, but the exact relationship is unclear. The particle 'של' has no trusted gloss and its function is uncertain.",
+      "line_id": 4240,
+      "source_hash": "9e2f29e26379876d84ee3cc515cc909b54367c9e0872d35825d60a8c58f90b48",
+      "source_evidence_sha256": "b8128491e0d3e1515338b15d33cdee0a440b6e3cd0b5aa418620f1ef4806ca10",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:12": {
+      "en": "Her entrance under the basin, the great one",
+      "notes": "The translation follows the visible morphology and lexical glosses. The term 'basin' is used for 'סף' based on the provided gloss, though it may also mean 'threshold'. The final colon in the transcription is omitted as it does not contribute to the translation.",
+      "line_id": 4241,
+      "source_hash": "c59361cd206e66c865cb96f85ba4f6ea98b5699a96d351647f9c5269bc768a12",
+      "source_evidence_sha256": "9943738d97e14fde579d78f6e1764d6db9374e0325a5a488c145d49a1338f7a5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:13": {
+      "en": "In the pool in the sunrise in the corner post",
+      "notes": "Uncertain reading of 'ב#רכ#א' (pool) and 'כחלת' (unknown meaning).",
+      "line_id": 4242,
+      "source_hash": "2ba0c4a8ca0c38cd3841340a6e4bac4c1384340ec2228280ada726e315daa3d2",
+      "source_evidence_sha256": "81989ff42fe7c96f4d1cb104573e77a0589b3578a0cbeab5e953e5798a9b9706",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:14": {
+      "en": "The northern one, dig cubits in four",
+      "notes": "Uncertain term at position 5; phrase evidence suggests 'cubits by' or 'on [day] four-', but context favors 'in' as a preposition.",
+      "line_id": 4243,
+      "source_hash": "f60f780089fb3eb76c172a39f5d54fd77317bba584541b1270f4d53bf94374c9",
+      "source_evidence_sha256": "be7790920cff7e10ec9d881921f65d4409ad570eea786232660302dfa54c3630",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:15": {
+      "en": "disks twenty-two",
+      "notes": "The numerical value 'twenty-two' is uncertain due to the ambiguous form 'ך֜א֜א֜'. The final mark '׃' is omitted from the translation as it cannot be independently translated.",
+      "line_id": 4244,
+      "source_hash": "f29656a80c29c311bfd32fc861175a44a4333933dc2de3ef24ad68dabffec96d",
+      "source_evidence_sha256": "a7d1dc6dca2bc93f890c3980f406e4a78e34ba2564f62c0971cff61410b93e84",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:2": {
+      "en": "forty-one disks",
+      "notes": "The transcription contains a mix of Hebrew and Greek characters, with uncertain numerical and lexical elements. The Hebrew 'ככרין' is translated as 'disks' based on the lexical gloss, and 'ך֜ך֜א֜' is interpreted as '41' despite its uncertain gloss. The Greek 'ΗΝ' and the final Hebrew punctuation mark '׃' are omitted from the translation due to lack of clear meaning or independent translatability.",
+      "line_id": 4231,
+      "source_hash": "feef94abd6d787b30f5f72c31a52c4ea05ed12d30925c45e2a2807b205cba926",
+      "source_evidence_sha256": "b8eb88d35e3887747bf9391c4dce430021533349ac6cc87a31c98fb6d539b2ea",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:3": {
+      "en": "In the cave of the house of the rinser, the old one in the layer",
+      "notes": "Uncertainty in the gloss for 'בית' (house?) and 'רובד' (layer?); 'ישן' is marked as uncertain in the source.",
+      "line_id": 4232,
+      "source_hash": "36b41dafa690468cf5b9588aee990286de9adae688c57aa9eb508139ef23a88a",
+      "source_evidence_sha256": "89b7869e7499af678a9badb0b24dc70eb885e7995dad62d9430e36988eb8348a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:4": {
+      "en": "The third plates of gold, sixty and five.",
+      "notes": "The term 'ששין' is uncertain, but context suggests 'sixty'. The final 'ΘΕ' and '׃' are untranslatable and omitted.",
+      "line_id": 4233,
+      "source_hash": "37466d67d748e4feaa33900bea4b6bdfe987096fa599fb9549daa73aa938d61e",
+      "source_evidence_sha256": "b1451cf5d6c909fc6bd2ba3310efe24b4a5566b693522d5e1d02943dc772cf7d",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:5": {
+      "en": "In the cellar which is in the court of Mati, trees and their writings",
+      "notes": "The meaning of 'Mati' (מתיה) is uncertain, as indicated by the lexical gloss '?'. The phrase 'and their writings' is a reconstruction based on the suffix 'ן' (indicating a plural form) attached to 'כתב' (writing), but the exact referent is unclear.",
+      "line_id": 4234,
+      "source_hash": "fef076282f1ea27f3b4fc0e845da76dfd9abcae14d5406cabd081c7ac4f78722",
+      "source_evidence_sha256": "765f13dc2d9e5a8caedd770c66a82617fb7998951353b8fa3dffbc06e2a6683a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:6": {
+      "en": "in all tools and silver talents seventy",
+      "notes": "Uncertainty in reconstruction of 'in' (position 2) and 'tools' (position 3). The term 'seventy' (position 7) lacks a trusted gloss but is retained as recoverable. The final punctuation mark (position 8) is omitted as it cannot be translated independently.",
+      "line_id": 4235,
+      "source_hash": "725395c59dab40ecb3c7a495a5b3f2895c18122a0070ca8db1c5771ed634e13c",
+      "source_evidence_sha256": "55a8b210783828c7915f372d271c8b706ed34a1ad33246ab7543ba61eb64c8ed",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:7": {
+      "en": "In the cistern which is counterpart to the eastern gate",
+      "notes": "The term 'מזרחי' (eastern) is uncertain due to lack of trusted gloss, but the context suggests a directional or locational meaning.",
+      "line_id": 4236,
+      "source_hash": "937a762769a0dceff298f3f4daa8b00e7d7cb633d337ca77a2275c20b10ed587",
+      "source_evidence_sha256": "f9fa5362c08c9c863f54489327f270ea195969d89d3f5aa4c8dc840b7f0c7c9e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:8": {
+      "en": "Remote cubits nine-teen in all tools",
+      "notes": "The phrase 'nine-teen' is a compound number based on repeated phrase evidence. 'In all' is a contextual rendering of the preposition and noun combination.",
+      "line_id": 4237,
+      "source_hash": "82f08ca06f3399084e0e6db1d81d61a33b98e10f7af4b4aa2fc82d7d28c025ec",
+      "source_evidence_sha256": "7c04d4a7fe3d7f9da6a0eb711610e08b147a9fdd601a0ab091a3049d419e8334",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 2:9": {
+      "en": "And in the damaged, in the disks of ten",
+      "notes": "The term 'מזקא' is uncertain and left as 'damaged' due to lack of a trusted gloss. The Greek fragment 'ΔΙ' and the final punctuation mark are omitted as they cannot be translated independently. The phrase 'in the valley' is not supported by the visible transcription and is therefore not used.",
+      "line_id": 4238,
+      "source_hash": "1769bc0038dabf7795445edec1fd0b6463fb1d6506eb56636c9602fcab998051",
+      "source_evidence_sha256": "f22486997677987c9fc334a01776fe2fec5aa2cdb8080eb1c01db20144136e5e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:1": {
+      "en": "In the court under the corner of the south",
+      "notes": "Uncertain reconstruction of 'חצ[ ר' as 'court'; uncertain meaning of 'דרו' as 'south'.",
+      "line_id": 4245,
+      "source_hash": "a4c61992bd8760c48ef6f8dc213c793c3dc5a4717cc8776567fc91648572b071",
+      "source_evidence_sha256": "5fb8e99341095b2d02d5c4e2ff618a50973ccb5be2568e98d2d377b2053d1ff2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:10": {
+      "en": "under the corner the western",
+      "notes": "The final word 'מערבית' (western) has no trusted gloss, but its form and morphology suggest an adjective agreeing with a feminine singular noun. The translation retains this agreement but notes the uncertainty.",
+      "line_id": 4254,
+      "source_hash": "522973a78e60c625e2e9b3992b2ff48f1182176d0f999f438c69836b2d5d3b16",
+      "source_evidence_sha256": "250cc1887ec45158b00600dfcca61b81513d8e70bc5878f222bea895c172693b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:11": {
+      "en": "in the grave which is in the bread from his sunrise",
+      "notes": "The term 'מלחמ' (bread) is uncertain and may require further context for accurate translation.",
+      "line_id": 4255,
+      "source_hash": "91c56699b0a22e824776502216c6c64a636df6cfeb21df6b8f57b24050a39ef4",
+      "source_evidence_sha256": "40b4a71876ac4a0fc71f1c1224f3519144727a2d2033532558d33730187e07c6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:12": {
+      "en": "in the north cubits under the cubits",
+      "notes": "The transcription contains a damaged form 'צפנ׳ו' which is interpreted as 'north' based on the lemma and gloss. The final 'המ' is a truncated form of 'אמות' (cubits) due to visible damage.",
+      "line_id": 4256,
+      "source_hash": "1331718eb2fc8b229a3fd0f3770eb897e4718fa5c2f5f359e346b6eda486331c",
+      "source_evidence_sha256": "e5c328577e54ae8b3226d17aa5aa1d7eec5665c7e315847383dfdfd934bc9db3",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:13": {
+      "en": "Dig three round loaves",
+      "notes": "The transcription includes an uncertain initial character 'ת' and a damaged numerical sequence 'י֜א֜אׄאׅ' with no recoverable meaning. The phrase 'שלוש ככ' is supported by repeated evidence as 'three round loaves'.",
+      "line_id": 4257,
+      "source_hash": "b83f2b8b4ce5b582144e730d8a78a261318e5d1a32ab28394e40e013ccad2e15",
+      "source_evidence_sha256": "1f844eeb322c0b6bf943dfafe8f770fd033c55ec9e6d7bca9f2b6923370a9d13",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:2": {
+      "en": "From (dig) cubits nine tools of silver and gold of",
+      "notes": "The initial word 'מית' is unattested and its meaning is uncertain. The verb 'חפר' is reconstructed and translated as 'dig' based on morphology. The phrase 'כלי כסף' is supported by repeated evidence as 'articles of silver', but 'articles' is omitted to preserve literal translation. The final particle 'של' is unattested and its function is unclear.",
+      "line_id": 4246,
+      "source_hash": "8766418886450f331efbafacba288ec882110d177d7bda538598cb7f005ab7de",
+      "source_evidence_sha256": "6a143e0de61211e921e0c22374f06c3193dc65a3fa1a1b85c3d700228c9ea2fb",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:3": {
+      "en": "abundance of bowls cups bowls",
+      "notes": "",
+      "line_id": 4247,
+      "source_hash": "c2fd7deca53f46fa35eb2e6679ba37fbd0c70108e46eb6ee29c705048964559c",
+      "source_evidence_sha256": "d038c94afba239b7d403db900076ad32e6d86986de355cf4ce26a09b193f19bc",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:4": {
+      "en": "jars of all six hundreds and nine",
+      "notes": "The phrase 'six hundreds' is supported by repeated phrase evidence. The final word is a masculine singular number, but its gloss is uncertain.",
+      "line_id": 4248,
+      "source_hash": "f6de40d6d8284a58b727924d3c78bcf3b372829cdf47f8b64404bf94ae75d738",
+      "source_evidence_sha256": "7b08416bc7d404f3de639fd2592723e16c10f9873a22cad6b70fbd9703aee85c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:5": {
+      "en": "under the corner the other of the east",
+      "notes": "The translation follows the visible morphology and lexical glosses. The term 'מזרח' (east) is treated as a feminine singular adjective due to its morphology, despite the gloss being uncertain.",
+      "line_id": 4249,
+      "source_hash": "7f14afaafe001a857b02b160da5f0072c39410a03cfe42d69e56d954181ad318",
+      "source_evidence_sha256": "57cecf066235ac9e6510ecf76fbad4f1790902297f8afea623e27069162da718",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:6": {
+      "en": "Dig cubits six ten silver",
+      "notes": "The phrase 'six ten' is rendered as 'sixteen' based on repeated phrase evidence. The verb 'dig' is an imperative. The translation preserves the order and content of recoverable words without adding unlicensed connectors or subjects.",
+      "line_id": 4250,
+      "source_hash": "cbfbf1f3988a56e6f3867fd093a59165b16d30c0d1fe8157578a6c787ce6945a",
+      "source_evidence_sha256": "7f741e613049e1f7a6198fb76ec87d79e4c7bb8d881d47c36af1d3bd6bc6ff8f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:7": {
+      "en": "disks forty",
+      "notes": "The transcription contains a mix of Hebrew and Greek characters, with uncertain or unclear elements. The Hebrew 'ככ' is translated as 'disks' based on the lexical gloss, and 'ך֜ך֜' is interpreted as 'forty' despite the uncertain gloss. The Greek 'ΤΡ' and the final Hebrew punctuation mark '׃' are omitted from the translation due to lack of clear meaning or independent translatability.",
+      "line_id": 4251,
+      "source_hash": "e276baea31a4c34a1917083134dbc5768c187715f21703a1fd04be738dc76d59",
+      "source_evidence_sha256": "49b3966e7df0097607093f0128b0601f0a6ebd2feb69b305161c11ffb22485aa",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:8": {
+      "en": "In a garment that is in war in its north",
+      "notes": "The term 'מלחמ' (war) is uncertain due to incomplete transcription. The phrase structure is fragmented, and the exact relationship between 'garment' and 'war' is unclear.",
+      "line_id": 4252,
+      "source_hash": "dfaa808458456491022e4976bd5e5aa6e5f05569eb9ffddae124731080dc222e",
+      "source_evidence_sha256": "52bd8ba7cefb63b45da15a1aa2dfbbdce111d80dc30bc5093933e7014f735ec6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 3:9": {
+      "en": "tools of abundance, garments, entrance",
+      "notes": "The third word 'לב#ו?שי(< ן >)' is uncertain due to damage in the transcription. The translation retains the context-free glosses for each word, preserving the visible morphology and order.",
+      "line_id": 4253,
+      "source_hash": "86726c7ae4422b6082d9b1507679122cfcf74174d39520a1c3f0ffd9502d3003",
+      "source_evidence_sha256": "bb2893530215430142cb44cc5d66e8f9c76122cd819e0f2bf249e027b1a3fa3e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:10": {
+      "en": "not silver talents one hundred",
+      "notes": "The transcription contains overlapping phrase evidence for 'silver talents' and 'talents one hundred'. The initial 'לא' negates the following phrase, but its exact relationship to the subsequent words is uncertain due to the lack of clear syntactic structure.",
+      "line_id": 4267,
+      "source_hash": "3b8f251dac957fb4dd2a61a6b3ee10eacc30c8a0e6bf0016d1582dd9c09a290c",
+      "source_evidence_sha256": "2cd821aaf970a98e96e8204f74abe3b1b5059ed85d2605fb86eb7794afc9e808",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:11": {
+      "en": "In the garment of the eastern one that is in the north",
+      "notes": "The term 'מזרחית' (eastern) is feminine singular, but its exact sense is uncertain. The final word 'כח' is unclear and may be a scribal error or abbreviation.",
+      "line_id": 4268,
+      "source_hash": "7a3a97fad468e604a4615b8691f96b0dc32e94c9880e42f9486ecf67c64309dc",
+      "source_evidence_sha256": "790bf4a02d2f629f67c0b147595e9dd54f4049e16ab95551a56945a1a1d33ea2",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:12": {
+      "en": "silver talents seventy",
+      "notes": "The initial 'לת' and final '׃' are untranslatable and omitted. 'ככ' is rendered as 'talents' based on repeated phrase evidence.",
+      "line_id": 4269,
+      "source_hash": "a28f87c345a374e32f372f3547396a1a63c0124e8489f044a8d7f40e73d43252",
+      "source_evidence_sha256": "254d434a962042d6204c83e143a2cca6400716f4979a8df6f697ea030243b26a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:13": {
+      "en": "In Yagar of the valley of the Secacah, dig",
+      "notes": "The lexical glosses for 'יְגָר' and 'שֶׁל' are uncertain. The verb 'חפר' can mean either 'dig' or 'be ashamed', but the imperative form and context suggest 'dig' is more appropriate.",
+      "line_id": 4270,
+      "source_hash": "f38c53e935f38374be7893502bfc76da559b347e8df83e1cf10f64bfa8a73337",
+      "source_evidence_sha256": "3b6f77f7f139f9a342ebf461d4253bfe7337be993c7a9bd5904642ab63b6f915",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:14": {
+      "en": "cubit silver talents twelve",
+      "notes": "The final symbol (׃) is untranslatable and omitted. The number 'twelve' is inferred from the visible form 'י֜א֜א֜' despite uncertain gloss.",
+      "line_id": 4271,
+      "source_hash": "64aff67ddd1198ef2add466aa571a7d05c7c6a26d51eb5dc5d650545a50e1467",
+      "source_evidence_sha256": "b50e39efa1e9747d478738b7f6cc453faaeade7b6c570a6bfad433d87bf1cfa6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:2": {
+      "en": "In her northern disks fourteen",
+      "notes": "Uncertain reconstruction of 'disks'; final Greek characters and punctuation mark untranslatable.",
+      "line_id": 4259,
+      "source_hash": "8b1ee19086351c6069dc4560d6db4747b63382b5ba13e88b1a23c83f042be8be",
+      "source_evidence_sha256": "0a0aab68c90c7a4378e6806feda4eade7efefece36476461286aa58b112b2d22",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:3": {
+      "en": "in the cubit of her coming in your entrance",
+      "notes": "Uncertainty due to damaged and reconstructed text, particularly around the verb 'come' and the following lacuna.",
+      "line_id": 4260,
+      "source_hash": "95eb1efba7fdbdccc430d37455db54f1fb3b4731dd5d9978a194187d53d6ab08",
+      "source_evidence_sha256": "9947c7ec23a5023ffc205c8bb7d76d029b6d1f4c0cdbab2f2ce67cb4332afe2d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:4": {
+      "en": "forty cubits and one silver",
+      "notes": "The number 'forty' is reconstructed. The word 'one' is uncertain.",
+      "line_id": 4261,
+      "source_hash": "22e83ba619f9c6e227a94988efef02eed5bc8542c6c41e665ab10358d8e0242d",
+      "source_evidence_sha256": "1e75513e3fa2a79d9a68eebdc277239677c4b099aa1e8e79c102f7ef13f63a45",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:5": {
+      "en": "disks fifty-five",
+      "notes": "The numerical value is uncertain due to damaged transcription. The final mark is untranslatable and omitted.",
+      "line_id": 4262,
+      "source_hash": "622ceb5f453d21a438b4057aeb04839fe5208424c4b92757a6c7381463a5e2a6",
+      "source_evidence_sha256": "e02cb012ec543117eec8ead25e3d6d9cf19510109dfacacf0151f00ee908fa44",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:6": {
+      "en": "Between the two rocks in the valley of Achor",
+      "notes": "The phrase 'the valley of Achor' is supported by repeated evidence. The word 'כ##יפין' (rocks) is marked as uncertain in the source.",
+      "line_id": 4263,
+      "source_hash": "5fda07481f4f9a5e31641a99bd4c86409ba4a03d9d87f4fd0a3a40f2f65a664f",
+      "source_evidence_sha256": "b5c227e9ae14b49ac1a2c706652d8841fb0f3944b36760094081249a132f7fa2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:7": {
+      "en": "In the midst, dig three cubits",
+      "notes": "The verb 'dig' is uncertain due to damage in the transcription. The phrase 'three cubits' is supported by repeated evidence, though the specific pattern support is low.",
+      "line_id": 4264,
+      "source_hash": "42edf033c6195c23d0dba3c3a9e37dc9143621ebfe5daa710d7b6b19c037d696",
+      "source_evidence_sha256": "875baaa3e065dfdf332d075cb477f1d9bae40d9e3a24a8ce0fd3e4ad465c1c8d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:8": {
+      "en": "There two cooking pots full of silver",
+      "notes": "The form 'מלאי#?ן' is uncertain, but the translation retains 'full' based on the provided lexical gloss.",
+      "line_id": 4265,
+      "source_hash": "b6388945770c2f3238ae7fddd37881e4dc005756c77379bdcd57839ebf81a2af",
+      "source_evidence_sha256": "bb1eded2e7c027c10f0240271f77137bd24384a0f77bb4a472d07d10f2449789",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 4:9": {
+      "en": "In the garment the red in skirts the sluggishness",
+      "notes": "The translation follows the visible morphology and lexical glosses. The phrase is fragmented, and the relationships between the elements are unclear. The term 'עצ' is given as 'sluggishness' based on the provided gloss, but its exact meaning in this context is uncertain.",
+      "line_id": 4266,
+      "source_hash": "63ac723c1a089d0546b691000352f9fa5fa73e60244a6eebf62bcd712312c6be",
+      "source_evidence_sha256": "76acda0745a37711246008fa7b73688130f10fb828927242dfda5d538de60f78",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:1": {
+      "en": "In the head of the cubit of the waters of the valley",
+      "notes": "Uncertainty in the transcription of 'מים#' and reconstruction of '[ של'.",
+      "line_id": 4272,
+      "source_hash": "68d01236adbdb68507c2baa1077baa9f032e06e1e6d412f81e3dd26252669c9f",
+      "source_evidence_sha256": "102582c8a29f2aeee6e41079bce34d95745bdfef630d540227888cb8d0a22385",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:10": {
+      "en": "cubits sixty dig cubits",
+      "notes": "The second instance of 'אמות' is translated as 'cubits' based on the provided gloss, despite the uncertainty in the gloss for 'ששין'. The verb 'חפור' is translated as 'dig' based on its visible morphology and lexical gloss.",
+      "line_id": 4281,
+      "source_hash": "37a7bf4de3220c76add513d222c38fd3468da7b394f631da21e2bcf3d1535a16",
+      "source_evidence_sha256": "e896f204f40d87429f2000441eb800696752b32f4084bc4b4814c2e648ee9dbf",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:11": {
+      "en": "three silver talents",
+      "notes": "The final characters 'ך֜א֜א֜אׄ' and the punctuation mark '׃' are untranslatable and omitted.",
+      "line_id": 4282,
+      "source_hash": "7d0b122bc8f33095a00e1b9a09c7d599a89e462e968ecbda1f1b0b05a362c82e",
+      "source_evidence_sha256": "b980a42221ed35731d9895e352f00c513a640080b76a032c970e6fe131a92819",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:12": {
+      "en": "in the grave that is in the wadi of the palm",
+      "notes": "The final word 'כפא' is translated as 'palm' based on the provided gloss, though its exact meaning in this context is uncertain.",
+      "line_id": 4283,
+      "source_hash": "465ddb1005b9014794159addc73f95117e0401a0dec56c02a1da7ffe7507158b",
+      "source_evidence_sha256": "060ffba4e28f12be5cc037985db8dc5ed6324b5806e33e14f70dbf5073b2a3b9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:13": {
+      "en": "In the entrance from Jericho to Secacah",
+      "notes": "The lexical_gloss for 'ירחו' is uncertain, but the context suggests it refers to Jericho. 'סככא' is translated as Secacah based on the provided gloss.",
+      "line_id": 4284,
+      "source_hash": "9aeaa25aee0e372179419b1201f2eaa9b6d4baf51bc3dfc9ef18492031309b5a",
+      "source_evidence_sha256": "191f7b9db62ae4b951c8f5a7bd4a032cea6c8e41e095953b07ee0b3670e700b9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:14": {
+      "en": "Dig cubits seven disks thirty-two",
+      "notes": "The transcription is partially damaged, and the exact meaning of the final numerical term is uncertain. The verb 'dig' is reconstructed from a damaged form, and its imperative mood is inferred from the context-free gloss.",
+      "line_id": 4285,
+      "source_hash": "bcf710a0028621a3bfe9e5ffc8c7cca5a2301f0d22928a98da14fd47cd200d10",
+      "source_evidence_sha256": "6826f60a2e838d476ac40a7b54e20481f4936b366f247b5ae0e92ae34353fc48",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:2": {
+      "en": "Secacah from the north under the stone",
+      "notes": "Uncertainty in the reconstruction of 'under' (תחת) and the phrase 'the stone' due to damage in the transcription.",
+      "line_id": 4273,
+      "source_hash": "7e1bba1a0299b736701d1ecb80adb628fd8c387fb27a33cc605dd89e1a56b43d",
+      "source_evidence_sha256": "1b55b0832981e617c4be85e7e6cff067552f36218aa2b5f92d149122dbecb0af",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:3": {
+      "en": "The great one, dig three cubits",
+      "notes": "The phrase 'three cubits' is supported by repeated phrase evidence. The verb 'dig' is an imperative, but the subject is not explicitly stated in the source text.",
+      "line_id": 4274,
+      "source_hash": "858a52f962d9081f4eb617ba8d626df3dadc4e35b75fa8072d21704b306036bd",
+      "source_evidence_sha256": "b7928ce1ba7452fb0a6b4ed6076fd5f65bd71cdd46c4b01a9cb188e5d41fce27",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:4": {
+      "en": "silver talents",
+      "notes": "The transcription contains untranslatable characters and a numeral with no trusted gloss. The phrase 'silver talents' is supported by repeated evidence, but the exact quantity or additional details are unclear.",
+      "line_id": 4275,
+      "source_hash": "348936db4fede40ff36753da30b12f85465b2b26282480531c377561e6865d48",
+      "source_evidence_sha256": "2206a10f0e72318843a90fdd2c744ee79f6ddbe55bd9c6888116d6eae4ca859e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:5": {
+      "en": "In a crack which is in Secacah of the sunrise",
+      "notes": "Uncertainty in the transcription and gloss of 'סדק' and 'מזר##ח##' limits confidence in the translation.",
+      "line_id": 4276,
+      "source_hash": "8c1adbd676a4d48a9b45e563d62af1aeeec8598d166ca8bf8e3079c533923a38",
+      "source_evidence_sha256": "d8acad130164b1731d3a1a11f4eb571913240f62536c8f2654027550ddef3e93",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:6": {
+      "en": "I will speak of Solomon's tools",
+      "notes": "The phrase 'Solomon all' is supported by repeated evidence, but 'all' is not directly recoverable from the text. The word 'אשיח' is translated based on its visible form and morphology, but its exact meaning is uncertain. The word 'של' is omitted from the translation as its meaning is unclear and not supported by evidence.",
+      "line_id": 4277,
+      "source_hash": "1b9c5573c2922e367c44af98c913083afb29edddd293aba3eb36b644ec74f3d6",
+      "source_evidence_sha256": "3c34af8e366377f3729989a8d569c99373d98a54e44a4896428a061ccaf45d2c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:7": {
+      "en": "Abundance and their writing by them",
+      "notes": "The final punctuation mark (׃) is omitted as it has no direct English equivalent. The suffix '-ם' in 'אצל׳ם' indicates a third-person masculine plural possessive, translated as 'their' and 'by them' to maintain grammatical relationships.",
+      "line_id": 4278,
+      "source_hash": "c8c4b9b69252e2556458f3e31da544b16b67c627f804f89da34d945f5d69e8b0",
+      "source_evidence_sha256": "089143dec02b80194a5d6e51eb680c43a31bf8e2d6a37e63265f4e98fd476508",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:8": {
+      "en": "from upon the slice of Solomon",
+      "notes": "The particle 'של' has no trusted gloss, but its presence is preserved in the translation. The final word 'שלומ' is a clear reference to Solomon, despite the damaged form.",
+      "line_id": 4279,
+      "source_hash": "50b2efe04ccb20c35eac00d0d799b1afe65262235e1f7e6b90958e6a7b27de58",
+      "source_evidence_sha256": "7ae81f916cbe4ac351bcfd9bbffd09e1aa963a2cd5c5dc5da8fa163d815a0587",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 5:9": {
+      "en": "and unto the great stone",
+      "notes": "",
+      "line_id": 4280,
+      "source_hash": "1d1be6ee7058819372916d5f471172072ea18e6e69b1304a81dba01dff00a4e1",
+      "source_evidence_sha256": "e27b3e0e29a7e091699db19ecb943b1d009eb8b8dcc6a79efcb62241fc040235",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:1": {
+      "en": "in the cave of the pillar of the two",
+      "notes": "The preposition 'in' is reconstructed. The phrase 'of the two' is uncertain due to the unclear meaning of 'של' in this context.",
+      "line_id": 4286,
+      "source_hash": "19cb609a7726ce4e3b3e791ed8ee53871c950bed6638dcb6a50878605c1beef6",
+      "source_evidence_sha256": "b40694dc1de40626f72c45138e1a6c2f564bc83f43445c4ef9cc70bc842332f9",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:10": {
+      "en": "Nine cubits disks twenty-one",
+      "notes": "The final numeral 'ך֜א֜' is uncertain and translated as 'twenty-one' based on visible form. The sentence structure is fragmented, and the relationship between 'cubits' and 'disks' is unclear.",
+      "line_id": 4295,
+      "source_hash": "fb5f2a2f9d0cebe0a679d9a67964a9d3d7ced63f801c0d9bc78763a3fdae7ebe",
+      "source_evidence_sha256": "a9570b60f20e1e0014dd31ad5b3019749f7336d0b4e0eead7992c41051f7c860",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:11": {
+      "en": "in the dwelling-place of the queen on the side",
+      "notes": "",
+      "line_id": 4296,
+      "source_hash": "5ef9345d16e1c5a1affd24db26e4d9154700795f834dc183a65c75a404ff2437",
+      "source_evidence_sha256": "9b5c145184933ecbc8ef047a9f3faf10b11873d19568f0f897df37aea6005dbd",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:12": {
+      "en": "The western one, dig cubits",
+      "notes": "The adjective 'מערבי' (western) has no trusted gloss, but its form and morphology suggest 'western'. The verb 'חפר' is translated as 'dig' based on its visible morphology and lexical gloss. The noun 'אמות' is translated as 'cubits' based on its lexical gloss, though it could also refer to a proper noun 'Ammah'.",
+      "line_id": 4297,
+      "source_hash": "77a96d757bfced3ba73515fe182d3f451ae2c680a83fab3fba8b767c6885cc24",
+      "source_evidence_sha256": "362a91b25e9fd2621abae39b8def32a71262410bada788e8ad2b8e0fafde9f77",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:13": {
+      "en": "two plus ten disks",
+      "notes": "The sequence 'א֜א֜א֜א֜א֜א֜א֜ך֜' and the final '׃' are untranslatable and omitted.",
+      "line_id": 4298,
+      "source_hash": "b8c8f47d9ac3c9f669cd0b10d54f060f76dbe155dbf4c2bb1708f6ba962b8083",
+      "source_evidence_sha256": "a3cda8881fac80ec43585484c49e6064dda8707ff72f18d7000498b4a43be684",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:14": {
+      "en": "In Yagar, in the storehouse of the priest",
+      "notes": "The terms 'Yagar' and 'storehouse' are uncertain due to unclear lexical glosses.",
+      "line_id": 4299,
+      "source_hash": "b6fd7928a730ac713faec597ac9095ef818a67f2082252633cec71e339184a2e",
+      "source_evidence_sha256": "89a9dfc2d54cef5f5d221084cfe973bf2bc8157bf24aa03c1e48dee613da155d",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:2": {
+      "en": "the openings the one arranging the sunrise",
+      "notes": "The transcription includes a reconstructed particle 'ה' at the beginning, and the verb 'צופא' is in the qal participle form, which is translated as 'the one arranging' to maintain the participial sense. The noun 'מזרח' is translated as 'sunrise' based on its lexical gloss.",
+      "line_id": 4287,
+      "source_hash": "cdd3590b78fefda91aa55cce684c1535b40121177669e1bcffcae69c6f1bcc70",
+      "source_evidence_sha256": "91da591acbccd228f54c59231fe110a044fc06c4eea037915a4ee19ce9c4cda5",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:3": {
+      "en": "In the northern opening, dig",
+      "notes": "The preposition 'in' is reconstructed. The verb 'dig' is an imperative.",
+      "line_id": 4288,
+      "source_hash": "3689df28b039de2ecbb691bb4e5b63dc04f46516f3eec0382c8c3cff86599809",
+      "source_evidence_sha256": "38e1b2f2b0b78d7fb5fc468a059040bea929e1dc6a7551a41e566ee0211774ac",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:4": {
+      "en": "three cubits there slight",
+      "notes": "The phrase 'cubits three' is supported by repeated phrase evidence, but the translation follows the word order of the source text. The term 'slight' is a context-free gloss for the final word, with no further disambiguation available.",
+      "line_id": 4289,
+      "source_hash": "758da6b4e71d5dd9d3b36ecd74d5d939c49c786e9697f3c15b2bf4b061badb2e",
+      "source_evidence_sha256": "54b2f9fb933e116bfc50d1873e36d3db64ed4bd22a3352fa9e84865325880417",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:5": {
+      "en": "in the one book under it",
+      "notes": "The phrase 'in the book' is supported by repeated phrase evidence. 'One' is a context-free gloss for 'אחד'. 'Under it' is a literal translation of 'תחת׳ו'.",
+      "line_id": 4290,
+      "source_hash": "2de190feef87864b885946894abf5dff726418e138a00c1b234cfc2d6cfa7b30",
+      "source_evidence_sha256": "ef24ff964f12f441ac343ec919b9dac475f2fc903c1cedeec8add46f8d17e3c5",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:6": {
+      "en": "disks forty two",
+      "notes": "The transcription contains damaged or uncertain characters, particularly in the numerical component, which is translated as 'forty two' based on the available evidence. The final mark is omitted from the translation as it cannot be independently translated.",
+      "line_id": 4291,
+      "source_hash": "3e908a313ed28f68cdb780cb3231b5dc538c4acc30db9179d1ea624a989389a9",
+      "source_evidence_sha256": "faa6d26e91ae220a8dcce876c1e2dd65653a7af7ebcf40859a7c0b1d4d9a50dc",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:7": {
+      "en": "in the cave of the corner",
+      "notes": "The transcription is partially damaged, particularly the final character of the last word (פנ?א). The lexical gloss for 'של' is uncertain, but its visible form and morphology are treated as binding. No high-confidence semantic constraints or repeated phrase evidence is available to disambiguate further.",
+      "line_id": 4292,
+      "source_hash": "815b3fdf92d075cfe38ace219e45318e7bdecffc2d117e3af2bd73318f8fbbae",
+      "source_evidence_sha256": "48e7717ffa94a4b65db280447b1dfe21244c5527e9ac9e95154cac023ddec2bd",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:8": {
+      "en": "of the stone of the one looking out",
+      "notes": "The first word 'של' is translated as 'of' based on its morphological tag 'Pp', though its gloss is uncertain. The verb 'צופא' is rendered as 'looking out' based on the qal participle form, with 'one' added to represent the implied subject due to the singular masculine morphology, though the text does not explicitly state a subject.",
+      "line_id": 4293,
+      "source_hash": "f196278b84776396c2b2b765f7df6408e496de8e320544e00f1b484f4466c0fc",
+      "source_evidence_sha256": "75b31eb3a558e1f0982b271610719c210d06028237b69473dddc872b4a2dd9bd",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 6:9": {
+      "en": "To the sunrise, dig in the opening",
+      "notes": "",
+      "line_id": 4294,
+      "source_hash": "0e02fa4b0ce55ff693478ec3114d1de99fd95624f167dd9b0ffcc154b5adb308",
+      "source_evidence_sha256": "95c761d55dd1280ed3fe30a9d1bb369e7b2c905baa8895bba4f7c235db4d45a8",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:1": {
+      "en": "The great, dig cubits",
+      "notes": "Uncertainty in the verb 'dig' (חפ#ור#) due to damage. The word 'cubits' is reconstructed.",
+      "line_id": 4300,
+      "source_hash": "19356d2e0bb230428df5911e5db3456dced557d09c4e20c8a66efbfa60ac3f0f",
+      "source_evidence_sha256": "8d37bb3090e532ab11eaee2c35b427e55e959c9890b0247119b06b969b6ebde1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:10": {
+      "en": "pitchers of silver six",
+      "notes": "The phrase 'silver six' is supported by repeated phrase evidence, but its exact meaning remains uncertain. The final source character is untranslatable and omitted.",
+      "line_id": 4309,
+      "source_hash": "195b9e33df44ba134c383aa7c6a45e5d3e29251920b787226608cf8bac47d0b5",
+      "source_evidence_sha256": "53ba0eab039b67acc01767e9b072fe7e47d163c0e4e7d54264b4ec9ae8b1d33e",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:11": {
+      "en": "In pulverise under the corner of the nail",
+      "notes": "",
+      "line_id": 4310,
+      "source_hash": "ac61d55427fe836d2ac70244d52b056b0ad5f9e8bf2711c4c12e247b0743c1f8",
+      "source_evidence_sha256": "348590e31e5dcafe20afb54a705e65ce8fe43c92efcb1339babab223975add44",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:12": {
+      "en": "The eastern one, dig cubits seven",
+      "notes": "The adjective 'מזרחית' (eastern) is feminine singular, but its exact sense is uncertain. The verb 'חפור' (dig) is an imperative, but its subject is not explicitly stated. The noun 'אמות' (cubits) is plural, and 'שבע' (seven) is a cardinal number.",
+      "line_id": 4311,
+      "source_hash": "021341227cb4bd6b2119e55e74aef1d31a20a4d4cd845742f4836e375a2ec78d",
+      "source_evidence_sha256": "c4bcbbacf784d23e673011ee8cf5f5c5776f2cccb1e80b4753d6aeeb315845ff",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:13": {
+      "en": "disks twenty-two",
+      "notes": "The numeral 'כא' is interpreted as 'twenty-two' based on visible morphology, though its gloss is uncertain. The final mark '׃' is omitted as it cannot be translated independently.",
+      "line_id": 4312,
+      "source_hash": "1dedcab284c6a2eac7fe9f2bdf560f94f895b38d4e7758779a9d9e61c7f4bd51",
+      "source_evidence_sha256": "df78823c24ddc9649f71d3964da1cf3c8c4492973fc3fd9aa8fc12c664d64d68",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:14": {
+      "en": "upon the mouth of the waters of the Chozeh",
+      "notes": "The term 'יציאת' (position 3) has no trusted gloss, but its morphology suggests a feminine singular noun. 'של' (position 6) and 'כוז' (position 8) also lack trusted glosses, with 'כוז' being a proper noun or placeholder. Translation preserves visible forms and structure.",
+      "line_id": 4313,
+      "source_hash": "20e85dc34bf65730577234510814fa048479d71a4a92c31589732f14da7ec71a",
+      "source_evidence_sha256": "d2b6308c48ea93f55c24bf9fd9830839a35e8cc8761c51aad1b3ed43bf94c151",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:15": {
+      "en": "Dig three cubits unto the row",
+      "notes": "The phrase 'three cubits' is supported by repeated phrase evidence. The verb 'dig' is an imperative. The preposition 'unto' is chosen based on the context-free gloss of 'עד'. The noun 'row' is translated based on its context-free gloss, though it could also mean 'mountain'.",
+      "line_id": 4314,
+      "source_hash": "50dfcec3b3c0bfa0b5c4f3c394c841c42bf5d2daf5584bca114d2157fdb30fe7",
+      "source_evidence_sha256": "893586336cca835d7b8a9e78ed0a8d1e8dbae09a2b1260f8822fa86f46397d5f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:16": {
+      "en": "eighty gold talents two",
+      "notes": "The sequence 'ך֜ך֜ך֜ך֜' is interpreted as 'eighty' based on visible morphology, though its gloss is uncertain. The phrase 'gold talents' is supported by repeated evidence. 'Two' is a direct gloss for 'שתים'.",
+      "line_id": 4315,
+      "source_hash": "b5d3a1ca9db6998d0fa2b5fc95ad2bd548cf79b81e153c116593912b2d39c17c",
+      "source_evidence_sha256": "80c462ffd2b98305672f30205a1a58d4e97e8d9bc75a3d063a853b3c5473309b",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:2": {
+      "en": "nine disks twenty-two",
+      "notes": "The transcription includes damaged and uncertain elements, particularly in the third word, which is represented as ']ך֜א֜אׄ' with no trusted gloss. The translation reflects recoverable words in order, preserving uncertainty without speculative additions.",
+      "line_id": 4301,
+      "source_hash": "096ac1fccd2e5db00eab0cc74365a579f7886a4749a59eca6a76afd1528d6a7f",
+      "source_evidence_sha256": "93cfd284850c0227533af67cf003c77a2f9a334004dc472c4528434515d52114",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:3": {
+      "en": "in the cubit of",
+      "notes": "The transcription is heavily damaged, with uncertain and reconstructed elements. The final characters 'קי#? # [' and 'ε' are not independently translatable and are omitted. The phrase remains incomplete.",
+      "line_id": 4302,
+      "source_hash": "8489cb009807721f6c8b5955d56b25b3445c39e6329de61d4195b4f50683f2a2",
+      "source_evidence_sha256": "733bd2134748ba5e643fbc3801cfafa4180c22250ca8c4c71bb55d0220ed3307",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:4": {
+      "en": "the Zephonite the great",
+      "notes": "The term 'Zephonite' is a reconstructed form of the adjective 'צפוני', meaning 'northern' or associated with Zephon. The word 'אשיח' is unattested and its meaning is uncertain, so it is omitted from the translation.",
+      "line_id": 4303,
+      "source_hash": "4166610dac4b026468dc6f6623fd0a5bb3b2cc74b4664c53b868295a447c1f95",
+      "source_evidence_sha256": "b28d5390a84630a1817dbd2f50965807f74b11b98b1d0d7865044aeecd0e7d6c",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:5": {
+      "en": "in four winds",
+      "notes": "The transcription includes a damaged word 'רוח[ ות' reconstructed as 'winds'. The final character 'ε' is untranslatable and omitted.",
+      "line_id": 4304,
+      "source_hash": "e142e47a2891b08602bd00856dd7d36de140af31eab0baee1aea6114c6da8117",
+      "source_evidence_sha256": "210f38ab28f883bdfedfd0c9f30c9327939e68af495af738d016a740dbda100f",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:6": {
+      "en": "Smear twenty cubits and four",
+      "notes": "The transcription is partially damaged, with reconstructions and uncertainty in the third word ('twenty'). The phrase 'cubits twenty' is supported by repeated evidence, but the exact syntax is unclear. The translation preserves the recoverable material without adding missing subjects or smoothing the English.",
+      "line_id": 4305,
+      "source_hash": "0e0fb33023cc0ab72671e75db2d01b26b6b566b132b4821104bfb16d4c752598",
+      "source_evidence_sha256": "072963815849a34c77b624a31eef034a82ca6ba348632d19c69b1b32505f25ea",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:7": {
+      "en": "four hundred disks",
+      "notes": "",
+      "line_id": 4306,
+      "source_hash": "4618f129e4d47076e0cb9650d409713f95dd8ef33341777e596217b8698a9dc0",
+      "source_evidence_sha256": "2dd8e9de3f19d9ebf70fd7781bd68ad8746a4325259283b51a9e3f15f83e32af",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:8": {
+      "en": "In the cave of the side of the coolness",
+      "notes": "Uncertainty in the reconstruction of 'מקר##[ א ]' (coolness) and the meaning of 'של' (unknown gloss).",
+      "line_id": 4307,
+      "source_hash": "4fcbdb09c5acc3309cfcbcb516114274f7ac6e25464f47d16d01b8b4476372ab",
+      "source_evidence_sha256": "2b691237f245bee208069bf0bc9d44c41627e35302e71a3611b2dcc0bda7ba83",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 7:9": {
+      "en": "The thorn-bush, dig cubits six",
+      "notes": "The phrase 'cubits sixty' is a repeated pattern in the source, but 'six' is the visible transcription here. No recoverable text supports 'dig it' or 'dig them' as an imperative. The lexical glosses are context-free aids; 'thorn-bush' and 'cubits' are selected based on visible morphology and transcription.",
+      "line_id": 4308,
+      "source_hash": "39e8ff181af561fa80aa2e4f9d9ca85c11264ef6e761423921efd2f2a306d77b",
+      "source_evidence_sha256": "ea1ad78b092a0d63c6c2da478d03ada0e897c240dac2a4cb90a6accb98d10ad4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:1": {
+      "en": "[in] a cubit of that in the way of sunrise",
+      "notes": "Uncertain reconstruction of initial preposition. Final noun 'בית' is uncertain and omitted from translation.",
+      "line_id": 4316,
+      "source_hash": "e70ebf479cd096d5355a270ec238c3d00489498a1b2c65372a71833a3ecab64d",
+      "source_evidence_sha256": "456f13a3d6434718ce0b35aa09ff5ad231daca7465f8e3a5e123b909cacc4887",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:10": {
+      "en": "In Sheleph of the Sheva the one looking out",
+      "notes": "The third word 'של' has no trusted gloss, but its presence is preserved in the translation. The verb 'צופא' is translated based on its lexical gloss, but its exact sense is uncertain.",
+      "line_id": 4325,
+      "source_hash": "a728cc2f8a2ed7587b07a9bc121770fd213ab2b7dd203c36f1be8d2e6d989554",
+      "source_evidence_sha256": "635cfa30211b12792acfb033922730d24a29047d21b0ef724d7bd9372808f26c",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:11": {
+      "en": "west in south in cellar",
+      "notes": "",
+      "line_id": 4326,
+      "source_hash": "d38c1ae93d80d0fbbfe37439d07488eabb6656e88beec6760a6ff5e4d07a8b17",
+      "source_evidence_sha256": "19a8e26d241b0aa4edac1a3879a84376e6ff640f2e4e256591adbf609f77d913",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:12": {
+      "en": "The one looking out, north, dig cubits",
+      "notes": "The transcription combines verbs and nouns in a way that is grammatically ambiguous. The translation follows the visible word order, but the exact relationship between the actions and the objects is uncertain.",
+      "line_id": 4327,
+      "source_hash": "be1730e6bf371e163502e40ba6e04cd9585cc762f62bff80fe3a35cbd3e9f058",
+      "source_evidence_sha256": "e76b946c09a782ebeda8813121771af022b079bc7d41119b7776261d18a64609",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:13": {
+      "en": "Twenty and four disks",
+      "notes": "The final characters (ך֜ך֜ך֜א֜א֜א֜א֜אֽ) and the following punctuation mark (׃) are untranslatable and omitted.",
+      "line_id": 4328,
+      "source_hash": "03ab94d13e0df80f7f7bdedc33b2d5f68755ab10e5cafc73c595f99a4d9e06cc",
+      "source_evidence_sha256": "ae451a170aff6ea66360a1b0285afafd47aba404f20c61e4ab9a087b843bcfe9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:14": {
+      "en": "In the generation of the Sheva in the tower (in the cellar) which is in it, dig",
+      "notes": "Uncertain gloss for 'צויח' and 'של'. The verb 'חפור' is marked as uncertain in the source.",
+      "line_id": 4329,
+      "source_hash": "02c32243fe2addc6b8d9c8e7da33804050c7e20b56e02b32d2b0008f69d357ff",
+      "source_evidence_sha256": "a27eaeb051baa9b77834a4b2c0abd5315bf009b4b03594eb9214242f4062668e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:15": {
+      "en": "one cubit ten",
+      "notes": "The transcription is partially uncertain, particularly the final word 'עס##רה', which is glossed as '-teen' but marked as uncertain.",
+      "line_id": 4330,
+      "source_hash": "9b81c4e4c82f3d27556c3a9b528f4467fd000801b8e5ee1376c15f0a056d051b",
+      "source_evidence_sha256": "85fbc6eba8f862bfcbcb8c40ab479c93f1a87f166509c875566fcdac2c3dc31a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:16": {
+      "en": "silver talents",
+      "notes": "The final characters 'ך֜ך֜ך֜י֜' and '׃' are untranslatable and omitted.",
+      "line_id": 4331,
+      "source_hash": "24627879365b6b2e607035495e27e0270f20ef7e5e09e3a50725db143af4e168",
+      "source_evidence_sha256": "9e021d732634fe3d901d1d0f7b07433cd1ad41ea71b2e90862e0b6d2f75a10c6",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:2": {
+      "en": "supply of sunrise backwards",
+      "notes": "",
+      "line_id": 4317,
+      "source_hash": "e7518a3c913510d8ca5e57256d5a606b414d258e95c008a07b089cd89a6676e7",
+      "source_evidence_sha256": "a4d774d1b3d7f00bdbf2a5642fa6b6dd44f5104267b5966f3a582e91ee4b2d8a",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:3": {
+      "en": "Tools of abundance and letters of ten",
+      "notes": "The final numeral is uncertain due to damage in the source text.",
+      "line_id": 4318,
+      "source_hash": "873881c8bcd99ba0600ccfbcbf6a905160753a346eb76091e36256777b827509",
+      "source_evidence_sha256": "88dad485bab308b8e5d696a0359155c0b24ebb098a59d1ea85e077db45dd027a",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:4": {
+      "en": "in the valley of the external in your midst",
+      "notes": "The final word 'ד#ר #' is uncertain and cannot be translated independently; it is omitted from the translation.",
+      "line_id": 4319,
+      "source_hash": "76b7144b3b9d6458026d127a9215ae959c3826e90080c6f340dfedc0324c6ee5",
+      "source_evidence_sha256": "c8448d453c9680825fbeea43c49f34f7690f8aa3dbe111133a22392fd33c573e",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:5": {
+      "en": "Upon the stone, dig seven cubits",
+      "notes": "",
+      "line_id": 4320,
+      "source_hash": "2b62d9b76db4507dd0124a663337d6e38cd5ff40e25afbcba0c0a9d81b1c4124",
+      "source_evidence_sha256": "6ea0640ceceea8eee83bd6f4c1bad6f7007f4a51b9caefec25cef8b91761f029",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:6": {
+      "en": "teen under her silver",
+      "notes": "",
+      "line_id": 4321,
+      "source_hash": "d52a5eb55a8dda369f14b2bb4991fb1c433343facaa2b0300a664cd7795d1e6c",
+      "source_evidence_sha256": "8cf4866dd3c422a2a13d5daa6f84cac5532ffd710b7c8e3ff5ec6a6a425db32f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:7": {
+      "en": "and gold talents seventeen",
+      "notes": "The number 'seventeen' is uncertain due to the damaged state of the transcription.",
+      "line_id": 4322,
+      "source_hash": "3846370add1929cb6bb095c1b6e8b54a08420aace87b84c8845af56d86fc5be5",
+      "source_evidence_sha256": "c1125b7c077d1abf0793eaf185f33ce309ace33f88fc3f59336f74d50ba913bb",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:8": {
+      "en": "In Yagar of the mouth of oppression Kidron",
+      "notes": "The transcription ends with a question mark, but the translation does not reflect uncertainty as per instructions. The lexical gloss for 'יגר' is uncertain, and the form 'של' has no trusted gloss.",
+      "line_id": 4323,
+      "source_hash": "881e53547afcfa2ba124c524ad238d102d83c828c6bf1f42d56b562c4a61284b",
+      "source_evidence_sha256": "407d026eed85bf3174aa3d591d97999e1d93b632a4f4970cc5acebbe0f4a4798",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 8:9": {
+      "en": "Dig cubits three disks",
+      "notes": "The phrase 'cubits three' is supported by repeated phrase evidence. The final sequence of characters is untranslatable and omitted.",
+      "line_id": 4324,
+      "source_hash": "3883112a36dfe380f359bcf44a4e8981cc901213a1a817178f074783d21297dd",
+      "source_evidence_sha256": "f5a99c7b3af8115755ccbc52629ba723c87780330c9a2f8f752d48b174448606",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:1": {
+      "en": "In Shobach which is in the skirts, the drops, smear from the skirts",
+      "notes": "The text contains a relative clause and a command to smear drops from the skirts. The proper noun 'Shobach' is retained as given. The preposition 'from' is added based on the morphology of 'מִן' to complete the sense of the command.",
+      "line_id": 4332,
+      "source_hash": "4718a22e3161b3c8a709a8b94b9b3b05aaf0cbbeb49d6a4c1663879da59c8946",
+      "source_evidence_sha256": "4d507b92b77232b7f83be48dc65b1948b466f8b5a9d4e0ea20944316acf90190",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:10": {
+      "en": "In a lump of silver, a mina, a ban",
+      "notes": "The term 'קומעה' is uncertain and left untranslated as 'lump'; the phrase 'כסף מנה' is supported by repeated evidence as 'silver minas'; 'חרמ' is translated as 'ban' based on its lexical gloss.",
+      "line_id": 4341,
+      "source_hash": "0aabd0c7ac079ca68242ea59319c827614ec9d92909f776764032460b536ec0e",
+      "source_evidence_sha256": "af1411e8595c61a180f739e754f600a498029d1ee46fee25d1d9e8408f41a3fd",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:11": {
+      "en": "in the sound of the waters near to the shoot of the conduit",
+      "notes": "The term 'ביב' (bib) has no trusted gloss, but its context suggests a conduit or channel.",
+      "line_id": 4342,
+      "source_hash": "b7a1224779be06dd2fea7419a2dc72bfe24073348063295a9c6e11fd7b7a27a2",
+      "source_evidence_sha256": "e2b45d250f44a5ecbdd6b35bf616d09a24b2601452586bb26736dd6d84841304",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:12": {
+      "en": "From the sunrise, as to their mouths, dig cubits",
+      "notes": "The transcription contains a damaged word 'מ(< ז >)רח' which is reconstructed as 'מִזְרָח' (sunrise). The verb 'חפור' is an imperative form, translated as 'dig'. The noun 'אמות' is plural, translated as 'cubits'.",
+      "line_id": 4343,
+      "source_hash": "9de98a52e8a58f16f2abe56e831de64a30b0917b3e1f7fd33ac6990d09996bb1",
+      "source_evidence_sha256": "e6b535dacddbaaf81489afff8da354631983a2816daf84e516ac987f60674ac4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:13": {
+      "en": "seven disks",
+      "notes": "The final sequence 'א֜א֜א֜א֜א֜א֜אׄאׄ' and the punctuation mark '׃' are untranslatable and omitted.",
+      "line_id": 4344,
+      "source_hash": "7e7c7c5359e6369bae1c39bf13c33b8189d18434edc94eaf954ab19112212caa",
+      "source_evidence_sha256": "228352c00dcbc32fce9877eb9fd1c2038aa5dc90eb8348d7f8652aa3050a8db4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:14": {
+      "en": "In a garment that is in the north of the mouth, the oppression of the house",
+      "notes": "The translation follows the visible transcription and morphology. The particle 'של' has no trusted gloss, but its presence is preserved. The final word 'בית' is translated as 'house' based on its lexical gloss, though its exact sense is uncertain.",
+      "line_id": 4345,
+      "source_hash": "980c8c3d8c7709e348b4a47edecfaa5f08019d3586483404010a78cf12c8448d",
+      "source_evidence_sha256": "2cf6e9e406d7e434946384229dd82bd43f8a96e24f16efc574e62d4dbd38a301",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:15": {
+      "en": "Tamar in the valley of loose hair",
+      "notes": "The third word is uncertain and its gloss is unknown. The translation reflects the visible transcription and morphology.",
+      "line_id": 4346,
+      "source_hash": "e1e24bdb559a26953e4f9194543222ad6e84cf102348b5feb1a352d01514eca3",
+      "source_evidence_sha256": "50065e4dc427dcb41f1fd14db1f31ec7495401c92e1fd6161c3cb2aca17986a2",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:16": {
+      "en": "all that in net",
+      "notes": "The phrase 'in net' is supported by repeated phrase evidence. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 4347,
+      "source_hash": "8b04463dcad1f254017c0048e9749d2c08fc973a3638ebd8c34f4907178d616d",
+      "source_evidence_sha256": "a830b3b3f876dfb544de47446e087dca87acb38d752d400cc74144edcb01f6e3",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:17": {
+      "en": "In Shobach which is in the stronghold of Nob in the border of the",
+      "notes": "The translation includes a reconstructed term 'border' (תְּחוּם) and assumes a relative clause structure based on visible morphology. The final 'the' (הַ) is incomplete but translated as a determiner.",
+      "line_id": 4348,
+      "source_hash": "32d44d7c9bca6bddd159cb2fa215a3f2eece3f810f45a86381434c8fb02c21a6",
+      "source_evidence_sha256": "de409839b2cab356baad003b8ee0765bbbaea82188c70bae15f7a21bc69168f7",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:2": {
+      "en": "Three cubits thirteen two dig cubits look seven",
+      "notes": "The phrase 'Three cubits thirteen' is supported by repeated phrase evidence. The verb 'dig' is an imperative. The final 'look seven' is uncertain due to the lack of clear context.",
+      "line_id": 4333,
+      "source_hash": "af518e01a2806fd0115c5a4b9043b933ce5aabe32e21548879c9fc2d76d6dc6f",
+      "source_evidence_sha256": "897f15ff50012ee2f549b2323ae8967d9b71e245530b0f5ef22b90ae28a09d49",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:3": {
+      "en": "disks Esther four",
+      "notes": "The translation reflects the recoverable lexical items in order. The final punctuation mark is omitted as it cannot be translated independently.",
+      "line_id": 4334,
+      "source_hash": "3270f7ff3e3e04c0a56da0a069459f39f04b5564f18c51676cecc703761b4828",
+      "source_evidence_sha256": "80d2009bbef080bdd13ad91d0c6719d807b45a680ba082d8401984b6ee50ba42",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:4": {
+      "en": "In the cord of the second in the cellar of the lookout",
+      "notes": "The gloss for 'חבלת' is uncertain; translated as 'cord' based on visible form. The verb 'צופא' is translated as 'lookout' in the context of a place.",
+      "line_id": 4335,
+      "source_hash": "31f1f678704028e68db58c64c6428e9a48d004d9049a9a56f74840f1dd34b738",
+      "source_evidence_sha256": "372d6e7d3d67413dc97bc761efc8cfd1ca1b74d970349cdf5918073a122950c0",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:5": {
+      "en": "Sunrise, dig eight cubits",
+      "notes": "The verb 'dig' is uncertain due to damage in the source text.",
+      "line_id": 4336,
+      "source_hash": "ffdcd65d714c2bd7111fcca8ddf8194a35f8274419d0c076230c82b14c553ebf",
+      "source_evidence_sha256": "a85b2ccd8fba57485fe8a4065a6f2fe1aabfd8708217357c8d7fd2050e3901fc",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:6": {
+      "en": "and half of the disks twenty-three divide",
+      "notes": "The numeral 'כך֜א֜א֜אׄ' is interpreted as '23' based on visible characters, but its exact meaning is uncertain. The final word 'ף' is translated as 'divide' based on its lemma, but its connection to the preceding text is unclear.",
+      "line_id": 4337,
+      "source_hash": "d760b76d6a04e8844b936ec471b4980792f8db54587786e8ae835a4b62832a26",
+      "source_evidence_sha256": "7f423996f0ccb8cdb8f3429f807ba1b32bdb544a962994de3210acd258f4ec16",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:7": {
+      "en": "In the cellars of Horon, in the cellar of the lookout of the sea",
+      "notes": "The meaning of 'חורון' (Horon) is uncertain, as indicated by the lexical gloss '?'. The translation retains the visible form.",
+      "line_id": 4338,
+      "source_hash": "a611b604c7666083237e2e8c64c73b936dd95c70b75a7597258a74bca43c065e",
+      "source_evidence_sha256": "8287bd52a5105195c930513e1aa63089130ac029d6dc6173a302d4d2e73c892f",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:8": {
+      "en": "In a press, dig cubits six-teen",
+      "notes": "The phrase 'six-teen' is supported by repeated phrase evidence. The verb 'dig' is an imperative form of the qal stem. The preposition 'in' is translated based on the context-free gloss of the particle 'בְּ'.",
+      "line_id": 4339,
+      "source_hash": "afe64932cd0c50965e8e35d914b45c2c76d775300f5c7b2553be1952b4146730",
+      "source_evidence_sha256": "b1c36c66a0cefd0b29173ce0888e1bfe74a66b30089cbbe0a571581b6b047307",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "3Q15 9:9": {
+      "en": "disks twenty-two",
+      "notes": "The transcription contains uncertain characters and an unknown lemma for the numerical value, leading to potential ambiguity in the exact meaning or count.",
+      "line_id": 4340,
+      "source_hash": "37c123598e05a90d3e438baed4c17ce01ff8514f38b20b26c85735e96d04b731",
+      "source_evidence_sha256": "6b52e2576e244499f8eaed700a35dbb6a8b44316b8358e52d01789ead42cde52",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

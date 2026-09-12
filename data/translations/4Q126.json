@@ -1,0 +1,265 @@
+{
+  "id": "4Q126",
+  "label": "4Q126",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Greek first draft for crowdsourced human review; not the edition translation.",
+  "line_count": 31,
+  "generator": {
+    "model": "command-a-03-2025",
+    "audit_model": "command-a-plus-05-2026",
+    "backend": "cohere_v2",
+    "prompt_version": "greek-diplomatic-english-v1",
+    "response_contract": "greek-diplomatic-english-v1"
+  },
+  "lines": {
+    "4Q126 1 I:1": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment σηπξδ (spod) is incomplete and uncertain; it cannot be identified as a complete Greek word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "68a061fb8e57e7dd9b7b18c01122e1821b470a2e14da1bbecd3ce604a0b88582",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 I:2": {
+      "en": "[no recoverable text]",
+      "notes": "Only a single letter ν (nu) and a placeholder symbol are present; this does not constitute a recoverable word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "9c83dc51d5f4c31371ace1de8a9f1cac1948004087431c31c9ef96fe8a11c5f1",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 I:3": {
+      "en": "[no recoverable text]",
+      "notes": "The ending νων (nōn) is a partial word fragment and cannot be identified as a complete Greek word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "ea5929931e931a459ef627ad0d98677e6abc8b0281e7aa19bfad2c1003797e1c",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 I:4": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment φρξ (phra) is too short to be a complete word; it cannot be safely translated.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "a9f008861039881581e1659a7442936b4485249fca756f3bdb7acf682b8ca843",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 I:5": {
+      "en": "[no recoverable text]",
+      "notes": "The line contains only placeholder symbols and no legible letters; no translation is possible.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "d2d066259e45505a5c2f5bd703e13ad6074613f197229a0ab655e2171d39ff1f",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 II:2": {
+      "en": "and Lord …",
+      "notes": "\"κι κυ\" translates as \"and Lord\"; \"κυ\" is an abbreviation for κυριε (kúrie) meaning \"Lord.\" Missing text after is indicated by ellipsis.",
+      "source_page": 220,
+      "recoverability": "translated",
+      "source_hash": "29790c63f1017748171b110fcd74e9e03512d86ba5fbf18b4088e2fbceba6fb6",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 II:3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment ασ (as) is incomplete and does not form a full word; the following placeholder also prevents recovery.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "6039e0b9fb9ab51f589b48e054a570399c915a29bb06e2889ddc14a311740238",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 II:4": {
+      "en": "[no recoverable text]",
+      "notes": "Only a single letter β (beta) is present; this does not constitute a recoverable word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "7d121f9ad670f7c562ede415d40c8768306e77fbfc2d7e5e49b051b5d255e597",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 II:5": {
+      "en": "if …",
+      "notes": "The fragment αν (an) corresponds to the conditional particle αν (an) meaning \"if\"; a dot under the alpha indicates reading uncertainty. Missing text after is represented by ellipsis.",
+      "source_page": 220,
+      "recoverability": "translated",
+      "source_hash": "396b1c34bcdb6a33984b1caeb7d4ad39d21bed5def23ee17995fbf7493ab88cc",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 1 II:6": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment στ (st) is incomplete and cannot be identified as a full word; the following placeholder also prevents recovery.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "c224d51d2dc1898fe35d30c3aa6c3ff0685a8b348953ee33708ca5404750eed9",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 2:2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment σατοςτος (satōr) is too fragmentary and uncertain to identify a defensible Greek word; the underdot indicates uncertainty, and the surrounding brackets mark missing text.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "3c45f7c84bc4871689479bf46ef2865f890629c1c206ef1ab449ecda37f65bcb",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 2:3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment κωρπιστος (kōrpidō) is too incomplete to identify a known Greek word; the surrounding brackets indicate missing text on both sides.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "568c4ce025b3a5f9ad82084f77ca48b47eb8f4dc0d74b309bf680a63aabb4721",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 2:4": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment φυβτος (φυβτος) is highly fragmentary with only isolated letters; no defensible lexical content can be recovered.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "5b14c1d133b13bd57d185585931608ab5e622835b96fa587a565b38926a841d5",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 2:5": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment νυβτος (νυβτος) is incomplete and uncertain; the underdots indicate uncertainty on the first two letters, and the remaining letters do not form a recognizable Greek word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "315ac855302c713b9998bc56da4b5d51d66f6347b4c4345b8d671b4c364551f2",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 2:6": {
+      "en": "... either Lord ...",
+      "notes": "The reading contains ειτε (either) with an underdot on the epsilon, indicating some uncertainty but the word is recognizable. The following κυριοιον (kyrion) is partially preserved as κυριοον; the missing letters are indicated by brackets, but the likely reconstruction is κυριοον (accusative of κυριοσ, “Lord”). The surrounding brackets in the source indicate missing text before and after the phrase.",
+      "source_page": 220,
+      "recoverability": "partial",
+      "source_hash": "454743068883144ff90a2affd1d6ba86f99f1981ae9663938d035d4c5a3a10d4",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 3:2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment ενμος (ενμος) is too fragmentary to identify a defensible Greek word; the underdot indicates uncertainty on the omicron, and the surrounding brackets mark missing text.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "31e6540c116c45643c71342e0d4bc37bcfc3d9f5980774736ee8751cad25a8ef",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 3:3": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment ουυνυς (ουυνυς) is incomplete and uncertain; the underdots on nu and epsilon indicate uncertainty, and the letters do not clearly form a known Greek word.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "7d8e9b65bea3d1ed95d8bccb3f24fedd2995d15456b6e1a4bfb118188669b9cc",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 3:4": {
+      "en": "... poiē ...",
+      "notes": "The fragment ποιηος (poiēs) is partially preserved; it likely belongs to a verb such as ποιηοω (poieō, “to make/do”) or a noun. The surrounding brackets indicate missing text before and after.",
+      "source_page": 220,
+      "recoverability": "partial",
+      "source_hash": "b70173022d50b4d6a8d4586af76678cea66a61c0325046a0b4771369f5c08f6b",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 3:5": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment αςτος (αςτος) is too fragmentary to recover any defensible lexical content; the surrounding brackets mark missing text.",
+      "source_page": 220,
+      "recoverability": "insufficient",
+      "source_hash": "241246d55c92d1467ae2d89e7d00cc15a0ed3e234cd228d2616b212ec0e756eb",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 4-5:1": {
+      "en": "[no recoverable text]",
+      "notes": "The source contains only isolated letters ως (ως) and other missing segments marked by brackets; no recognizable word can be recovered.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "464745cb257e1f96bbd0f96f5cc556586da3da1082333a84982afc24d20d02c1",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 4-5:2": {
+      "en": "... autou ton ...",
+      "notes": "The fragment αυτουτος (autou) and τος (ton) are partially preserved; they correspond to the genitive singular of the first person singular pronoun (“his/her/their”) and the accusative singular neuter article (“the”). The surrounding brackets indicate missing text before and after.",
+      "source_page": 221,
+      "recoverability": "partial",
+      "source_hash": "d4f720f86ed6eb2171eb0fef6419fa722ac6c45309ced9d289cb8b09ea740aab",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 4-5:3": {
+      "en": "... ous panta ...",
+      "notes": "The fragment ους (ous) and παστος (panta) are partially preserved; ους likely belongs to a pronoun or article (“all”) and παστος means “all”. The surrounding brackets indicate missing text before and after.",
+      "source_page": 221,
+      "recoverability": "partial",
+      "source_hash": "5eeb5296101f1e504c38c2ccd15aa0b93d863c5027ddea6d8c68c25c8542e64b",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 4-5:4": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment ονς (ονς) and ωπος (ωπος) are too fragmentary to identify a defensible Greek word; the surrounding brackets mark missing text.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "0f58bb125dd6c0fa8e3038079a1a6f2b7382d9ef634f8675167f3da1925a17b5",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 6:1": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment στος (στος) is too incomplete to recover a recognizable Greek word; the surrounding brackets indicate missing text.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "84146f829dcfc37e8e7bc2b9deea8da128e145325df79b56b108ac82a9dc80cd",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 6:2": {
+      "en": "[no recoverable text]",
+      "notes": "The fragment αςτος (αςτος) is incomplete and uncertain; the underdot on alpha indicates uncertainty, and the remaining letters do not form a recognizable Greek word.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "ce1a72ba2f77f73d11e9f198e8664860bfec1377d0911d01857ba35e2600a960",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 6:3": {
+      "en": "[no recoverable text]",
+      "notes": "Only isolated letters κ and ατ remain; insufficient to identify any complete Greek word.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "989b630d7e3dd7c89e05f9f049eab59cdd646ad29cce4d7e4e08dcd099c02c23",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 7:1": {
+      "en": "[no recoverable text]",
+      "notes": "Fragment \"ον\" is too short to form a complete Greek word; cannot be definitively identified.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "47cb345b671e9b8f8d2cf6afe52dd6030d31fdb69efbf1cd356d2f0488c6086a",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 7:2": {
+      "en": "... child ...",
+      "notes": "Recoverable lexical element \"παιδ\" corresponds to \"child\"; surrounding text is missing.",
+      "source_page": 221,
+      "recoverability": "partial",
+      "source_hash": "00d9a7d6690e74256a7fd961bc1d63af092b86152c70b46d88513f597d2c2242",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 7:3": {
+      "en": "... we ...",
+      "notes": "Fragment \"ωμεν\" corresponds to first‑person plural subjunctive ending \"we\"; missing preceding root.",
+      "source_page": 221,
+      "recoverability": "partial",
+      "source_hash": "6e92c871b8bedbe8e6a27e8112ee7093d893f67b8cc949b0cfe40ba22bd826ee",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 7:4": {
+      "en": "[no recoverable text]",
+      "notes": "Fragment \"σειαν\" is too incomplete to identify a definite Greek word.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "6b2a4ceddced9d6e77ad5e20b01bb776c849c7aef0c9a42119ff5905e1ea232f",
+      "source_condition": "fragmentary_uncertain"
+    },
+    "4Q126 8:1": {
+      "en": "[no recoverable text]",
+      "notes": "Only a single letter \"ν\" survives; insufficient for word identification.",
+      "source_page": 221,
+      "recoverability": "insufficient",
+      "source_hash": "cb139a5d10a8daae62ba2f2aa513f9dc40f9f2c20ac5899130aa95e1f47fd587",
+      "source_condition": "fragmentary_uncertain"
+    }
+  }
+}

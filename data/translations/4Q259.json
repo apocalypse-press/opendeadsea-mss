@@ -1,0 +1,547 @@
+{
+  "id": "4Q259",
+  "label": "4Q259",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 53,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q259 1:10": {
+      "en": "It was incurable and fined six months and a man who spits to the midst of a seat",
+      "notes": "The transcription is heavily damaged with multiple uncertain and reconstructed words. The phrase 'six months' is supported by repeated phrase evidence. The translation conservatively follows the recoverable text, preserving uncertainty and avoiding additions.",
+      "line_id": 9807,
+      "source_hash": "7bbd5f717f0ec7dcb5ca94abb2e05de23e30c85be3aab1c8c6fd6995ab02f63a",
+      "source_evidence_sha256": "380b34039a7490f9bce0dee8b598fc39e951a7116da437226f192ab5531598b5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:11": {
+      "en": "The many were fined for thirty days. And a man who goes out",
+      "notes": "Uncertain reconstruction and damage throughout, especially in 'much / chief / dart / great' (רבי#?ם), 'grandsons' (שלש ]י#?ם##), and 'day' (י#?ו#?ם##). The phrase 'were fined for thirty days' is a conservative interpretation of the visible morphology and lexical glosses, but the exact relationship between 'fined' and 'thirty days' is unclear. The final clause 'And a man who goes out' is incomplete due to damage, and its connection to the preceding sentence is uncertain.",
+      "line_id": 9808,
+      "source_hash": "0df2dfda91ad09892661740006b84082e73737aff1459f81962d0aafa7b687ad",
+      "source_evidence_sha256": "d59dbc116858f3b79caf5b2988b48ee2ac03976cd0d7bc89ff765cd6d1219272",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:12": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription is heavily damaged, with many uncertain and reconstructed words. Key terms like 'hand' (יָד), 'garment' (בֶּגֶד), and 'nakedness' (עֶרְוָה) are partially recoverable but lack sufficient context for a coherent translation. The phrase 'your soot' from positions 7-8 is unsupported by the visible text. No defensible English translation can be constructed from the surviving material.",
+      "line_id": 9809,
+      "source_hash": "994ed088d60998c992a04ca819bdf1376711644a60b4c026d6fe5198e834ce38",
+      "source_evidence_sha256": "125e071d92dadae1a26576ec86bfc20b0514f50da7bfa2236b6898c4510a1a94",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:13": {
+      "en": "And he was fined sixty days. And that he laughs in folly to make hear",
+      "notes": "Uncertain reading in 'sixty' (ש#ש##ים) and the relative pronoun (א#ש##ר##). Reconstructed text in 'laughs' (יש##חק##[). The phrase 'to make hear' is an infinitive construct.",
+      "line_id": 9810,
+      "source_hash": "3ecdd630410d4f73e7a55574e3279138d08b998a6d5d424a483ac8038465b2ab",
+      "source_evidence_sha256": "b58a7f1ae3c46a9fa1b01bc60f9d0e3dea26a0ec8477e3f22d8469f5287d834d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:14": {
+      "en": "His sound and he fined thirty days and the one who goes out the hand of his left",
+      "notes": "The transcription is heavily damaged with reconstructions and uncertainties. The phrase 'the hand of his left' is a tentative rendering based on recoverable fragments, but its coherence is unclear. The term 'fined' is a conservative choice for 'ענשׁ' despite its unusual sense here. The number 'thirty' is uncertain due to damage. The particle 'and' is repeated due to visible morphology, though its second occurrence is uncertain.",
+      "line_id": 9811,
+      "source_hash": "adc6f18de7e29b4d0b2bc84168bbfdde903d2f881ad4b9021fe2155bf1cbcd7e",
+      "source_evidence_sha256": "c18a44b6d962661e7ca41bf92d7ad13eb1ac05f382dc46c3999ba3c8ab400922",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:15": {
+      "en": "To run down in and he was fined ten days",
+      "notes": "Uncertainty in transcription and reconstruction affects the translation of several words, including 'ש##ו#?ח##' (run down), 'ב#׳[ ה' (in), and 'י ]מ##י#?[ ם' (days). The phrase 'ten days' is supported by repeated phrase evidence. The translation conservatively preserves all recoverable lexical items and their order, despite damage and uncertainty.",
+      "line_id": 9812,
+      "source_hash": "99d53a30b515541c6e8df3446e5d1761dcdf1f8fbdf036d058ced9b81772e48a",
+      "source_evidence_sha256": "5d0eb639d48584053386029dc624d2937dbf4854ba465c73a4c37df6d559f52b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:4": {
+      "en": "six months and to avenge his life all the words and he spoke with mouth",
+      "notes": "Uncertain transcription and reconstruction in 'months' and 'mouth'.",
+      "line_id": 9801,
+      "source_hash": "5ef32bdf883a8710a531ef8b2c239201e4ed79a0f26c97acc949b7c9b8cfeaf1",
+      "source_evidence_sha256": "45d5e1a0a31a029f8388b1ab4392132054315cf93b10f80d9011a27a734b13d7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:5": {
+      "en": "A stupid word of three months. And speaking in the midst of the words of his fellow, ten.",
+      "notes": "The phrase 'three months' is supported by repeated phrase evidence. The phrase 'in the midst of the words of his fellow' is a paraphrase based on the available evidence. The final 'ten' is a direct translation of the last word, but its relationship to the preceding text is uncertain.",
+      "line_id": 9802,
+      "source_hash": "33041b649d2f412112167f58584081562cb0990081b3525662c194d8bb060d2e",
+      "source_evidence_sha256": "70c59286180ed949070a3371038843bcd9c20643fd4bc606c5f471ec0d0a4af7",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:6": {
+      "en": "Days. And whoever lies down and sleeps in the seat of the many, thirty days. And thus to a man.",
+      "notes": "The translation follows the visible transcription and morphology. The lexical glosses are used as aids, and the translation preserves the grammatical person, number, and semantic relationships. The notes field is empty as there are no significant uncertainties or lacunae to report.",
+      "line_id": 9803,
+      "source_hash": "69b16bd5dfefefb5a58b2b48a7875953e6af92def95c213ca9188a5ccaaa5489",
+      "source_evidence_sha256": "9df7ea05ed7c18897e21c09744807b52ccf0abae2b94ea1958083f0a7d334b82",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:7": {
+      "en": "He will escape from the seat of the great who did not take counsel. And he slumbered until three times.",
+      "notes": "The transcription is heavily damaged, with several reconstructed and uncertain words. The phrase 'three times' is supported by repeated phrase evidence. The verb 'slumber' is uncertain due to the damaged transcription. The relative particle 'which' is omitted due to uncertainty.",
+      "line_id": 9804,
+      "source_hash": "7b94c1b1a54bf82ce9a3ea9cd3868d2f513eb69b2faa5ef9e5df7c4b3bd86c8e",
+      "source_evidence_sha256": "af92224106634ee59f60cf0eb984e1507aee41119b5e9050a273960782713ed8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:8": {
+      "en": "Upon one seat and he was fined ten days and if they raise up and he escaped",
+      "notes": "Uncertain transcription and reconstruction in 'upon' (position 1), 'seat' (position 2), and 'ten' (position 6). Phrase evidence supports 'ten days' (positions 6-7).",
+      "line_id": 9805,
+      "source_hash": "34d11a24778ddcf8daca577bbbcd2c3ab96f0707a2bff9fdd69e2da86a907d28",
+      "source_evidence_sha256": "43f08b3d7a5a4183b136ab6838f8b545dd56c23afb3b7e01665979ae8abfa580",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 1:9": {
+      "en": "And he was fined thirty days. And blessed be you before his fellow, naked, and not",
+      "notes": "The translation includes uncertain and reconstructed elements. The phrase 'of the wickedness' and '[was] walking before front' are supported by phrase evidence but not directly reflected in the translation due to uncertainty. The lexical gloss 'grandsons' for 'שלושים' is incorrect; it should be 'thirty'.",
+      "line_id": 9806,
+      "source_hash": "bc350b5dc4d5b8f443af17dce7f10a222c9e2dedd899dd6cf56042195a9a27c3",
+      "source_evidence_sha256": "7deff961283137d97c81fabd0f173bfe3941c8f9af2eeff9ada29628a903b7a2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:10": {
+      "en": "Complete in all the exile[s] from all the law to make trustworthiness, justice, and justice",
+      "notes": "The phrase 'all the exile[s]' is a contextual rendering of 'כול הנגלה' based on repeated phrase evidence. The phrase 'all the law' is similarly supported for 'כול התורה'.",
+      "line_id": 9820,
+      "source_hash": "0a2d6be91d589f8dc79fe75537737c6768f8a3cdd7f55eadb80151f52b1905f0",
+      "source_evidence_sha256": "d6f19dc87672d13970b0c873c6cd1163b8648a01c5092ea826d5649ebc0f4b2a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:11": {
+      "en": "And love of loyalty and be cautious to walk a man with his fellow to keep steadiness in earth in form support and in humility",
+      "notes": "Uncertain reconstruction of 'steadiness' (א ]מ##ונה). Phrase 'he went a man' has low support (0.1333) and is not adopted.",
+      "line_id": 9821,
+      "source_hash": "c01429270f8b3680ed72abcd9f084d8d46df166832950f330a4f5fa08b32ec39",
+      "source_evidence_sha256": "32e162c5557ba001a7ea27b0dc23958541150baef8d27746b6e2b4609f29e389",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:12": {
+      "en": "And a wind breaks and to like sin in deeds of justice and distress a melting pot and walk with whole",
+      "notes": "The translation includes uncertain and reconstructed elements, particularly in the verbs 'breaks' (שׁבר_1) and 'walk' (הלך), and the nouns 'sin' (עָוֹן) and 'melting pot' (מַצְרֵף). The phrase structure is fragmented, and some words are partially damaged or unclear.",
+      "line_id": 9822,
+      "source_hash": "c676f61a19dc11582de5ce9aca4c3d6283ecf826b2378a5c4b1dfecf8714496c",
+      "source_evidence_sha256": "0fd82faa5af672a9fb761ed94231cada04c6037dad282ef844e27f1f16f89b9d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:13": {
+      "en": "In the measure of the trustworthiness and in its establishment, the time. In being these in Israel, counsel is firm, the gathering.",
+      "notes": "The translation includes reconstructed and uncertain terms. The phrase 'of Israel [is] thus' is supported by repeated evidence for positions 15-16, but the exact wording is not forced. The phrase 'of Yahweh these' is noted for positions 12-13 but not adopted due to lack of direct support. Uncertainty in 'תכו#?ן#?[' is reflected in the notes. No brackets or placeholders are used in the translation.",
+      "line_id": 9823,
+      "source_hash": "9ad6b76b46b711724a2b789e658f27da375f3160da7b0b9136dfbd5d7c816cc3",
+      "source_evidence_sha256": "470a9f1c27b7dc6cd9b46fa542d80333b5b044080c93e339a0a703ed7353e1f4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:14": {
+      "en": "In trustworthiness to justice of eternity, the house of the holy place to Israel and confidential talk, a holy thing of holy things to Aaron",
+      "notes": "The translation incorporates high-confidence phrase evidence for 'the house of the holy place' and 'a holy thing of holy things to Aaron'. Uncertainty remains in the reconstruction of 'justice' and 'eternity', and the damaged form of 'Aaron'.",
+      "line_id": 9824,
+      "source_hash": "32f3f0076de67d58cd54f2d75dbdf0d6cb70bc5506f226c82fe134c0d8abff0f",
+      "source_evidence_sha256": "72d054f6c4597af8808b081c5c380ea7f68a8934352c2d861718f39690c95ece",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:15": {
+      "en": "witness of truth to justice and chosen to cover the distance of the earth and gather to the guilty",
+      "notes": "Several words are reconstructed or uncertain, including 'witness' (ע##די), 'to' (ל#), 'justice' (מ##ש#פ##ט##), 'and' (ו?), 'chosen' (בחי?ר##[ י ]), 'to' (רצ[ ו ]ן#?[), 'to' (]ל#[), 'gather' (ה ]ש##[ י ]ב##).",
+      "line_id": 9825,
+      "source_hash": "de378b1d04ba4503104c0c3e7d8d90177e1f4b0828ab528038895f889429a597",
+      "source_evidence_sha256": "f8d1969f2bdad880d26d41b54e4bc8e791ee26df0e59a651ce5bcf236df30d68",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:16": {
+      "en": "The deed she wall the touchstone corner preciousness not they tremble and not they make haste from their place",
+      "notes": "Uncertain elements include the transcription and gloss of 'ג(# מ #)ול׳ם', the damaged 'חומ#ת##', the reconstructed 'פ#[ נת', and the damaged 'ב ]ל#'. The phrase 'them [was] a wall' is a repeated pattern but not directly applicable here.",
+      "line_id": 9826,
+      "source_hash": "6b1a9de0dde307f5ef2b6cee0c0b6f2417be7110d2747211234babfadc1494a2",
+      "source_evidence_sha256": "ef72bf0903d860f9986f255b1628c80933a6677f15540f7aa0aed3ac64603204",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:17": {
+      "en": "Fort of his holiness, a holy thing to Aaron in all knowledge to the covenant of justice and to approach incense and the house",
+      "notes": "Reconstructed and uncertain elements include 'holiness' (position 3), 'to' (position 9), 'covenant' (position 10), and 'approach' (position 14). The phrase 'holiness for Aaron' is supported by repeated evidence, but its integration into the translation is uncertain due to the fragmentary nature of the text.",
+      "line_id": 9827,
+      "source_hash": "1d3f77171af23709922e47c86476f699cf6c2c3fbf09ff8c460a1926eb857c2a",
+      "source_evidence_sha256": "c35908c63d1a50e4ecbe82c47342fe64cd1acce15f075af79add42f808cd0ba7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:18": {
+      "en": "Complete and trustworthy in Israel, to arise a covenant to his statutes, eternity. In being firm, these.",
+      "notes": "Uncertain reconstruction of 'Israel' and 'his statutes'; damaged text around 'eternity'; phrase evidence suggests 'a statute of perpetuity' for positions 9-11.",
+      "line_id": 9828,
+      "source_hash": "d560010a4aba59403a29c1660447c71cb7c1df1563f8686ba6055a3708510c34",
+      "source_evidence_sha256": "c40c35765d92e757bc2bbfd035adcf3fbfb3b65dc66da040ad204d766b07108f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:19": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription consists solely of a punctuation mark (׃) with no recoverable lexical content.",
+      "line_id": 9829,
+      "source_hash": "857bdb480149b2d7bc6a676e5aabcf77b292a5bb4f9e53d71054974924652f94",
+      "source_evidence_sha256": "3d11d47ce58916e9a19eeb256cd67297d5280f2015db5a9c7e9779af7ab5cef4",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:3": {
+      "en": "And in the second, he shall not touch the butler of the many, and after all the men of the gathering sit and in his being full",
+      "notes": "The phrase 'all the men of the gathering' is supported by repeated phrase evidence. The verb 'being full' is reconstructed and uncertain. The translation conservatively follows the visible morphology and lexical glosses, preserving the grammatical person, number, and semantic relationships.",
+      "line_id": 9813,
+      "source_hash": "5015fdc602c6ee3e53a11bf97d1dce7c5847293787e114bd336f634c86f8c4ff",
+      "source_evidence_sha256": "fa65df5374462608a99ee9891c6cb7eaa78f2fe1dc26819ce9284811ff8f2c67",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:5": {
+      "en": "To the justice and every man who will be in counsel the gathering unto his being full",
+      "notes": "Uncertain lexical gloss for 'עצ ]ת##' (counsel / wood / rebellion); reconstructed '[ אל' (to); phrase evidence suggests 'every person whom' or 'all the men' but is not contextually binding.",
+      "line_id": 9815,
+      "source_hash": "2a68778f32f0a4832a9089beec24a6a7225a505a69355ef6985e7835098948cc",
+      "source_evidence_sha256": "35e879b098e82d17e254244b43bde0e20d5bf4a8114f0b3739574f9a2cbf350f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:6": {
+      "en": "Ten years and it returned spirit to deal treacherously in gathering and he went out from before the many to walk",
+      "notes": "Uncertainty in the transcription affects 'פנ ]י#?' (face) and the overall syntax. The phrase 'ten years' is supported by repeated evidence. 'It returned spirit' is a paraphrase based on repeated evidence for 'שבה רוחו'. 'To deal treacherously' is a context-free gloss for 'לבגוד'. 'In gathering' is a context-free gloss for 'ביחד'. 'He went out' is a context-free gloss for 'יצא'. 'From before the many' is a context-free gloss for 'מלפני רבים'. 'To walk' is a context-free gloss for 'ללכת'.",
+      "line_id": 9816,
+      "source_hash": "3d105b266853f18f297e2fdb022227373ac591351cebb5511467a770d737da34",
+      "source_evidence_sha256": "794b2b86ff0d8b35f823938cae7239d264634404a5a8f00e83c39c5f01840c21",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:7": {
+      "en": "In the stubbornness of their own heart, he will not return to the counsel of the gathering still. And a man from the men of the gathering which",
+      "notes": "The phrase 'the stubbornness their own heart' and 'in the stubbornness their own heart' are supported by repeated phrase evidence. The translation preserves the uncertainty in the source text, particularly with the damaged word at position 15.",
+      "line_id": 9817,
+      "source_hash": "864b0bdb694f828d092a0c5e48fa19d59ac38e7d6b0ff128470ab55a47f7ec02",
+      "source_evidence_sha256": "4a9e899b196fdab8e39551535ed41cf13c55f8be567dcda4ca40071537017f1c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:8": {
+      "en": "He will mix with his purification or with his abundance, which was mixed with the abundance of the many, and was his justice.",
+      "notes": "The phrase 'of Yahweh the ordinance' is a repeated pattern in the DSS, but it is not directly supported by the visible text here. The translation follows the visible morphology and lexical glosses, retaining the uncertainty in the notes.",
+      "line_id": 9818,
+      "source_hash": "e35f0563381061ac9175959297be394b648155d19247a24ff77a84d8af201e32",
+      "source_evidence_sha256": "cee55bacb38014b782fdd732ce68205f95920959eee86c376ddd371d57f9435d",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 2:9": {
+      "en": "Like him, to send him in the counsel of the gathering, two plus ten men and three priests",
+      "notes": "The phrase 'two plus ten' is supported by repeated phrase evidence. The term 'men' is uncertain due to damage in the source text. The phrase 'three priests' is partially supported by repeated phrase evidence, but the exact wording is uncertain.",
+      "line_id": 9819,
+      "source_hash": "58c57399ffac4ffeb282f0a95840ef119a934f2f31f916ef212eb445fb4cfb87",
+      "source_evidence_sha256": "7215d3c82b687ca142bbbedf36d1bc3682c2013311311e7d1ab5132d165b4710",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:1": {
+      "en": "In the foundation of the gathering of two years in a complete way they will separate to holiness in the midst of counsel of men",
+      "notes": "Uncertain elements include the preposition 'to' (ל##), the noun 'counsel/wood/rebellion' (ע##צ#ת), and the noun 'man' (אנ?[ שי ]); two words are reconstructed: the preposition 'in' ([ ב) and the noun 'man' (אנ?[ שי ]); the phrase 'in a complete way' is supported by repeated phrase evidence.",
+      "line_id": 9830,
+      "source_hash": "dc8fabdddbc1b538296243f99a19feb55c9f2f8daab13b326f8fb09fbe072915",
+      "source_evidence_sha256": "d94d9a97d096d157b80d1d896165f993dcfd583b4e274f7cad52c703f89ab8db",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:10": {
+      "en": "The time to separate and to weigh the sons of the justice of the mouth of the wind",
+      "notes": "Several words are reconstructed or uncertain, including 'the' (position 1), 'time' (position 2), 'weigh' (position 7), 'the' (position 10), 'justice' (position 11), and 'wind' (position 14). The phrase is fragmented, and the exact relationships between the elements are unclear.",
+      "line_id": 9839,
+      "source_hash": "a2671b3ec45f6dc7bb7a612e62ee3440d8b5f01eb9859e415c8d8bf7cd7bfbc1",
+      "source_evidence_sha256": "fe3b8eca71d22884fd1123f9e88b4d9d356ff3169ca3a593635f91fdf9b196d7",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:11": {
+      "en": "And in the chosen of the time to be strong upon his mouth as he commanded and a man",
+      "notes": "Uncertainty in transcription and reconstruction affects the translation's flow. The phrase 'upon his mouth' is uncertain due to damage. The final 'and a man' is incomplete and may be part of a larger thought.",
+      "line_id": 9840,
+      "source_hash": "28be8efbd96888f2f6c56063e276870b0538448f193dcc22dbfd4fcae249dd6f",
+      "source_evidence_sha256": "129f374c727939fc4e981c5c71a060633c28db24e934233dda157869cdcb22b9",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:12": {
+      "en": "As his wind, thus to do justice, and a man as potash palms to approach to his mouth",
+      "notes": "Uncertain particles and damaged syntax preserved without speculation. Phrase evidence supported 'to do justice' and 'potash palms'. Remaining syntax is conservative and literal.",
+      "line_id": 9841,
+      "source_hash": "c50b0f407226722702a18932057ec7ce9be320266132355a2ea90800a2ae59c7",
+      "source_evidence_sha256": "258a4eb547e46cab8a5c083fab77de1b70e7183a29388bc091795d29610fdda2",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:13": {
+      "en": "his insight to approach and thus his love with hatred and who not to reprove",
+      "notes": "Uncertain reconstruction of 'אה ]ב#ת׳ו' (love) and 'ל#[...' (to). The translation follows the visible morphology and lexical glosses, preserving the order of recoverable words.",
+      "line_id": 9842,
+      "source_hash": "419097d9f97b1b84324d79405cbfe154390b806dfddc36af4e7daa76c2f07c9e",
+      "source_evidence_sha256": "a711dc8efd4c6ab2628c7cd472065f70ebc92f8fdb7d459c73adf6c9ede5e8db",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:14": {
+      "en": "And not to contend with the man of the pit. And to hide/demolish the counsel.",
+      "notes": "The transcription is damaged and reconstructed in places, with uncertainty in several words. The translation follows the visible morphology and lexical glosses, preserving the structure and meaning as closely as possible.",
+      "line_id": 9843,
+      "source_hash": "2ed9593410f3f90219071cf401e4dc1f77fc4b8a16ae44e0820fe62e95ce3548",
+      "source_evidence_sha256": "cf9b4a9fccd0a3c72b57eee922921b1dcfeb4e92df74d0e386db31ac14feac91",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:15": {
+      "en": "The instruction in the midst of the men of injustice and to reprove knowledge of trustworthiness and justice",
+      "notes": "Several words are reconstructed or uncertain, including 'instruction' and 'reprove'. The phrase is fragmented, and some relationships between concepts are unclear.",
+      "line_id": 9844,
+      "source_hash": "2da363feabc3d1acdd45c1ac2b83d3ec0a46b45178964aa961993a96e16f86ec",
+      "source_evidence_sha256": "aba39f4ad125a4a93feca6f93692f0b0ce9706eb4b220ba4745ef539cbaf2a96",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:16": {
+      "en": "Justice to the chosen [way of a man as his wind and as his time to lead them]",
+      "notes": "Reconstructed and uncertain text in positions 3 and 10. The phrase 'way of a man' is supported by repeated evidence, but its contextual rendering is not directly applied due to the visible morphology and transcription.",
+      "line_id": 9845,
+      "source_hash": "584411209f1b0af5da8fef575e8c73a45bb9aad75333502c482333f8f7985125",
+      "source_evidence_sha256": "111acee9c04eabbb4bd93ac06b023dc60bf38830f908472adc619d3ca614b7d4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:17": {
+      "en": "In knowledge and to prosper them in secrets of miracle and if her way is blameless confidential talk",
+      "notes": "The transcription is partially damaged or uncertain at several points. The term 'דע##ה##[' (knowledge) is reconstructed and uncertain. The form ']ר##ז?י' (secrets) is uncertain. The word 'סוד#' (confidential talk) is also marked as uncertain. The phrase '[is] blameless way' is supported by repeated phrase evidence for the sequence 'תיתם דרך' (her way is blameless).",
+      "line_id": 9846,
+      "source_hash": "0a595e2281c71570960c29e012e8be3be64249d9b391293f499fe3991a33ad31",
+      "source_evidence_sha256": "83f1a940f424614c1236de3664b72ba4fd969ab18c6f302d8c21ef6794e71d16",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:18": {
+      "en": "The gathering to walk blameless, a man with his fellow in all the exile, it has been revealed to",
+      "notes": "Uncertain transcription and reconstruction in positions 1, 3, 4, 7, and 14. Phrase evidence influenced translation of positions 4-5, 10-12, and 12-13. Contextual rendering of 'all the exile' chosen over 'whole the' for positions 10-11-12 due to higher pattern support. Position 14 is an unknown punctuation mark and omitted from translation.",
+      "line_id": 9847,
+      "source_hash": "c2585a9506a1a26dccf464edb706e1dfd27e132dc1f4b1b7db89bf1e9f7b62c1",
+      "source_evidence_sha256": "b10cc69d87cae943e7ccab0b21ca64c1668730368b2025308e909a71ba68293f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:19": {
+      "en": "She [was] the time to turn the way to the desert and to rule them in all",
+      "notes": "The transcription contains a reconstructed word 'עת' and a damaged lexical unit 'המשיל׳ם'. The phrase 'ruling over all' is supported by repeated phrase evidence, but the translation retains the context-free gloss 'rule' for the verb 'משׁל_2' due to insufficient evidence for the dominant contextual rendering.",
+      "line_id": 9848,
+      "source_hash": "db1f2fa925cbef924ecce70cb933734c66ac6f341de7756a251c754c172a39a2",
+      "source_evidence_sha256": "50e9ecab826fa609b812df5c5e3d579703eabf33158b07ba9d7101527c37e1ae",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:2": {
+      "en": "The gathering and all the words of the hidden from Israel and found to the man the inquirer not where he hides",
+      "notes": "Uncertainty in the transcription and reconstruction of some words, particularly around positions 13-18, may affect the precise meaning. The phrase 'not where he hides' is a tentative rendering of the damaged and uncertain particles and verbs in the final segment.",
+      "line_id": 9831,
+      "source_hash": "e6d8755b14b5f3040d6a15dbfb5f754e57c078f5276cae87fd29453de93571c5",
+      "source_evidence_sha256": "74f664739ab421e821f6e66585ec55c66b2b14fc1cf401d6969e1f20f2347071",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:3": {
+      "en": "From these from fear of wind turning and in these to in gathering in Israel they will separate themselves from seat",
+      "notes": "Uncertain reconstruction and gloss for several words, including 'אל##ה##[', 'רוּחַ', 'סוג_1', 'אלה', 'יַחַד_9', 'יִשְׂרָאֵל', and 'מֹושָׁב'. Phrase evidence suggests 'you will see wind' and 'of Yahweh these', but these are not directly supported by the visible transcription. Translation conservatively retains all recoverable words in order, but the syntax is fragmented and uncertain.",
+      "line_id": 9832,
+      "source_hash": "686b8c962c545e3836d514457156634bf75f389ef647ee5a688ee3774e5ac95c",
+      "source_evidence_sha256": "156ca5d52c6c0a5a220a7e93113881bd616547e77b9c40d4c31a7ea794d4327b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:4": {
+      "en": "Men of injustice to go the desert to turn there the way of trustworthiness as",
+      "notes": "Significant uncertainty due to damage and reconstruction. Phrase 'to turn there' supported by repeated evidence. Some words partially reconstructed or uncertain.",
+      "line_id": 9833,
+      "source_hash": "acb758b642b0f62b53e1fe202e3f8d1ef04b36bd4aeb3a187230304b374ecd37",
+      "source_evidence_sha256": "e470661740358740c64d06065bb4537500bc8c47a434c3afcfcd23b501871629",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:5": {
+      "en": "Written in the wilderness, make clear the way of trustworthiness in the desert, the highway to our God.",
+      "notes": "The phrase 'wilderness make clear' is supported by repeated phrase evidence. The translation conservatively follows the visible morphology and lexical glosses, with uncertainty noted for damaged or reconstructed words.",
+      "line_id": 9834,
+      "source_hash": "714774ed821395d33b103cc29a9fa4bab151b508acf318d0f61df5e58c9f7709",
+      "source_evidence_sha256": "55f34c1ed32d62f1a5b40660b9c1e52aeb6c37b973b9c4334e2c567715a3e8a1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:6": {
+      "en": "This is the exposition of the instruction which he commanded by the hand of Moses. These are the statutes",
+      "notes": "Reconstructed and uncertain elements include 'exposition' (position 2), 'which' (position 5), 'commanded' (position 6), and 'statutes' (position 13). The phrase 'by the hand of Moses' is supported by strong phrase evidence. The translation follows visible morphology and high-confidence phrase evidence where available.",
+      "line_id": 9835,
+      "source_hash": "ca55697ddb37796582d4af49db698cb227e1d513dfaf6f3d8570ac6a0fb68823",
+      "source_evidence_sha256": "13589835acc1f8ae1d62da00767653a4d467389555cda5192764abe25d9eeb0f",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:7": {
+      "en": "to the enlightened one to walk in them with every living thing established for a time and a time",
+      "notes": "Uncertain reconstruction of 'enlightened one' (מש##[ כיל). Uncertain suffix on 'in them' (ב׳ה ]ם##). Uncertain preposition 'with' (ע#ם). Uncertain noun 'established' (תכון). Two instances of 'time' (עת) are present, with the second possibly indicating a range or period.",
+      "line_id": 9836,
+      "source_hash": "a7b724e74303cba8ecf4f0c18f7a62039b8dbbe496995b5858ee86d57b4120b0",
+      "source_evidence_sha256": "9a7191a9d735ba2c4327c9198022cdf35164abf3dc80493a3c31a8d4f039702a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:8": {
+      "en": "And to the weight of a man and a man to do will of God as all the revealed in time",
+      "notes": "Uncertain reconstruction and gloss for 'מש##[ קל' (weight?). Phrase evidence supports 'to do will' and 'all the revealed'. Lacuna and damage affect fluency.",
+      "line_id": 9837,
+      "source_hash": "92af78c939494d5dee47ed212a0266e271c64d40290569ddb2c49d4821207674",
+      "source_evidence_sha256": "417bd6df4eb010b57f10690ac326edf8a63b41764671f94a9be6ae3d2a118252",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 3:9": {
+      "en": "And to learn the whole insight the found to the face the times and the portion",
+      "notes": "Translation is highly uncertain due to extensive damage and reconstruction. Visible morphology and lexical glosses were prioritized, but many words are incomplete or uncertain. No contextual constraints or repeated phrases were available to guide disambiguation.",
+      "line_id": 9838,
+      "source_hash": "350ebbb87cd2044607bf8c95e6a33fa2b7393b12863bcd293ee9cc5d878cb420",
+      "source_evidence_sha256": "3ac11c9bf388b110a7f85fd107e303c54863ee7b567bdcf9729e5778ee227018",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:1": {
+      "en": "to find to make in the time of this and to separate from all the men who have not turned aside from his ways",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'every person whom' and 'all the men' are supported by repeated phrase evidence, but the context favors the latter. The translation preserves the visible morphology and lexical items, with uncertainty noted for reconstructed or damaged parts.",
+      "line_id": 9849,
+      "source_hash": "e51364f66fb3fb2feb73e3b307a50159a3edcbbb05351903bd7a1485ec92f287",
+      "source_evidence_sha256": "6587aaffae82debb8b5ad6818a4d8131052989b02775405b3af5d5b73624901b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:2": {
+      "en": "From all injustice and these [no recoverable text] the way to the discerning one in these times of love",
+      "notes": "Uncertainty in transcription and reconstruction affects the translation of several words, particularly in the middle of the sentence. The phrase 'everything on' is a repeated phrase evidence but does not fit the context, so it was not used. The translation conservatively retains recoverable words and indicates irretrievable text with '[no recoverable text]'.",
+      "line_id": 9850,
+      "source_hash": "30636647777e3304cdc63bb03e0ded4d940263cce0c4ff08c4ddd087422b6455",
+      "source_evidence_sha256": "998246b848dd7cb823b5cbeeb23f14d076a375b023cb774db0993e71262267f8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:3": {
+      "en": "With hatred of eternity, with the men of the pit in the wind, the hiding place to leave",
+      "notes": "The translation is highly uncertain due to extensive damage and reconstruction. The phrase 'hatred of eternity' is based on visible fragments and lexical glosses, but the connection between elements is unclear. 'Men of the pit' is a tentative rendering of the visible morphology. The final phrase 'to leave' is a possible infinitive, but its relationship to preceding elements is uncertain.",
+      "line_id": 9851,
+      "source_hash": "463f184454c18724844e96eeadf55a5c23e331a359875554eb17c6ccee39adf5",
+      "source_evidence_sha256": "aa103ec81a81c6516e37f54ce5c7ed7ab4b0f131410a15ab7e3c08c6c852d837",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:4": {
+      "en": "To abundance and labour, palms like a servant to rule over and humility before the one who ruled over",
+      "notes": "The translation reflects the visible text with high-confidence phrase evidence for 'to rule over' and 'before the one who ruled over'. Uncertainty remains in damaged or incomplete segments, particularly around the conjunction 'and' and the infinitive 'to be'.",
+      "line_id": 9852,
+      "source_hash": "168964b16a340f315a1346eb9a01d4ff3d095cba8c7a1213de53b7c37caf3d3d",
+      "source_evidence_sha256": "e22a3e95f534907ae606c0e8c3254fd493b9768ed32c019ac992e4a5513a0b3a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:5": {
+      "en": "A man zealously to a portion, and ready to a day of vengeance to do will in every undertaking of palms",
+      "notes": "The phrase 'in every undertaking' is supported by repeated phrase evidence. 'A day of vengeance' and 'to do will' are also supported by repeated phrase evidence. The translation of 'משל#[ ח' as 'undertaking of palms' is uncertain due to damage and reconstruction.",
+      "line_id": 9853,
+      "source_hash": "85e3c391368f5644eb0acf4798203b285b18b3951b11528387384f909b03c1e0",
+      "source_evidence_sha256": "c35972036a5eb4ad11bd67d2e07b890cedc06f201f901279653ed4056e2b434a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q259 4:6": {
+      "en": "And in all his dominion, as he commanded: and all the work in it, because delight in freewill.",
+      "notes": "The translation incorporates high-confidence phrase evidence for 'every (the) [one who] does' and 'because delight'. Uncertainty remains in the damaged particles and the exact relationship between clauses.",
+      "line_id": 9854,
+      "source_hash": "25144673b6f6d8a2dc743af673fd196b298e7af42b7dbf3c345aca6575484145",
+      "source_evidence_sha256": "49dc40e8b548db7fec0a70803b9151e6c4aa036f75b0fe88b8466e815a577523",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

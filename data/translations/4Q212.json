@@ -1,0 +1,547 @@
+{
+  "id": "4Q212",
+  "label": "4Q212",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 53,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q212 f1i:18": {
+      "en": "from",
+      "notes": "The transcription contains untranslatable characters (ε, ː) and an uncertain word (] #). The only recoverable word is 'מן' (from).",
+      "line_id": 7395,
+      "source_hash": "e1f63a2acf9a6c807f5777830c7270933cba39f790f3a8470c12bb5e217027c4",
+      "source_evidence_sha256": "d0a895a8f414c49c66571b8cf84fc68e8469f8b54fa37f924dc0de581a503259",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:13": {
+      "en": "And the perfect ones will be roused from their year of wisdom",
+      "notes": "The phrase 'they will be roused from sleep' is supported by repeated evidence for positions 4-6. The lexical glosses for positions 3, 7, and 9 are uncertain. The transcription contains damage and reconstruction.",
+      "line_id": 7396,
+      "source_hash": "6a7474263697dc43dec6fbdeeacd95ac05728a1327885464b45f0b0f3eff4952",
+      "source_evidence_sha256": "0932169ce010b9ebfdf42fa822b130aa103f72f0ee127432f4bdd0ff98d325a4",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:14": {
+      "en": "[Arise and walk] and ascribe to",
+      "notes": "The transcription is heavily damaged, with two uncertain reconstructions and two untranslatable characters (ε). The phrase 'ascribe to' is supported by repeated evidence, but the overall meaning remains uncertain due to the fragmentary state of the text.",
+      "line_id": 7397,
+      "source_hash": "fc414e1b8aa7d1d6bb5bd2e10e34e26489799b2345046016b4ec50861690c77d",
+      "source_evidence_sha256": "bf497c0cff0504da64a9f49b6a8f49019bd4af2aab6d57ec1b9685f8cea35553",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:15": {
+      "en": "and to the praise they give",
+      "notes": "The transcription is partially damaged, with uncertain readings for 'ו#?' and 'ל#׳ה'. The form 'תשב[ חה' is reconstructed as 'תִּשְׁבֻּחָה' (praise). The final character 'ε' is untranslatable and omitted.",
+      "line_id": 7398,
+      "source_hash": "040c6c751524df81769f7476afcb0176969c187497419d69d26178db7ba4aec4",
+      "source_evidence_sha256": "4663d3190a06b17701f0db5e01cef678ae3244ca011aa38b080df4355e0a058c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:16": {
+      "en": "and she shall settle on the earth from [no recoverable text]",
+      "notes": "The phrase contains a reconstructed word 'אר[ ע' (earth) and an untranslatable character 'ε'. The final word 'עד' is incomplete and its meaning cannot be determined.",
+      "line_id": 7399,
+      "source_hash": "99d647814decda7246333371a5a554963e2e0028fc04ba0212cfa4bd71083465",
+      "source_evidence_sha256": "187c02fe91c29ff386d0d542439e94bb1f222d8d6ded65bcdd4a555ac1c1fedc",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:17": {
+      "en": "Every generation of perpetuity and now to me say sons I know to all",
+      "notes": "The phrase 'every generation of perpetuity' is a high-confidence rendering of the first three words. The verb 'know' is a conservative choice for 'אחוא' given the context. The final 'to all' is supported by repeated phrase evidence.",
+      "line_id": 7400,
+      "source_hash": "f3a52291185c84c0e1b6e71b269b52d7f83f800a78a476973ae4528be7d20810",
+      "source_evidence_sha256": "b98200edaf0673b82fd361e24ac11c1a131c135e8c42998879484046a4257190",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:18": {
+      "en": "paths of truth and every path of violence and I will return I have seen to",
+      "notes": "The phrase 'every path' is supported by repeated evidence. The verb 'have seen' is reconstructed from 'אחזא' with a preposition 'ל׳כון' indicating direction. The final word 'כלקובל' is uncertain and omitted from the translation.",
+      "line_id": 7401,
+      "source_hash": "3449767bc1be886a22907887c8a85995b751e224c0fa682211793165491af34e",
+      "source_evidence_sha256": "c23f1266546138d0696f589ced3434e9ec5e8ceb73f9642747d291ef65a6f3fa",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:19": {
+      "en": "You will know what the servant does. And now, sons, listen and examine the paths.",
+      "notes": "The phrase 'what the servant does' is a reconstruction based on the provided phrase evidence. The term 'sons' is a translation of 'בנ׳י', which can mean 'grain', 'son', 'pure', or 'open field', but 'sons' is chosen based on the context. The verbs 'listen' and 'examine' are imperative forms, but the subject is not explicitly stated in the source text, so 'sons' is used as the implied subject.",
+      "line_id": 7402,
+      "source_hash": "c1745289348115615608cb3b8adf922302a7298e845f5a25abec208ced356b38",
+      "source_evidence_sha256": "d63fd44d677bba0b4085e82870ab96bfb92905b50401bbfcb7cea25d29e4b3eb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:20": {
+      "en": "Truth to their destruction and in them and",
+      "notes": "The translation is highly uncertain due to fragmented text and unclear lexical meanings. The word 'קושט' is rendered as 'truth' based on its visible form, but its exact sense is unclear. 'מהך' is translated as 'destruction' as an inferred meaning, but this is speculative. The suffix 'ב׳הון' is translated as 'in them' based on its morphology, but the context is ambiguous. The final 'ו#?[' is rendered as 'and' with uncertainty. The character 'ε' is omitted as it cannot be translated independently.",
+      "line_id": 7403,
+      "source_hash": "ad69cb722c63ddc71a9ed703c42ce9dca89ce1617178d5928f887b0af3ecc509",
+      "source_evidence_sha256": "c2aedfb8d0e59a933c73ac8ba655400392c756d61ef42a8cd0ab39e799a9d191",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:21": {
+      "en": "Upon the one who perishes to the end of destruction, the whole of which went in the way of wickedness.",
+      "notes": "The transcription contains reconstructed and uncertain elements, including a damaged relative particle (ד##י?) and two uncertain particles (א##[, א). The phrase 'הלך בארח' is supported by repeated phrase evidence, rendered as 'went in the way.' The translation conservatively follows the recoverable text, preserving grammatical structure and semantic relationships.",
+      "line_id": 7404,
+      "source_hash": "60a7944b54e367020749a8629be4ebe55638b422e46957a126384cd38a7309e6",
+      "source_evidence_sha256": "0d9be8c8249d0c712e13242b577398885e479c7ba036c8506c52c367496d21a0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:22": {
+      "en": "Who wrote and gave to Methuselah, his son, and to all his brothers, Enoch the scribe, explain",
+      "notes": "Uncertain reconstruction of 'Methuselah' and final particle 'א'. Phrase 'all brothers' supported by repeated evidence.",
+      "line_id": 7405,
+      "source_hash": "ddd2e3f6b93f34ee7f3648b1d9eba85442144b227ac54361f1f33a0b358caac0",
+      "source_evidence_sha256": "af8084d62c2617a3d298d36833b52c95305be657a430167066b3ddac49e88277",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:23": {
+      "en": "And a wise man, and chosen of the earth, to judge their works, he wrote to the sons",
+      "notes": "Uncertainty in transcription and glossing affects 'wise' (ח ]כ#ים), 'chosen' (בחי#?[ ר), and 'sons' (]ב##נ#?י#?). The particle 'א' (positions 4 and 9) has no trusted gloss. The translation conservatively retains all recoverable elements.",
+      "line_id": 7406,
+      "source_hash": "e5a9be82d3af59834bf8555d01ed8202acf2cbb5c760eebf4044e8732ccd03c9",
+      "source_evidence_sha256": "c76e3df969ff20f5e51db83980b77d5bc6e39e02bd30bcac0418555a5d96a024",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:24": {
+      "en": "Their sons and the generations after all who sit on the land which they will work well",
+      "notes": "The transcription is partially damaged and reconstructed, with uncertain readings. The translation conservatively follows recoverable lexical items, omitting unsupported relations and retaining visible morphology where possible.",
+      "line_id": 7407,
+      "source_hash": "be7fdd36d6002d99a95e5ad239d4328aa19e7a9ae3212dcef9f08945fa9bcb1f",
+      "source_evidence_sha256": "d8dd9f552e1b386baf68fdf0495ba4faa590a650453e39ef6b09c9f0f4c125f0",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:25": {
+      "en": "And well-being not become in shame you and your wind upon account times",
+      "notes": "Uncertain elements include the verb 'become' (position 5), the pronoun 'you' (position 9), and the noun 'account' (position 13). The particle 'א' (positions 8 and 15) is omitted as its meaning is unclear. The transcription contains damaged or uncertain characters, particularly at the end of words, which are not reflected in the translation.",
+      "line_id": 7408,
+      "source_hash": "2c61823466bdc1be09e5bc601878b6db84df53db1c96c82dc60050329c9fc29f",
+      "source_evidence_sha256": "ad4f892ad25d4e4ccfc98c08dae96d4f2bbefe297adb798a9b0083865494d205",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1ii:26": {
+      "en": "Tin, which is holy, much he gave times to the whole",
+      "notes": "The translation includes reconstructed and uncertain elements. The particle 'א' appears multiple times with unclear function. The final characters 'ε' and '׃' are untranslatable and omitted.",
+      "line_id": 7409,
+      "source_hash": "6727937284f979b0166c2f842a12cc34cdd5f418d2de2c1f496de93605dba802",
+      "source_evidence_sha256": "bada995015efb0cb8e42cae52a8d476be6a3b570ee5b654d1cd6b97470d98c07",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:15": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains no defensible Aramaic or Greek lexical units. The visible characters are fragmentary and do not form a translatable word.",
+      "line_id": 7410,
+      "source_hash": "e476f77b67b20064d8ef216a10d80db456b5bd0b4eb68ab2034a4cd5c02ffdf4",
+      "source_evidence_sha256": "29e3f420aa260e9d6965c40c4bc43b78663a1d7e1997c8906d70dead247edd6d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:16": {
+      "en": "And sinners will perish in darkness",
+      "notes": "The transcription contains uncertain and unknown elements, including an untranslatable Greek letter (ε) and damaged text at the end. The word 'ח ]ש##וכ' is marked as uncertain and reconstructed as 'darkness' based on the lemma 'חֲשֹׁוךְ'. The particles 'א' have no trusted gloss and are omitted from the translation.",
+      "line_id": 7411,
+      "source_hash": "aa82d990ceca8faba694c6140105fa9028ff448e25c69f3b327335749d829f9f",
+      "source_evidence_sha256": "8a697c3fcb6084e2948c3a74c737e05d8df589fa5374f18bb60347d6d7339025",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:17": {
+      "en": "To eternity and he will not see still from the day",
+      "notes": "The particle 'א' at the end of the line is uncertain and omitted from the translation. The form 'ε' is untranslatable and omitted with its uncertainty noted here.",
+      "line_id": 7412,
+      "source_hash": "9ec4935587f6ba2543eab754b7895f469586f9a1ec5dbdda0da84f69aedd7333",
+      "source_evidence_sha256": "21f709329cb45a4ca3ea001515d0c85eb751eefe619b1ec1684cbcc48748de60",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:18": {
+      "en": "Dan and unto the whole generation of eternity and he gave the letter he took Enoch his companion",
+      "notes": "Uncertain reconstruction of 'Dan' and 'Enoch'; unsupported glosses for 'כדי' and 'מתל׳ה'; phrase evidence suggests 'every generation' and 'generations of perpetuity' but the latter is not fully supported by the text.",
+      "line_id": 7413,
+      "source_hash": "940a0916eadc8418900623d90fc86a91543a201f68335314b7732eb3b0972134",
+      "source_evidence_sha256": "c3c410c4af4100bd6ba9503e83d0367de0431e37c848068c0af31a2017eebdfe",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:19": {
+      "en": "He said, upon the account of the sons of truth and upon the chosen of eternity who ascended from the planting",
+      "notes": "The transcription is partially damaged, and some words are uncertain. The word 'חשבון' has no trusted gloss, and 'קשט' and 'א' are also uncertain. The translation conservatively reflects the recoverable text without adding speculative elements.",
+      "line_id": 7414,
+      "source_hash": "2c665381bdf9e29bac270df1c699eef4a5961116ac690a14149ed7365e0365ca",
+      "source_evidence_sha256": "910d6fd02d8ef28e3afb345fd10b01fb182a6e18d568c2435ca9c535c79a7a38",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:20": {
+      "en": "Reliable, and, behold, I speak and know to [no recoverable text] I he",
+      "notes": "Uncertain particles and damaged suffix reconstructed as '[no recoverable text]'; contextual phrase evidence partially applied.",
+      "line_id": 7415,
+      "source_hash": "1bf5bea93c878229029e0d62dd70a348d0d4627dc75b733f3387e2fe161d3fa4",
+      "source_evidence_sha256": "063c5572fa108fa29899fe58fe8eab9111ca42a5d4f258727228a11523affffb",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:21": {
+      "en": "Enoch saw I the whole in Hazaiah of heavens and from word of towns and holy",
+      "notes": "Uncertain reconstruction of 'אחז?י#?[' as 'saw'; uncertain gloss for 'עי(# ר #)י#?ן#?' as 'towns'; uncertain presence of 'ו?' before 'קדשין'.",
+      "line_id": 7416,
+      "source_hash": "630ab1d03de06010da184839db711545e2a281d43ecfc0e56923da6b90f36c5d",
+      "source_evidence_sha256": "3db33090fd812542ab5e461f02a089bd38ca1711ca433e5a78a9d1111d5b9d3a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:22": {
+      "en": "I know the whole and in the tablets of heaven I the whole met and I understood",
+      "notes": "Uncertain particles and damaged syntax prevent full recovery. Reconstructed text is present. Some words are uncertain or damaged.",
+      "line_id": 7417,
+      "source_hash": "77eae62e85a90e5e422e0f75ccb2e4532804ef7a584a2cc84f3d687f0f64d99a",
+      "source_evidence_sha256": "6d2c593fb1a78aaae2af98d16b5b48147340f5faacbc147ddd762d833ca86c63",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:23": {
+      "en": "He surrounded Enoch, and said, 'I [am] seeking an opportunity, he Enoch, in the seventh [week]'",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'I [am] seeking an opportunity, he Enoch' is based on repeated phrase evidence. The verb 'bear' is reconstructed and uncertain, but its presence is indicated by the context. The word 'seventh' is uncertain due to damage. The preposition 'in' is certain, and 'week' is a clear lexical item.",
+      "line_id": 7418,
+      "source_hash": "40e9ea5ac4be65289a0490dbcd4eaf347915d9f142e0b5c92b9336467d6063fd",
+      "source_evidence_sha256": "20ceafacc993b31fafc53c20e5d39bac594c2ccc0e585444a8adca34a89141d8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:24": {
+      "en": "First and unto upon a long time it became standing up and from after he will stand a week",
+      "notes": "Uncertain reconstruction in 'כב#[ ר'; uncertain gloss for 'קשט' and 'א'; phrase evidence suggests 'Yahweh arise' for 'הוה מתקים' but is not adopted due to lack of direct support in this context.",
+      "line_id": 7419,
+      "source_hash": "cfd73b85ba777e675fc2a5459df33a41a825e63267683451cc4bec90e93dc7ea",
+      "source_evidence_sha256": "62b786146e4b16867122de1306646a8df069086b00220d8c4de4a7d339050d93",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iii:25": {
+      "en": "The second, which is with deception, and violence, will sprout",
+      "notes": "The phrase 'with deception' is supported by repeated evidence. The verb 'sprout' is reconstructed and uncertain. The final characters '##[ε׃' are untranslatable and omitted.",
+      "line_id": 7420,
+      "source_hash": "6bfaac03c806f69002e3de296486d6e25ef908440468a310b771d02dd8a2f6ac",
+      "source_evidence_sha256": "1a5fd9bf66d6f8929fc5ceb3bf3ee34f85701b0bd10df302fe2e6da52aa78689",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:11": {
+      "en": "and all Obed in [no recoverable text]",
+      "notes": "The transcription contains uncertain and reconstructed elements, including a damaged lexical unit at the end. The phrase 'all Obed' is supported by repeated phrase evidence, but the final portion is irretrievably damaged, leaving no defensible English translation for the last few characters.",
+      "line_id": 7421,
+      "source_hash": "004fd0844bb7a6ee059a717641a3313231a6c207f02e8e129c42ad0abe334785",
+      "source_evidence_sha256": "22a4283404c05b4ec1091d01cc05a8c66bf9de0221e2ec682dcbe19b129a882d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:12": {
+      "en": "And with its end they will examine the chosen ones to the witnesses from the planting",
+      "notes": "Several words are reconstructed or uncertain, including 'chosen ones' (חירי ]ן#?), 'to' (ל##), 'witnesses' (שהדי#?), and 'planting' (נ#?[ צבת ]). The term 'קשט' has no trusted gloss and is omitted from the translation.",
+      "line_id": 7422,
+      "source_hash": "9970736a7f5f6374532a8affc9ac3c56d2c63aaa221a9e95f3d5661dae1f0a9d",
+      "source_evidence_sha256": "4eead7e321ec5a26e6d2817c673ddbdf7e47f5b586d3ba23571c2d624e938de5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:13": {
+      "en": "Truth of eternity, which seven times wisdom and knowledge ascribe to them",
+      "notes": "Uncertain reconstruction and gloss for 'קש##ט' (truth?), 'על##[ מ' (eternity?), and 'פ#[ עמי ]ן?' (times?). Relative particle 'די' and conjunction 'ו' are translated contextually. Verb 'תתיה##[ ב' and suffix 'ל׳הון ]' are rendered as 'ascribe to' based on repeated phrase evidence.",
+      "line_id": 7423,
+      "source_hash": "e4311d5c6df9cb2297851edbdc4b017f1b6d9e9835c891f2ca4c7b28b0ed54d2",
+      "source_evidence_sha256": "77e2a7a39452a5fd55be748df3572d65def2d78e03983fa3536226721ea84a0e",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:14": {
+      "en": "And they became uprooted, a man of violence(s), and Obed, falsehood, in to work judgment",
+      "notes": "The phrase 'a man of violence(s)' is supported by repeated phrase evidence. The words 'אשי' and 'חמס' are translated based on this evidence. The particle 'א' is omitted as its meaning is uncertain and it does not contribute to the overall sense. The word 'שקר' is translated as 'falsehood' based on its lexical gloss. The preposition 'ב׳ה' is translated as 'in' based on its lexical gloss and morphological analysis.",
+      "line_id": 7424,
+      "source_hash": "1ea0416715e553f0199ceaf48636db5b1e98224a02ecb5bbee840b6bb09b3e8c",
+      "source_evidence_sha256": "4b5b12db3bcf937a3f269b82bbc7f0fceb39102bf8d5484e5ebfea789f39c5df",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:15": {
+      "en": "And from after the eighth week, [no recoverable text]",
+      "notes": "The phrase contains uncertain and reconstructed elements, particularly in positions 3, 6, 7, 8, 9, and 11. The translation omits unsupported material and retains only recoverable content.",
+      "line_id": 7425,
+      "source_hash": "3f484f4c1b2f004854bdaf16d6afdce3dad3aca8aed549708d321e1151e0350f",
+      "source_evidence_sha256": "7350b6a9cc9bd0e699a17224f86b65c079e3213849c6ecae432473e756d9faac",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:16": {
+      "en": "to all [the] wicked [people] to work judgement [of] truth from all [the] wicked [people]",
+      "notes": "The phrase 'all [the] wicked [people]' is supported by repeated phrase evidence. The terms 'קשיטין' and 'קשוט' remain uncertain due to lack of trusted glosses.",
+      "line_id": 7426,
+      "source_hash": "1c83e01aed79df1c1ac36674517133ffbbc832012fa9f06c5e4e014f8a877162",
+      "source_evidence_sha256": "a168790882c3dd5bb60add1250a6c2eee5759ce952d4d2f9d40ecbdd4ab5857d",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:17": {
+      "en": "And they will be given in their hand. And with its end they will create property in truth",
+      "notes": "The phrase 'he has given in hand' is a repeated phrase evidence for the positions 2, 3, and 4. However, based on the provided words_in_order, the translation is adjusted to reflect the visible morphology and lexical gloss. The word 'נכסין' has an uncertain lexical gloss, but it is translated as 'property' based on its morphology and context. The word 'קשוט' also has an uncertain lexical gloss, but it is translated as 'truth' based on its context and common usage in similar texts. The damaged particle 'ב##' is omitted from the translation as it cannot be translated independently, and its uncertainty is noted here.",
+      "line_id": 7427,
+      "source_hash": "66b6eb537810ff31b47d1650841bf3678be5e779d2d0d2d432167ed867c4e2c1",
+      "source_evidence_sha256": "63a31b25217caeca4159bf1b66a58ea6b15344f6bae8303351f46420d996aa64",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:18": {
+      "en": "And he will build a palace of the kingdom, much in greatness, in brightness, to the whole generations of eternity.",
+      "notes": "The phrase 'every generation' is supported by repeated phrase evidence for positions 12-13. The phrase '[were] building a temple' is supported for positions 2-3, but the visible morphology indicates a third-person singular imperfect verb, so 'he will build' is used. The phrase 'generations of perpetuity' is supported for positions 13-14, but 'generations of eternity' is a more natural rendering given the context. Uncertainty in positions 4, 9, 12, and 13 is noted but does not affect the translation.",
+      "line_id": 7428,
+      "source_hash": "50e2b6f71611d87be4ea1c569ce4ab3f7bc77d01c8ee24fa0a9fdd360b603080",
+      "source_evidence_sha256": "35932b907a248619e5a99c46a75d0ecd3a949200a1f9c8af4a192b51d6c39bf3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:19": {
+      "en": "And from after the ninth week and [judgment] in truth [when sent into exile]",
+      "notes": "Uncertain transcription and reconstruction in multiple words, including 'שבוע#' (week), 'ק[ שוט' (truth), and ']י?תגלא' (uncover/reveal). The phrase 'when sent into exile' is supported by repeated evidence but with low confidence.",
+      "line_id": 7429,
+      "source_hash": "e7b7df50388c51aad7b35aef29cc5a323534531693bb356fd1d282ff5f2d6878",
+      "source_evidence_sha256": "9370461bd32904c6bbb5a9ca5058145b8ab4c7633771d36c93a6b2fd988df841",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:20": {
+      "en": "to all grain of the earth and all who work, the wicked will not pass from all",
+      "notes": "Uncertain reconstruction of 'עב##[ די' as 'who work'; uncertain gloss for 'רשעי'; damaged final characters in 'יעברו ]ן#?' and 'מן' limit confidence in their translation.",
+      "line_id": 7430,
+      "source_hash": "6b397ae7836180c066302a339c682e61f4629c6361a3003756ffd7bf16442d46",
+      "source_evidence_sha256": "9bd75d7b53257481efb16d8879f66069521655707067f8dda2795e50810f5cb3",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:21": {
+      "en": "The earth, its whole, and they deceive to a cistern of eternity, and they see mankind, its whole",
+      "notes": "The transcription is partially damaged, with one reconstructed word ('cistern') and two uncertain words ('its whole' at the end). The translation follows the visible morphology and lexical glosses, preserving the structure and content of the source text.",
+      "line_id": 7431,
+      "source_hash": "11ca130e7b5b90134568440f12fee56477bbd84aa85003fc80c2ebd585b1e60d",
+      "source_evidence_sha256": "00a23ca32c96f389e00109032e6a3160f0832c95e429fd9e60bd36199a86e988",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:22": {
+      "en": "To the path of eternity and from the seventeenth week in captivity",
+      "notes": "Uncertain reconstruction of 'קשט' and damaged ending 'שבי ]ע##׳ה' limit confidence in the exact phrasing of the second clause.",
+      "line_id": 7432,
+      "source_hash": "56c3410f2e3c68df6b7deef5b8f2705bacaa0935f6e7b538d0fc3dc1d68c388f",
+      "source_evidence_sha256": "9c995dfa0154a8f45f8461129a88d2c0c05f713e954df308db32fa443753b522",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:23": {
+      "en": "Judgement of eternity and end of judgement, great he will avenge in the midst of holy ones and heavens",
+      "notes": "The translation includes a reconstructed particle (position 9) and an uncertain lexical gloss for 'מציע' (position 12). The final punctuation mark (position 15) is omitted as it cannot be translated independently.",
+      "line_id": 7433,
+      "source_hash": "51548f8c963792a17a7be1f64016a2ad4a26caa44ce21cba4aa05f5a8271b503",
+      "source_evidence_sha256": "5dcda2b4e39480ee80112edd16cea79bd6e06f0f3e8c975555b7f40d802d9958",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:24": {
+      "en": "First in the heavens they will pass and new ones will see and all the authorities of heaven",
+      "notes": "The phrase 'because of' is a high-confidence contextual rendering for positions 2-3, but it is not supported by the visible morphology. The phrase 'all the authorities' is a repeated phrase evidence for positions 9-10, but it is not directly supported by the lexical glosses. The translation retains the context-free glosses for these phrases. The particle 'א' at position 12 has no trusted gloss and is omitted from the translation.",
+      "line_id": 7434,
+      "source_hash": "2a85cd85fde92b83960b407252b05322590849986fa7afd1241bf1b054214fc5",
+      "source_evidence_sha256": "15aaf7810909b2a8a6ac1ab2ea31c12bc6176fc5ec5e96446c9960b0098bde24",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1iv:25": {
+      "en": "Press out and judge for all eternity seven times and from its exalted",
+      "notes": "Uncertain reconstruction of 'צ#[ הר ]ין' and 'ש ]ב##עין'. The phrase 'seven times' is supported by repeated evidence, but 'every hidden [thing]' is less certain. The gloss for 'דנחין' is unclear.",
+      "line_id": 7435,
+      "source_hash": "1b3cc8411d3224093f1db2193c6150218b6093cb15ace7b4f371c315eef1781c",
+      "source_evidence_sha256": "1fce601481d2c1e9c08d82822ec1fb78bc4e4f0ca8f68722f96c246dac6a94d8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:14": {
+      "en": "or he from all mankind",
+      "notes": "The phrase 'every person' is a possible interpretation of 'כול אנוש' based on repeated phrase evidence, but the translation retains the literal sense of the individual words. The initial 'ε' and reconstructed '[ε' are omitted as they do not contribute to the translation. Uncertainty in the transcription is noted but does not affect the recoverable text.",
+      "line_id": 7437,
+      "source_hash": "9354c56358095d4bf1079ab79fe1ec78a0c929f734b0af290858e26617543b99",
+      "source_evidence_sha256": "855bfa192ee6401758c5f116a4dbbb4343e3659ed3abbee49cac7a3c0de99f56",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:15": {
+      "en": "Who can know what in the decree of the God and he from all the sons of mankind",
+      "notes": "Uncertain reconstruction of 'can know' (positions 2-3). Uncertain meaning of 'what' (position 4) and 'in' (position 5). Uncertain meaning of 'and' (position 10) and 'he' (position 12). Uncertain meaning of 'from' (position 13) and 'whole' (position 14). Phrase evidence suggests 'the decree of the God' (positions 6-7) and 'the sons of (the)' (positions 15-16).",
+      "line_id": 7438,
+      "source_hash": "65170f8f5ee71a16e963fdbe796e8d4b59234f792a944bfb9f67a298244ac49a",
+      "source_evidence_sha256": "7f38699050c10f38dbb446b0f109fefe492f698d36ce3aa834c0651e4cd3a453",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:16": {
+      "en": "Whoever can hear the words of holiness and is not disturbed or able to account for its thought",
+      "notes": "Uncertainty in the transcription and reconstruction of several words, particularly 'מ##ל##י' (word) and 'א#['. The phrase 'carefully (listen) speech' is a high-confidence contextual rendering for 'ישמע מ##ל##י'. The translation conservatively retains all recoverable elements without adding unlicensed connectors or participants.",
+      "line_id": 7439,
+      "source_hash": "6e31de30628061cd1d8bc0a736525d0b0b7a567ee00c0bae8cafb333ca79e3c4",
+      "source_evidence_sha256": "ba95e1847c93e0690ae55fed4c79b2eaf4c8e0529280fb3d2d29a375dac3cb70",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:17": {
+      "en": "Or who is he, every person who can see all the servants of heaven or its pillars",
+      "notes": "The phrase 'every person who' is a high-confidence reconstruction of a repeated pattern. The particle 'or' is repeated, indicating an alternative or additional element. The final 'its' refers to heaven, with 'pillars' as a possible metaphorical or literal reference.",
+      "line_id": 7440,
+      "source_hash": "89d92e455133e0dd44944c94582845403141c6c98ee909dcc48d987f36de3341",
+      "source_evidence_sha256": "49a621d930153e759905d65d85dce22d30502ca2001dd12ab7c53f65251ff421",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:18": {
+      "en": "Brightness, which they upon lament and which sees a soul or wind and is able",
+      "notes": "Translation is highly uncertain due to extensive damage and reconstruction. The phrase 'upon lament' is a tentative rendering of the uncertain prepositional phrase. The verb 'sees' is based on the visible morphology, but its object is unclear. The final clause 'and is able' is incomplete and its intended meaning is uncertain.",
+      "line_id": 7441,
+      "source_hash": "39b362127326bfd675523576258f170795e9feff48a4ee9c946376074e01035a",
+      "source_evidence_sha256": "568f30c40cc06195c3da9e09c95e4f3ffcffb3397b3741e22ba9689681b1e2a5",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:19": {
+      "en": "To return to recount or ascend and see all the boundaries and account or work as they",
+      "notes": "The phrase 'all the boundaries' is supported by repeated evidence. The transcription is partially damaged, and the translation reflects the recoverable text. Uncertainty remains in the reconstruction of 'מת##[ ני׳ה'.",
+      "line_id": 7442,
+      "source_hash": "68952fb51519c6f6365e2f90a5e082355e66b54c50b21102558f3c0fa0780c2c",
+      "source_evidence_sha256": "93e70e53f54011fd802792b8c4d4b6b21bf9b1afee86638c5026b60215eb0021",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:20": {
+      "en": "Or who he from all sons of man who be able and know and smear what he",
+      "notes": "Uncertain gloss for 'מנו' and 'יכל#'. Reconstructed '[ מן' and '[ ו'. Phrase evidence suggests 'sons of (the)' for 'בני א ]נ?וש' and 'what? [is] it' for 'מה הוא ]'.",
+      "line_id": 7443,
+      "source_hash": "1738d272173538ea9bf47a10eec13c91b01730ab281319a9ba0c92ceec0da93e",
+      "source_evidence_sha256": "ad1d7b199f56a63547d530f9392efe5d3beeeeb024cc02ca3987a153e5059490",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:21": {
+      "en": "and the earth, the whole or he who sees to all",
+      "notes": "Uncertain transcription and reconstruction in positions 3, 8, and 15. Position 15 contains an untranslatable character. Phrase evidence partially supported for 'he who sees' and 'to all', but not fully applied due to uncertainty and lack of context.",
+      "line_id": 7444,
+      "source_hash": "f89496d70787d782484692a5e1fc76c7fff7f4c77c6bded38991a26bd30e1e55",
+      "source_evidence_sha256": "8847ffa1dd58775c35c16cf301c43de31c79becf6ee16a8067a6c92f84471408",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:22": {
+      "en": "And its fashion. And from him, all mankind who [can know what of the length of the heavens and what]",
+      "notes": "Uncertain reconstruction of 'יכ##[ ל' as 'can'; uncertain gloss for 'ארך'; phrase evidence for 'every person who' and 'all [those' not applied due to stricter constraints.",
+      "line_id": 7445,
+      "source_hash": "4eb486f68f56e22b0f59e7bc33e2a7b6240e84b323212cf1dc586f3e06927aa4",
+      "source_evidence_sha256": "17af057fce8b01d0328bf0ebef589ec3b1b0fc1d593afa79917f7642b825347b",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:23": {
+      "en": "He, its height, and where they support? and faint, much number of stars",
+      "notes": "Uncertain reconstruction at position 6; no recoverable text for position 12.",
+      "line_id": 7446,
+      "source_hash": "095d26667120a988d65fb4f1307b1f9898e9ec6e2f511f67cafe0fc5580072d7",
+      "source_evidence_sha256": "1882cd5ea63c07eef9da5ff776e88e0651088e2a1c301edcdc8bea7ec3304a5c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:24": {
+      "en": "And now to me, I say to the sons, have compassion on the just, and walk in tin which",
+      "notes": "Uncertain elements include the gloss for 'ב#נ#?י#?' (grain / son / pure / open field) and the meaning of 'קשט' and 'א'. The phrase 'walk in' is supported by repeated phrase evidence.",
+      "line_id": 7447,
+      "source_hash": "7b3cec27a989f83bce849e45c1cd673c3c1b4f47847f7ce4eb0d5d7a1598ed9e",
+      "source_evidence_sha256": "96d02cea17f2cb196a86bbffe9dcbe714fe39d95a20328779f52acad751e9671",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q212 f1v:26": {
+      "en": "a man",
+      "notes": "The transcription includes a reconstructed word 'א[ נוש' (mankind) and uncertain particles 'א' and 'ε'. The final character '׃' is a punctuation mark and not translated.",
+      "line_id": 7449,
+      "source_hash": "93feba96db39dc056f5185e0853a2a5ad66a646ec525a32e2ec5b05c08fe1467",
+      "source_evidence_sha256": "b222e51c5caa7cd63a19457245c3058adaef6c08657f6c32e5612bae7b6823c6",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

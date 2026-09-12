@@ -1,0 +1,85 @@
+{
+  "id": "7Q3",
+  "label": "7Q3",
+  "name": "7Q3",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": false,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 1,
+  "line_count": 4,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 10,
+  "iaa_url": null,
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q3/",
+  "lines_with_text": 4,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q3 frg. 1 line 1",
+          "text": "εντως υ",
+          "source_text": "]ε̣ντως̣ · υ̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q3 frg. 1 line 2",
+          "text": "ακειμ καὶ σ",
+          "source_text": "]α̣κειμ καὶ σ̣·[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q3 frg. 1 line 3",
+          "text": "αν δ τι εγ",
+          "source_text": "]·αν δ̣·· τι εγ̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q3 frg. 1 line 4",
+          "text": "ειατ",
+          "source_text": "]ειατ̣[",
+          "book": null,
+          "chapter": null,
+          "verse": null,
+          "printed_page": 144,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

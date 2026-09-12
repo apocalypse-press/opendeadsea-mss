@@ -1,0 +1,317 @@
+{
+  "id": "4Q205",
+  "label": "4Q205",
+  "status": "first-draft",
+  "review": "human-pending",
+  "authorization": "Machine-aid Hebrew first draft from the DSS Explorer source-clean pipeline for crowdsourced human review; not the edition translation.",
+  "line_count": 30,
+  "generator": {
+    "model": "command-a-03-2025",
+    "backend": "cohere_v2",
+    "prompt_version": "dss-static-v17",
+    "response_contract": "COHERE_V2_SINGLE_LINE_RESPONSE_CONTRACT",
+    "source_pipeline": "dss-explorer detached source-clean cohort"
+  },
+  "lines": {
+    "4Q205 f1xi:1": {
+      "en": "Therefore not they will suffer in the day of claim and recount not they will arise from recount",
+      "notes": "Uncertain transcription and reconstruction throughout. The translation is highly tentative due to extensive damage and unclear syntax. The phrase 'they will suffer' is based on visible morphology, but the context is unclear. 'Recount' is repeated with uncertain meaning. The final 'from recount' is a best guess at the damaged syntax.",
+      "line_id": 6936,
+      "source_hash": "6b08eaebae5fdae0b2f67b75c746f485365075917c44dcaf2864692b5e967394",
+      "source_evidence_sha256": "19c7046dbaa515d0ebd2dba7c86d6b9ab04e4cae8f48180c61663f75e9029cd8",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:2": {
+      "en": "Then I blessed the lord of greatness and I said to the one blessing judgment and to the one blessing the lord of greatness",
+      "notes": "The translation includes reconstructed and uncertain elements, particularly around positions 7, 13, 14, and 20. The phrase 'he says Yahweh' and 'Yahweh he has blessed' are supported by repeated evidence but are not directly reflected in the translation due to strict source coverage rules.",
+      "line_id": 6937,
+      "source_hash": "a19ac4777e954e3926a18f2637c9eda20ba093fd4d97c2af99e9082ac2be1b28",
+      "source_evidence_sha256": "00ca7779775dd002b6c72edf430b5b4f7297b69d806ae8fdf0116e1009b25c38",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:3": {
+      "en": "And the truth of the lord to eternity. And from there I brought to another place to the west of the swords of the earth.",
+      "notes": "Several words are reconstructed or uncertain, including 'and' (position 11), 'from' (position 12), 'another' (position 17), and the verb 'see' (position 25). The meaning of 'קושט' (position 2) and 'סיאפי' (position 20) is unclear. The translation prioritizes visible morphology and lexical glosses, but some phrases are tentative due to damage and uncertainty.",
+      "line_id": 6938,
+      "source_hash": "43edeb20ab149d1973ec1e98a9cfe09f42e5bc6637c4dc08a0f63324a64aee81",
+      "source_evidence_sha256": "fa2e6840b02cc754ad82426175e1b7c8a0388df2452cb1ce77e980a4d5f5ba43",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:4": {
+      "en": "The fire that became speaking and that is not easy, and not letting loose in the day and in the night as one",
+      "notes": "Significant uncertainty due to damage and reconstruction. The phrase 'it came the word' is a high-confidence repeated pattern, but its application here is constrained by visible morphology. Many words are uncertain or reconstructed, particularly 'ו#?ל##א##י(# ש #)ר#י#?ב##ד##ב#[', 'רונ׳הביומאובליליאכח', and 'לבך##'. The translation conservatively reflects recoverable elements without speculative additions.",
+      "line_id": 6939,
+      "source_hash": "b119757dd045d36c0d6388bb32bffe5af4ba352c50279ec31fe6153e200d6281",
+      "source_evidence_sha256": "d7e890bb1644158c347a48b84d9684cc6c75c3b92dedc2026e2b2e9fdebd560d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:5": {
+      "en": "And I asked and said what is it that is not to all his quiet and he answered to Reuel Dan his banner and fire he",
+      "notes": "Uncertain elements include the relative pronoun 'that' (position 7), the particle 'existence' (position 9), the preposition 'to' (position 10), the noun 'whole' (position 11), the noun 'quiet' (position 12), and the particle 'he' (position 23). The phrase 'what is it' (positions 5-6) and 'to all' (positions 10-11) are supported by repeated phrase evidence. The verb 'sing of' (positions 15-16) is a possible alternative translation based on semantic constraints, but 'answered to' is chosen for consistency with the visible morphology.",
+      "line_id": 6940,
+      "source_hash": "b66c9be34ba09acdf6c1b5088dcf2435a8daaf317a8d4359b822f6ab0332a184",
+      "source_evidence_sha256": "15672f7a9007a9061ce589ccb834f1e40047b87ce6aedf5b21901756eff80c4d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:6": {
+      "en": "Which to the sunset of his pursuing to all lamps of heaven. And he saw rows of fire burning between",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'די למערב' is translated as 'which to the sunset', with 'די' as a relative particle and 'למערב' as a directional preposition. 'דברונ׳ה' is omitted due to uncertainty. 'הוא' is translated as 'his' based on repeated phrase evidence. 'רדף' is translated as 'pursuing' in the participle form. 'מנירת' is translated as 'lamps' despite uncertainty. 'ש[ מי' is reconstructed as 'of heaven'. 'א' and '׃' are omitted due to uncertainty. 'אחזי׳ני' is translated as 'he saw' with the suffix '-ני' omitted. 'טורין די נור' is translated as 'rows of fire'. 'ד ]לק##' is translated as 'burning' despite damage. 'א##ש#ן#?' and 'בינ?ת##[ ׳הון ]' are omitted due to uncertainty.",
+      "line_id": 6941,
+      "source_hash": "33a9cfc9ede462035d6493b99714cfbcf01935104d102a803163d6df0ccca62f",
+      "source_evidence_sha256": "63ea6a460379349a944bcac84ac8bdd08b9b306e3714420c04558d9a13f85080",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xi:7": {
+      "en": "Blazing in the night",
+      "notes": "The verb 'שׁלהב' is reconstructed and its exact sense is uncertain. The particle 'א' and the character 'ε' are not translated due to uncertainty. The final punctuation mark '׃' is omitted from the translation.",
+      "line_id": 6942,
+      "source_hash": "b11b5116600770e8d63f7697ecb85ecccc773d27be8b63e7fa6ecd4381921c6d",
+      "source_evidence_sha256": "71928a078fde4e138e3275bd81b44b8899b5a93625d9ccc5378163a80a49a925",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:2": {
+      "en": "I brought to the earth and saw the place of blessing in the great trees whose branches are standing and sprouting",
+      "notes": "The phrase 'at the great trees' is supported by repeated evidence. The verbs 'standing' and 'sprouting' are contextually selected senses for the ithpaal participles. Uncertainty remains in the transcription and gloss of several words, particularly 'מ ]צ##י?ע#' and 'א##י#?ל##[ נין'.",
+      "line_id": 6944,
+      "source_hash": "c49c1571323496d886ee77a07c66cb9264785479e568ab5b81de35df7202ee63",
+      "source_evidence_sha256": "5a77eae88d4b3ff5e4062ec6ed98564ab2f43df8be11d0edfc1867a9ac195ecf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:3": {
+      "en": "And there I saw a sharp holy row and those going out from underneath it of the row a kind from the place and they come down to the south",
+      "notes": "Uncertain elements include the gloss of 'תמן' and the meaning of 'מדנח'. The text is fragmentary, and some particles and suffixes are reconstructed or uncertain.",
+      "line_id": 6945,
+      "source_hash": "a7e4a06831ea7d0c3490e584c564ad52bc88044c8f78c92310b583cda2135c9c",
+      "source_evidence_sha256": "310c91c9e0b3e1fed21198565de6150425136d0557fc7343856803ac8b5f719d",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:4": {
+      "en": "[no recoverable text]",
+      "notes": "The transcription contains untranslatable characters and no recoverable lexical items.",
+      "line_id": 6946,
+      "source_hash": "fe3e9162bc399db64188ea2607cbbd72d2a9c9f64b5a4d6fb0cc6025d3057f65",
+      "source_evidence_sha256": "edda966219376cfe336630b201559fe6a5f846373bb3dd19db49e78b581ae492",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:5": {
+      "en": "And I saw to the overseer another row Ram from and between the sick deep that not existence to Japheth in",
+      "notes": "Uncertain terms: 'מדנח' (overseer?), 'רם' (Ram/high?), 'מ##נ׳ה' (from?), 'ביני#?׳הון' (between?), 'חלה' (sick?), 'ע#[ מיקה' (deep?). Phrase evidence suggests '(to) Japheth' for 'ל׳הפותי'.",
+      "line_id": 6947,
+      "source_hash": "5c44703eeecd8c23070042fef168c09918417a3eb0b95e6150fdae44722933d3",
+      "source_evidence_sha256": "1ec4d6fd8609d3b8a431cd9bc55c6e18d216f0b776ecc5fe9597dcd4d56e8e96",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:6": {
+      "en": "Kinds go out from underneath the row and to the sunset of the row another low from which there is no height",
+      "notes": "Uncertain reconstruction and gloss at positions 7, 8, 12, 13, 14, 15. Phrase evidence supports 'deep more than' at positions 16-17 and 'to lift up' at positions 21-22, but these are not adopted due to lack of direct evidence. The translation conservatively follows visible morphology and lexical glosses where possible.",
+      "line_id": 6948,
+      "source_hash": "e69e893eb67dd2bf02a769b277badd67b395c12df9996485ec0ce22ec2bfd9a3",
+      "source_evidence_sha256": "dccc211415694d5e904f43b3fa52ead2c694eb5d0313425bebba4df78eaf5ce1",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:7": {
+      "en": "And the weak, deep, and dry were underneath, between and [no recoverable text] upon three rows. And all the weak were deep.",
+      "notes": "The transcription is heavily damaged, with multiple uncertain and reconstructed words. The phrase 'between and [no recoverable text]' reflects the uncertainty in the source. The word 'Jabesh' is omitted from the translation as it appears to be a proper noun without clear context. The final particle 'א' and the unknown punctuation mark '׃' are omitted as they cannot be translated independently.",
+      "line_id": 6949,
+      "source_hash": "a6cd721911c81ae784ac8af15e33d3d468567a541cedf331c96be1c7d57025b8",
+      "source_evidence_sha256": "c6ad7329ae3db56ab2b02462c0c9f87a8edcbe2ec49ca2e1e34ce04279f5fe29",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:8": {
+      "en": "And in a mighty tree not standing in them. And I finished upon rows and I finished upon diseases and I finished indeed.",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'garrisons in' was considered but not applied due to insufficient evidence. Several words have no trusted gloss, marked by '?'. The final '׃' marks are omitted as they are unknown.",
+      "line_id": 6950,
+      "source_hash": "72d348775e1205ebf7101eabebac84536ae0ef567a788d3bc1a81b25db1fdf60",
+      "source_evidence_sha256": "7a15855bb038a24bab2a503a472258dedfd333ccf48c57d4c35a633e6679796a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f1xii:9": {
+      "en": "Then I said, 'Why does this earth bless and the whole full trees?'",
+      "notes": "The translation includes reconstructed and uncertain elements. The particle 'א' (position 7) is omitted due to unclear meaning. The verb 'מת' (position 9) is translated as 'bless' based on the lemma 'ברך_2', but its form is uncertain. The suffix '׳ה' (position 11) is reconstructed. The character 'ε' (position 14) and the final punctuation (position 15) are omitted as they cannot be translated independently.",
+      "line_id": 6951,
+      "source_hash": "8b3d61d0fcc2a97c762af2633f29e675f9fb1222da4e3bdc7ce024bc0069ac58",
+      "source_evidence_sha256": "c5d39da839973c47162054b53a85cb629e3e6606181b7c21dfba6db10b19f2b6",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:24": {
+      "en": "and they let loose to treasure and to speak to these",
+      "notes": "The transcription contains uncertain and damaged elements, particularly at positions 7 and 8, which may affect the accuracy of the translation. The first character 'ε' is untranslatable and omitted. The verb 'דבר' is uncertain and translated as 'speak' based on the provided gloss.",
+      "line_id": 6952,
+      "source_hash": "500ba3a130b932d8e7ba5dc175df965741a12a9e1596ac1b79aeb6f3897ec859",
+      "source_evidence_sha256": "389c294300a8ae5465d41a9ad704d7ce3076c9f16e03d3c452de39f5d6f011d1",
+      "source_condition": "uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:25": {
+      "en": "To these and a white ox who bore between them he bore Arad and a white one as one and Arad",
+      "notes": "Uncertain elements include the particle 'א' (positions 5 and 7), the conjunction 'כח' (position 16), and the conjunction 'ו?' (position 17). The phrase 'אתילד ביני׳הון אולד' is translated based on repeated phrase evidence as 'bore between them he bore'.",
+      "line_id": 6953,
+      "source_hash": "2a6a9ab613b6fe957cf9cafe07e389ff5cec6f10e5212f56700110a9b42b978e",
+      "source_evidence_sha256": "1d3c4a6e192de46c3f9ea4770a252ca4f31e5d2a02c617dca2f38afaf82ae637",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:26": {
+      "en": "They were great and a white ox which Dan bore from a white ox he bore a pig",
+      "notes": "Several words are uncertain or damaged, including the final phrase which contains untranslatable characters.",
+      "line_id": 6954,
+      "source_hash": "5d7fc7966a2372b2fae978fc8ec1f63417239c71345b677ecf573d5591a5a2a9",
+      "source_evidence_sha256": "b1b7f32c2ab4f907f611823eb5ae430bfb3da28962770e048b9e69dfbef51253",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:27": {
+      "en": "A white swine bore swine, much, and a ram bore lambs, two plus ten",
+      "notes": "The particle 'א' at positions 4 and 10 is untranslated due to uncertain gloss. The final numeral 'עשר' is marked as uncertain in the source.",
+      "line_id": 6955,
+      "source_hash": "a15bcd3fa160f684f87baee2824c4c04324c45d07d6a10c4cef38936775c83ff",
+      "source_evidence_sha256": "659bddfa1422a0390b2c6d661462ef25859677cd3c918989a69671b80b2a655a",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:28": {
+      "en": "And when two plus ten lambs these gave one sharp from Arads and Arads",
+      "notes": "The phrase 'two plus ten' is a supported rendering of the numerical sequence. 'Sharp' is a possible sense of 'حاد' (position 11), but its relevance is unclear. The preposition 'from' is uncertain due to damage. 'Arads' is a plausible but uncertain plural form of 'Arad' or 'wild ass'.",
+      "line_id": 6956,
+      "source_hash": "9163794450001ba88d39957460641a072ff0f3f071c79a4acf028e462df6d4ba",
+      "source_evidence_sha256": "44ecd424d0248df6e6902395b32c54206779b19a1470a29a6a319b467e717235",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2i:29": {
+      "en": "They gave a lamb of Dan to the bears and a lamb to the many bears And the word of the ram to one of the ten lambs of their whole",
+      "notes": "Uncertain elements include reconstructed words (positions 1, 19), damaged particles (positions 3, 9, 13, 18, 23), uncertain numbers (positions 20, 21), and a damaged suffix (position 24). The translation omits untranslatable characters and damaged syntax, preserving only recoverable content.",
+      "line_id": 6957,
+      "source_hash": "5f4fb31ee5e21642ddd6e5673d509266e0ccb7dd5e5c477eca5ee6f7fa7c22ac",
+      "source_evidence_sha256": "04385af22d3e2d3017482276f072937cd0b7fd01ae44e06a62f406596c8c76cd",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2ii:27": {
+      "en": "And a lamb ascended to the head of the sharp rock, and Ram, the lord, sent to with her",
+      "notes": "The translation includes uncertain and reconstructed elements. The word 'ענ' (positions 13 and 18) has no trusted gloss, and its meaning is unclear. The particle 'א' (positions 4, 14, and 19) is also uncertain. The phrase 'he sent to' is supported by repeated phrase evidence, but its exact wording is not mandatory. The translation conservatively preserves all recoverable words in order, without adding missing subjects or smoothing away repetition.",
+      "line_id": 6958,
+      "source_hash": "d62556eeb2b63fbbdd40e8d37b3ee8e159efcdb3e157b5ac5de874856930a7f4",
+      "source_evidence_sha256": "1d2a72c25a35e20cfee007f12a070e9ab99e4628f7a3d5066dbcf7f0555578cf",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2ii:28": {
+      "en": "And all of them arose from afar.",
+      "notes": "The phrase 'כול׳הון קמו' is supported by repeated phrase evidence as 'they were able to rise', but the visible morphology indicates a perfect verb form, so 'arose' is used instead. The final characters '׃ε' are untranslatable and likely represent damage or an unknown symbol.",
+      "line_id": 6959,
+      "source_hash": "fb94cd05014614c3e39922eef14f70bc6d869a0e690f33dbcc4ebf579d8edb16",
+      "source_evidence_sha256": "2d11b27399203b6aac28390a55c1950ffee91477fc92d5fdf7c157dd8e2c152a",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2ii:29": {
+      "en": "Then I saw, and behold, the lord, a ?, arise to opposite ?, and the vision of the mighty and great and ? whole.",
+      "notes": "Uncertain terms and reconstructions are present in the source, particularly around the terms 'ענ' (positions 7, 12) and 'ד##[ חיל' (position 20). The translation conservatively retains these elements as '?' where no trusted gloss is available.",
+      "line_id": 6960,
+      "source_hash": "4163d62ccf73ca154c01af491e57fe7659e471a875c72b2a572a6b763a78c596",
+      "source_evidence_sha256": "a4d1e54b24d9968f558a7e137b5de84ec79ada9c9f9b292ef02ac8b605a70c8c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2ii:30": {
+      "en": "They have seen to and feared from before and the whole was able Yahweh trembling and fearing from before",
+      "notes": "The translation includes reconstructed and uncertain elements. The phrase 'fearing from before' is supported by repeated evidence. 'Was able Yahweh' is a low-confidence contextual rendering. 'Trembling' and 'fearing' are uncertain due to damage. The initial '[no recoverable text]' is omitted as per instructions, and uncertainties are noted here instead.",
+      "line_id": 6961,
+      "source_hash": "d10b4deab43cbdbfa1bebfd74023e7f06a8bf82c84a67a1849cf85089cdd93ab",
+      "source_evidence_sha256": "22a1e4614519145927c40a1f20384d05d3edc88ce84fa39f4a0bfd3eb454b448",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2iii:26": {
+      "en": "And a ram of Dan, he let loose to gore",
+      "notes": "The initial character 'ε' is untranslatable and omitted. The particle 'א' has no trusted gloss and is omitted. The infinitive 'נגחה' is treated as an object of the verb 'שרי'.",
+      "line_id": 6962,
+      "source_hash": "8da6d1c079b75e5dc57ce4aafd1a574201511dff3d4c9b4fb697f402e01827c2",
+      "source_evidence_sha256": "7ae2ecd59bc3542f8821d8ff4e27db1988f0fd2011532cfc24175380109fc5d2",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2iii:27": {
+      "en": "In their horns and to pursue in their horns and to kiss to the heights and in their rear to swine and he perished",
+      "notes": "Uncertain transcription and reconstruction in multiple words; some lexical glosses are unclear or unavailable.",
+      "line_id": 6963,
+      "source_hash": "cc741efcbd46d82161406dfe23e490aa9bb832b07e3d16e986bae8092fe12c76",
+      "source_evidence_sha256": "089864325c1f9a1f41492bf85f3d2170962c246fc1714fc7f23b35e9c48e743c",
+      "source_condition": "reconstructed_and_uncertain",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2iii:28": {
+      "en": "Great swine and in their loosing to dogs and lamb whose eyes were opened to see",
+      "notes": "Uncertain terms: 'באתר׳הון' (loosing), 'כלבי' (dogs), 'אמר' (lamb). Reconstructed text in 'שגיאי[ ן'. Lacuna indicated by ']'",
+      "line_id": 6964,
+      "source_hash": "f28ce720fc9c90d8765b250c220f29bc2d5a8455907f4fc802d26260533c71ca",
+      "source_evidence_sha256": "f8f219627ebf0bd6c0e68ed8f72ec8e319894303d4ad692a711a018c0c8e1dde",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2iii:29": {
+      "en": "To a ram, which Dan left, and he let loose to ensnare a female, and he deceived her, and he let loose to walk not",
+      "notes": "Several words are reconstructed or uncertain, including 'ענ[', 'מהך', and 'לא ]'. The phrase 'ארמי ל׳ה' is translated based on repeated phrase evidence, but its exact meaning is unclear. The overall syntax is fragmented, and the translation attempts to preserve the recoverable elements without adding unsupported connectors or subjects.",
+      "line_id": 6965,
+      "source_hash": "690567e9b8df76ba5c2cfaa0a95532baea34685de47d2da2d7fb6a1a17590e5f",
+      "source_evidence_sha256": "d8ccb919568f648fad558fa8fae456a80e45d5fd55ef01a1a196073d702162a0",
+      "source_condition": "reconstructed",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    },
+    "4Q205 f2iii:30": {
+      "en": "in a path",
+      "notes": "The final characters 'ε׃' are untranslatable and likely represent damage or an unknown symbol.",
+      "line_id": 6966,
+      "source_hash": "dce8846ad7ef6c376f3e2c4552db4253526c692a70081e4feb8cd690585ac217",
+      "source_evidence_sha256": "d03bc965d706ffeb07e9b7827b3b9d6830022aa84103ce1234f838696739ebb9",
+      "source_condition": "clean",
+      "provider": "api.cohere.com",
+      "model": "command-a-03-2025"
+    }
+  }
+}

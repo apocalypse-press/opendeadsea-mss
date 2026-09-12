@@ -1,0 +1,80 @@
+{
+  "id": "7Q1",
+  "label": "7Q1",
+  "name": "7QLXXExod",
+  "provenance": "Qumran, Cave 7",
+  "site": "Qumran, Cave 7",
+  "site_key": "cave-7",
+  "found": 1955,
+  "biblical": true,
+  "languages": [
+    "Greek"
+  ],
+  "lang_keys": [
+    "greek"
+  ],
+  "lang": "grc",
+  "dir": "ltr",
+  "script": "greek",
+  "script_keys": [],
+  "fragment_count": 2,
+  "line_count": 3,
+  "chapter_count": null,
+  "chapter_bare": false,
+  "community": null,
+  "composition": null,
+  "word_count": 63,
+  "iaa_url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/7Q1-1",
+  "museum_url": null,
+  "wikipedia_url": null,
+  "path": "/m/7Q1/",
+  "lines_with_text": 3,
+  "source": "Private DJD III Cave 7 source bundle; public transcription review copy",
+  "fragments": [
+    {
+      "label": "frgs. 1-2",
+      "lines": [
+        {
+          "ref": "7Q1 frgs. 1-2, Exod 28:4",
+          "text": "ποιήσουσιν στολὰς ἁγίας Ἀαρὼν τῷ ἀδελφῷ σου καὶ τοῖς υἱοῖς αὐτοῦ ἱερατεύειν αὐτὸν ἐμοί",
+          "source_text": "[ποιήσουσιν στολὰς ἁγίας Ἀα-]\n[ρὼν τῷ ἀ]δ̣[ελ]φ̣[ῷ σου καὶ τοῖς]\n[υἱοῖς α]ὐ̣τοῦ ἱερα[τεύειν αὐ-]\n[τὸν ἐμ]οί",
+          "book": "Exod",
+          "chapter": null,
+          "verse": null,
+          "printed_page": 142,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        },
+        {
+          "ref": "7Q1 frgs. 1-2, Exod 28:6-7",
+          "text": "Καὶ ποιήσουσιν τὴν ἐπωμίδα ἐκ χρυσίου καὶ ὑακίνθου καὶ πορφύρας καὶ κοκκίνου νενησμένου καὶ βύσσου κεκλωσμένης, ἔργον ὑφάντου ποικιλτοῦ· δύο ἐπωμίδες συνέχουσαι ἔσονται αὐτῷ ἑτέρα τὴν ἑτέραν, ἐπὶ τοῖς δυσὶ μέρεσιν ἐξηρτισμέναι",
+          "source_text": "Κα[ὶ ποιήσου-]\n[σιν τὴν ἐ]πω[μίδα ἐκ χρυ-]\n[σίου καὶ ὑά]κιν[θου καὶ πορ-]\n[φύρας καὶ κοκκίνου νενη-]\n[σμένου καὶ βύσσου κεκλω-]\n[σμένης, ἔργον ὑφάντου ποι-]\n[κιλτοῦ· δύο ἐπωμίδες συν-]\n[έχουσαι ἔ]σο̣ν̣[ται αὐτῷ ἑ-]\n[τέρα τὴν ἑ]τέρα̣[ν, ἐπὶ τοῖς]\n[δυσὶ μέρεσιν ἐξηρτισμέ-]\n[ναι]",
+          "book": "Exod",
+          "chapter": null,
+          "verse": null,
+          "printed_page": 142,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    },
+    {
+      "label": "frg. 1",
+      "lines": [
+        {
+          "ref": "7Q1 frg. 1, Exod 28:5",
+          "text": "Καὶ αὐτοὶ λήμψονται τὸ χρυσίον καὶ τὸν ὑάκινθον καὶ τὴν πορφύραν καὶ τὸ κόκκινον καὶ τὴν βύσσον",
+          "source_text": "Καὶ αὐ̣[τοὶ λήμψον-]\n[ται] τ̣ὸ χρυσίον [καὶ τὸν ὑά-]\n[κιν]θον καὶ τὴ̣[ν πορφύραν]\n[καὶ] τὸ κόκκι[νον καὶ τὴν]\n[βύσσο]ν",
+          "book": "Exod",
+          "chapter": null,
+          "verse": null,
+          "printed_page": 142,
+          "wording_status": "edition_attested_image_mapped",
+          "source_condition": "reconstructed_and_uncertain"
+        }
+      ],
+      "source_citation": "DJD III, printed pages 142–146"
+    }
+  ]
+}

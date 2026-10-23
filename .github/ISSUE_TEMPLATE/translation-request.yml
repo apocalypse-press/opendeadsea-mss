@@ -1,0 +1,71 @@
+name: Manuscript translation or transcription request
+description: Propose a public change to manuscript translation or transcription data.
+title: "[Translation] "
+labels:
+  - translation-request
+  - queued
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a specific manuscript line in the Open Dead Sea dataset (https://opendeadsea.org).
+        Issues here are public. Private vetting information, contact details, and account details do not belong here.
+        Use the Open Dead Sea contribution workflow on the site for account verification.
+        Requests submitted on the site can open a linked issue here; an issue opened directly with this form is reviewed by editors but is not linked to a site proposal.
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Request type
+      options:
+        - Translation
+        - Transcription
+    validations:
+      required: true
+  - type: input
+    id: manuscript
+    attributes:
+      label: Manuscript ID
+      placeholder: 4Q252
+    validations:
+      required: true
+  - type: input
+    id: line
+    attributes:
+      label: Line or verse reference
+      placeholder: f1:1 or Genesis 1:1
+    validations:
+      required: true
+  - type: textarea
+    id: current_text
+    attributes:
+      label: Current text
+      description: Copy the current ODS wording exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_text
+    attributes:
+      label: Proposed text
+      description: Give the replacement wording and preserve uncertainty markers where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for the change
+      description: Explain the linguistic, textual, or editorial basis for the proposal.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Sources or provenance
+      description: Link editions, source data, scholarship, or other evidence.
+  - type: input
+    id: ods_link
+    attributes:
+      label: Open Dead Sea passage
+      description: Link to the exact ODS manuscript page or proposal.
+      placeholder: https://opendeadsea.org/m/...
+    validations:
+      required: true

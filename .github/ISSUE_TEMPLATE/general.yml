@@ -1,0 +1,38 @@
+name: General repository issue
+description: Report a website problem or propose a feature, data, documentation, or infrastructure change.
+title: "[General] "
+labels:
+  - general-request
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Bug
+        - Feature request
+        - Documentation
+        - Data or metadata
+        - Design or navigation
+        - Infrastructure
+        - Source question
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What should we know?
+      description: Describe the problem, proposal, or question clearly.
+      placeholder: Tell us what you observed or would like to change.
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Relevant page or context
+      placeholder: https://opendeadsea.org/...
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result or acceptance criteria
+      description: What would a useful resolution look like?

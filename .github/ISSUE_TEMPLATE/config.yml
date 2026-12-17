@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Open Dead Sea contribution workflow
-    url: https://opendeadsea.org/about/
-    about: Learn how vetting, comments, votes, and translation requests work.
-  - name: Open Dead Sea website
-    url: https://opendeadsea.org/
-    about: Browse manuscripts and submit translation requests from the signed-in site.
+  - name: Request a translation change by email
+    url: https://opendeadsea.org/contribute/
+    about: Email the editor with the manuscript, the line, the issue or change request, and your Greek, Hebrew, and Aramaic credentials.
+  - name: Contributors
+    url: https://opendeadsea.org/credits/
+    about: Everyone credited for applied translation changes.

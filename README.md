@@ -35,6 +35,21 @@ original-language source named in every manuscript record separately:
   they are not the Qumran transcription and should be cited separately when
   used.
 
+## Requesting a change, and credits
+
+There is no account or sign-in. To request a change to an English draft, email
+the editor (address on <https://opendeadsea.org/contribute/>) and include:
+
+1. the manuscript (for example `4Q48`),
+2. the line (for example `4Q48 f1:1`),
+3. the issue or change request,
+4. your credentials in Greek, Hebrew, and Aramaic.
+
+Accepted changes are published in `data/translations/` and credited in
+`data/credits.json` (contributor name, credentials, and each change with the
+previous and new English). The same credits appear on
+<https://opendeadsea.org/credits/>.
+
 ## License and attribution
 
 See [DATA_LICENSE.md](DATA_LICENSE.md). The underlying ETCBC/dss and

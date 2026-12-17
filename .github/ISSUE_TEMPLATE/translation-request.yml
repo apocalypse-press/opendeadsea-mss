@@ -9,9 +9,9 @@ body:
     attributes:
       value: |
         Use this form for a specific manuscript line in the Open Dead Sea dataset (https://opendeadsea.org).
-        Issues here are public. Private vetting information, contact details, and account details do not belong here.
-        Use the Open Dead Sea contribution workflow on the site for account verification.
-        Requests submitted on the site can open a linked issue here; an issue opened directly with this form is reviewed by editors but is not linked to a site proposal.
+        Issues here are public. Contact details do not belong here.
+        The preferred way to request a change is email: see https://opendeadsea.org/contribute/
+        Whichever way you use, include the manuscript, the line, the issue or change request, and your Greek, Hebrew, and Aramaic credentials.
   - type: dropdown
     id: change_type
     attributes:
@@ -61,6 +61,13 @@ body:
     attributes:
       label: Sources or provenance
       description: Link editions, source data, scholarship, or other evidence.
+  - type: textarea
+    id: credentials
+    attributes:
+      label: Your credentials
+      description: Your knowledge of or expertise in Greek, Hebrew, and Aramaic. This is public.
+    validations:
+      required: true
   - type: input
     id: ods_link
     attributes:

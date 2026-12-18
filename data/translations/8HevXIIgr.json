@@ -13,7 +13,7 @@
     "response_contract": "greek-diplomatic-english-v1"
   },
   "lines": {
-    "8HevXIIgr 13:21 (p. 44)": {
+    "8HevXIIgr 44:13:21": {
       "en": "I went",
       "notes": "ΗΞΩ is the first‑person singular aorist indicative of the verb ηξξι, meaning \"I went\".",
       "source_page": 44,
@@ -21,7 +21,7 @@
       "source_hash": "664f0916a58859412bcef40a153747b9f64be6d0bab5110289a7c0a0171a9abb",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 13:22 (p. 44)": {
+    "8HevXIIgr 44:13:22": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΟΥΣΟΥΝΑΗΣΕΤ does not correspond to any known Greek lexical forms.",
       "source_page": 44,
@@ -29,7 +29,7 @@
       "source_hash": "1515640dba4d865f758d04317efdb555caa1a15da1f727c85e34ef0d08522704",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 13:23 (p. 44)": {
+    "8HevXIIgr 44:13:23": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΖΟΙΚΟΥΦΥ does not yield any identifiable Greek words.",
       "source_page": 44,
@@ -37,7 +37,7 @@
       "source_hash": "73bd6583f564fea95bb9efd09d615a5a3369e677ef1c0da19a19e34669bc0fce",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:1 (p. 46)": {
+    "8HevXIIgr 46:14:1": {
       "en": "you will remember the rulers of him",
       "notes": "ΤΩΤΩΡΩΣ (ται) \"you\"; ΤΩΤΩΡΩΣ (μαιστηςετε) \"you will remember\"; ΤΩΤΩΡΩΣ (δυναστως) \"rulers\"; ΤΩΤΩΡΩΣ (ατος) \"of him.\" All four words are clear.",
       "source_page": 46,
@@ -45,7 +45,7 @@
       "source_hash": "cbdf263ebcb41a9cb77f35e898f9e24aa84a49fc3cf9ee91628c34fbcd239e8a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:10 (p. 46)": {
+    "8HevXIIgr 46:14:10": {
       "en": "They flee",
       "notes": "ΑΥΤΟΙ (they) and ΦΕΥΓΟΥ (flee) are recognizable, yielding the meaning \"They flee.\"",
       "source_page": 46,
@@ -53,7 +53,7 @@
       "source_hash": "53d27211c205c1e3fbd871004d51ff68bc1e971f9c24b2ad280ef8607d8e32d0",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:2 (p. 46)": {
+    "8HevXIIgr 46:14:2": {
       "en": "… himself",
       "notes": "Only the final word ΑΥΤΟΝ (accusative singular of αὐτός) is recognizable, meaning \"himself\" or \"it\". The preceding letters form an uninterpretable sequence.",
       "source_page": 46,
@@ -61,7 +61,7 @@
       "source_hash": "c0aeef012ed9ab86191268936bcddcb77d0ab416c0d6356da4287a6d2b848263",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:3 (p. 46)": {
+    "8HevXIIgr 46:14:3": {
       "en": "… upon the walls …",
       "notes": "Recognizable words: ΕΠΙ (upon) and ΤΑΤΕΙΧΗ (the walls, i.e., \"τα τείχη\"). The surrounding sequences ΑΙΤΑΧΥΝΟΥΣΙΝ and ΚΑΤΕΤΟΙΜΑΣΕ are uninterpretable.",
       "source_page": 46,
@@ -69,7 +69,7 @@
       "source_hash": "cce8f813a2cdc5462fa98906fc6b7c9897f6067d1e59cedc04645d045514c6c3",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:4 (p. 46)": {
+    "8HevXIIgr 46:14:4": {
       "en": "[no recoverable text]",
       "notes": "The text is a short sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 46,
@@ -77,7 +77,7 @@
       "source_hash": "457a60f00d3d7631c0634c3afa3c48adbfcebbf01b4b18f4585db1eeba39c907",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:6 (p. 46)": {
+    "8HevXIIgr 46:14:6": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 46,
@@ -85,7 +85,7 @@
       "source_hash": "e7aad199f7d5f6dcc1455089d005a03fc9a4873f48d5f3413f25d2cc0161ae9f",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 14:8 (p. 46)": {
+    "8HevXIIgr 46:14:8": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 46,
@@ -93,7 +93,7 @@
       "source_hash": "81b4b75f464eda5c7c81b9d582e8481286302275737b5122ebdd23f4223a6028",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:11 (p. 48)": {
+    "8HevXIIgr 48:15:11": {
       "en": "Do not strengthen...",
       "notes": "ΜΗ (not) and ΑΓΑΘΥΝΕΙ (strengthen) are recognizable, suggesting a negative command or statement. The following letters are uninterpretable.",
       "source_page": 48,
@@ -101,7 +101,7 @@
       "source_hash": "b72ac60c69be10691637558938b62bc2be3a28c5f3e7fb7a79da72c866c5f9bd",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:12 (p. 48)": {
+    "8HevXIIgr 48:15:12": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -109,7 +109,7 @@
       "source_hash": "ed744e8ed0d6da9e711f65b6be99aaf4d3a83d36b30163bbf8befddedb9ec1c4",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:13 (p. 48)": {
+    "8HevXIIgr 48:15:13": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -117,7 +117,7 @@
       "source_hash": "50b9ed1ef042fa98cd1f22c681b952adce5f71bf3e78cfceecad1ae9ebdcab6e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:14 (p. 48)": {
+    "8HevXIIgr 48:15:14": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -125,7 +125,7 @@
       "source_hash": "75989cc4ef90b9ebeb7fab1790046c98368b82483ab61a74ba8ff6baad5a70b4",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:16 (p. 48)": {
+    "8HevXIIgr 48:15:16": {
       "en": "[no recoverable text]",
       "notes": "The text is a continuous sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -133,7 +133,7 @@
       "source_hash": "a5bf48c65e1e1d68e13a9d3c2c5cb360eb4de6e61a2fadba68904c2604b104a9",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:18 (p. 48)": {
+    "8HevXIIgr 48:15:18": {
       "en": "was in all...",
       "notes": "ΗΝ (was) and ΠΑΣΩ (all) are recognizable, giving the sense \"was in all...\" The surrounding text is missing.",
       "source_page": 48,
@@ -141,7 +141,7 @@
       "source_hash": "2b043bc45ff76509b5802c00c5da48f8aa5afe6232245549e9a5828731458630",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:19 (p. 48)": {
+    "8HevXIIgr 48:15:19": {
       "en": "of her...",
       "notes": "ΤΗΣ (of the) and ΒΑΛΟΥ (possibly a proper name or unknown root) are recognizable, yielding a fragmentary phrase \"of her...\" The rest is uninterpretable.",
       "source_page": 48,
@@ -149,7 +149,7 @@
       "source_hash": "bfcdc8be0c40ca33d312b7c9847e391550ef7e41368df229ba6e044d9710836e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:24 (p. 48)": {
+    "8HevXIIgr 48:15:24": {
       "en": "[no recoverable text]",
       "notes": "The text is a short sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -157,7 +157,7 @@
       "source_hash": "affa43a646d6f4b8f7ea7bc21e6ab7c3db9dfc07db2ea95679beecc978868a8b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:28 (p. 48)": {
+    "8HevXIIgr 48:15:28": {
       "en": "[no recoverable text]",
       "notes": "The text is a short sequence of letters without clear word boundaries or recognizable roots.",
       "source_page": 48,
@@ -165,7 +165,7 @@
       "source_hash": "ddfd4c38a997b7ce1968f3c841c683deb87b654fa853c1c8013e3ea6ca26c413",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:32 (p. 48)": {
+    "8HevXIIgr 48:15:32": {
       "en": "[no recoverable text]",
       "notes": "The fragment contains no recognizable Greek words or secure word divisions.",
       "source_page": 48,
@@ -173,7 +173,7 @@
       "source_hash": "f2b71f8f631ec2f5ab4e1fca1b90cb26f588c1c7b81c4d3da960d43d7ac6962c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 15:33 (p. 48)": {
+    "8HevXIIgr 48:15:33": {
       "en": "[no recoverable text]",
       "notes": "No identifiable Greek lexical items can be isolated with certainty.",
       "source_page": 48,
@@ -181,7 +181,7 @@
       "source_hash": "2a0fd305cfc81bcd45d6fec847ef0e4c054fee9e4417eccf75e0c578e2942305",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:10 (p. 50)": {
+    "8HevXIIgr 50:16:10": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΤΟΥΚΑΙΟΣΥΤ does not correspond to any known Greek lexical forms.",
       "source_page": 50,
@@ -189,7 +189,7 @@
       "source_hash": "9ef1483a4a87587a8fb5b1a6af5fec94d88d5d71348558e809df92c7a1f397c7",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:11 (p. 50)": {
+    "8HevXIIgr 50:16:11": {
       "en": "and impulse",
       "notes": "Recovered \"and\" (καὶ) and \"impulse\" (ὄρμη). The preceding \"ΡΑΖ\" is unclear and cannot be securely identified.",
       "source_page": 50,
@@ -197,7 +197,7 @@
       "source_hash": "5f6f1ada9e85e1c176ccd3b8c77d85d9783b6f22e478a1f1a9e31a70f43969bd",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:12 (p. 50)": {
+    "8HevXIIgr 50:16:12": {
       "en": "his",
       "notes": "Recovered \"his\" (αὐτοῦ). Remaining letters are fragmentary and cannot be securely identified.",
       "source_page": 50,
@@ -205,7 +205,7 @@
       "source_hash": "80bbc1fe10a1746892b1f0344307f48974752fb5565d10807cc213519b69b677",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:13 (p. 50)": {
+    "8HevXIIgr 50:16:13": {
       "en": "they",
       "notes": "Recovered \"they\" (τΑΙ). The rest of the line is too fragmentary for secure identification.",
       "source_page": 50,
@@ -213,7 +213,7 @@
       "source_hash": "650cee5c2fb36babb88d3ab6b174e1955c549fa99e9d15b9da189302dbd3ece4",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:14 (p. 50)": {
+    "8HevXIIgr 50:16:14": {
       "en": "[no recoverable text]",
       "notes": "The line contains multiple fragmentary elements; no independently defensible Greek word can be securely recovered.",
       "source_page": 50,
@@ -221,7 +221,7 @@
       "source_hash": "d5f86a42beab1f60ca74aa1512c9e64ec1d1e51eae8cbaefb29e3314a64cc0a8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:15 (p. 50)": {
+    "8HevXIIgr 50:16:15": {
       "en": "of their sons and of their...",
       "notes": "Partial recovery of \"sons\" (υἱῶν) and \"their\" (αὐτῶν). The rest of the line is fragmentary.",
       "source_page": 50,
@@ -229,7 +229,7 @@
       "source_hash": "e4525fa71552cea13f8584a38eab6e7b38a882b54838f89744f72f6f1948669d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:16 (p. 50)": {
+    "8HevXIIgr 50:16:16": {
       "en": "he will play and tyrants...",
       "notes": "Partial recovery of \"play\" (παιξεῖ) and \"tyrants\" (τυράννοι). The rest of the line is unclear.",
       "source_page": 50,
@@ -237,7 +237,7 @@
       "source_hash": "463fc05bb99f5fa45dc2e74179be8ea85b2252fbdf0604af2817099100fb6bac",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:8 (p. 50)": {
+    "8HevXIIgr 50:16:8": {
       "en": "with him",
       "notes": "ΜΑΑΥΤΟΥ is a clear prepositional‑pronominal phrase meaning \"with him\".",
       "source_page": 50,
@@ -245,7 +245,7 @@
       "source_hash": "13602d6e5c9c5e8d8c237c0d7fd9862de9ea445ff5d26f8ceb9ff7aafa0ad544",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 16:9 (p. 50)": {
+    "8HevXIIgr 50:16:9": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΚΑΙΚΟΥΦ does not form any recognizable Greek words.",
       "source_page": 50,
@@ -253,7 +253,7 @@
       "source_hash": "1bbb1bf818dc311e039c141b4c87037c22b13f0f7849428acccfa2bf6b12f713",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:10 (p. 52)": {
+    "8HevXIIgr 52:17:10": {
       "en": "[no recoverable text]",
       "notes": "While the sequence resembles possible Greek forms, no definitive word can be isolated without editorial reconstruction.",
       "source_page": 52,
@@ -261,7 +261,7 @@
       "source_hash": "f7851e8ceabcfb29b6be7ce95e7815f42677d6182457d902b7d746c9e4be0c1e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:11 (p. 52)": {
+    "8HevXIIgr 52:17:11": {
       "en": "ἀνέσπασεν καὶ ἐσύρεν",
       "notes": "ἀνέσπασεν (he drew out) and ἐσύρεν (he dragged) are securely attested; the surrounding text is fragmentary.",
       "source_page": 52,
@@ -269,7 +269,7 @@
       "source_hash": "29614759c9af2e35edc6543a71459a3105be44f700f3d5d6d75d5dd26f585907",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:12 (p. 52)": {
+    "8HevXIIgr 52:17:12": {
       "en": "[?] αὐτοῦ καὶ [?]",
       "notes": "αὐτοῦ (his) and καὶ (and) are identifiable; the preceding and following segments are indecipherable.",
       "source_page": 52,
@@ -277,7 +277,7 @@
       "source_hash": "abc4948aa62c30e854eaa831b31a171aa19d447eff5494e38f86fcb1039d484d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:13 (p. 52)": {
+    "8HevXIIgr 52:17:13": {
       "en": "[no recoverable text]",
       "notes": "No clear Greek word can be isolated; the string does not match known lexical items.",
       "source_page": 52,
@@ -285,7 +285,7 @@
       "source_hash": "fd880fd1278fc5aa34408d2dedc4337a8a65874a9fbc2dab07862d662fc350d8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:14 (p. 52)": {
+    "8HevXIIgr 52:17:14": {
       "en": "[no recoverable text]",
       "notes": "The fragment lacks recognizable Greek words or secure word divisions.",
       "source_page": 52,
@@ -293,7 +293,7 @@
       "source_hash": "c08a51927f4d4b0d7c8938a859063cc3a80fc4a8b4645770e2735ea48daa49b8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:15 (p. 52)": {
+    "8HevXIIgr 52:17:15": {
       "en": "[no recoverable text]",
       "notes": "No identifiable Greek lexical content can be recovered.",
       "source_page": 52,
@@ -301,7 +301,7 @@
       "source_hash": "228e031d29196232e4631a4c9d941c01029fd387c944969d66964309c6f8150e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:16 (p. 52)": {
+    "8HevXIIgr 52:17:16": {
       "en": "[no recoverable text]",
       "notes": "The letters do not form a known Greek word; editorial reconstruction would be speculative.",
       "source_page": 52,
@@ -309,7 +309,7 @@
       "source_hash": "c9fe5c92e9e3655712c8bd7adf21130d830fac637661963247d8becac98805f9",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:17 (p. 52)": {
+    "8HevXIIgr 52:17:17": {
       "en": "[no recoverable text]",
       "notes": "No secure Greek word can be isolated from the fragment.",
       "source_page": 52,
@@ -317,7 +317,7 @@
       "source_hash": "a2c33ee96dfc26f520b52dca1d2f3f7119cae5d21f5639b6be1a9bfcfdc0ed87",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:18 (p. 52)": {
+    "8HevXIIgr 52:17:18": {
       "en": "[no recoverable text]",
       "notes": "The sequence does not correspond to a recognizable Greek lexical item.",
       "source_page": 52,
@@ -325,7 +325,7 @@
       "source_hash": "6854b9da93cb94777b6028462b37e2979a7a4ce80f0f76e0767fedb35fa0d893",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:20 (p. 52)": {
+    "8HevXIIgr 52:17:20": {
       "en": "[no recoverable text]",
       "notes": "No identifiable Greek word can be recovered; the fragment is too short for reliable analysis.",
       "source_page": 52,
@@ -333,7 +333,7 @@
       "source_hash": "02202897674ff6c45ff45333f1352e22f3a3a83d969e74f4710be257d9b70720",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:26 (p. 52)": {
+    "8HevXIIgr 52:17:26": {
       "en": "[no recoverable text]",
       "notes": "The letters do not match a known Greek word; word boundaries are unclear.",
       "source_page": 52,
@@ -341,7 +341,7 @@
       "source_hash": "16af5012b282da893a8e261de2b4888c49b816e01c69954ce52b9e1ee4c0d92a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:28 (p. 52)": {
+    "8HevXIIgr 52:17:28": {
       "en": "[no recoverable text]",
       "notes": "No recognizable Greek lexical content can be isolated.",
       "source_page": 52,
@@ -349,7 +349,7 @@
       "source_hash": "88ffd67ceb542aa8c60f0bc3110d9c75bf913c60f1216212f7cbc7843f2b56a5",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:29 (p. 52)": {
+    "8HevXIIgr 52:17:29": {
       "en": "[no recoverable text]",
       "notes": "ΙΔΣΚΟΤΙΑΟΥΚΕΥΟΕΙΑΡΧΗΑΥΤΟΥ contains no recognizable Greek words; the text is too damaged to yield any translation.",
       "source_page": 52,
@@ -357,7 +357,7 @@
       "source_hash": "6ae02b9da627ff09a128ab337409af535e30d08481f11c9f92832312be9f5a95",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:30 (p. 52)": {
+    "8HevXIIgr 52:17:30": {
       "en": "[no recoverable text]",
       "notes": "ΚΑΙΟΣΕΝΠΙΣΤΕΙΑΥΤΟΥΖΗΣΕΤ is a continuous string without identifiable word divisions; no lexical content can be recovered.",
       "source_page": 52,
@@ -365,7 +365,7 @@
       "source_hash": "a58b290493d591ef4f02a9a6fbd554a20844446280a7e0469cfa0be751927111",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:32 (p. 52)": {
+    "8HevXIIgr 52:17:32": {
       "en": "... soul of Hades ...",
       "notes": "Recoverable words: ΨΥΧΗ (\"soul\"), ΑΔΗΣ (\"Hades\"). The surrounding letters are unidentified fragments.",
       "source_page": 52,
@@ -373,7 +373,7 @@
       "source_hash": "cb346844758b6052b89c73e4d78832dd8c043d1ed84a6b337c00f6f454e897a4",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:34 (p. 52)": {
+    "8HevXIIgr 52:17:34": {
       "en": "[no recoverable text]",
       "notes": "ΤΟΝΠΑΝΤΑΤΑΕΘΝΗΚΑΙ is a fragmented string with no recognizable complete words.",
       "source_page": 52,
@@ -381,7 +381,7 @@
       "source_hash": "176df19c41f74b32f53c2370c7c14178aecfbf54daf4bd25c683bce021051592",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:39 (p. 52)": {
+    "8HevXIIgr 52:17:39": {
       "en": "... thickness of cave, not from resurrection ...",
       "notes": "Recoverable words: ΠΑΧΟΣ (\"thickness\"), ΠΗΛΟΥ (likely from πηλός, \"clay\" or cave-related term), ΟΥΧΙ (\"not\"), ΕΞΑΙΣΑΝΑΣΤΗΣΟΝΤΑΙ (fragmentary, uncertain). The translation reflects the most plausible lexical items but remains partial.",
       "source_page": 52,
@@ -389,7 +389,7 @@
       "source_hash": "2002d407ebdc0c92d4d4ee6b0953d6d4ae50c7b1668475bb2762fa8b97700338",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 17:9 (p. 52)": {
+    "8HevXIIgr 52:17:9": {
       "en": "[no recoverable text]",
       "notes": "The letters do not correspond to a known Greek word or clear word boundary.",
       "source_page": 52,
@@ -397,7 +397,7 @@
       "source_hash": "0d7ff0e8e9658d336e15179bbdbaf3e72b54527ff623eb395c5bc91564ca1b6b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:1 (p. 54)": {
+    "8HevXIIgr 54:19:1": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 54,
@@ -405,7 +405,7 @@
       "source_hash": "5df9239d5ab9f4e78593cabfb8a2a1d7f120ab97a9124cc210c5a3ca0a3eb6f1",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:11 (p. 54)": {
+    "8HevXIIgr 54:19:11": {
       "en": "as you and you...",
       "notes": "Partial recovery of \"as\" (καθώς) and \"you\" (σύ). The rest of the line is unclear.",
       "source_page": 54,
@@ -413,7 +413,7 @@
       "source_hash": "e5a119a771b056d0af7ac523429a03d424092c82cf2f0ae172ba4033b21947a1",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:12 (p. 54)": {
+    "8HevXIIgr 54:19:12": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 54,
@@ -421,7 +421,7 @@
       "source_hash": "ba1fb8f0f84ab1186884782947d1464034ae5c15aa529aabaa5e15bb5858b316",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:13 (p. 54)": {
+    "8HevXIIgr 54:19:13": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 54,
@@ -429,7 +429,7 @@
       "source_hash": "ba2ea3eeddf091a3ad9f069bdc89bbcfc0a37f5658ebd25fb30f9db590261309",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:14 (p. 54)": {
+    "8HevXIIgr 54:19:14": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 54,
@@ -437,7 +437,7 @@
       "source_hash": "2e75b7862913ac7d419c905c969b25fcfb5d0994f651f4f2b56937994073a3ae",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:2 (p. 54)": {
+    "8HevXIIgr 54:19:2": {
       "en": "of his face...",
       "notes": "Partial recovery of \"face\" (προσώπου). The rest of the line is fragmentary.",
       "source_page": 54,
@@ -445,7 +445,7 @@
       "source_hash": "c78fd6f5741bb8b25a845e03d93b64d7f1ce49087e57c85c6148581e5aad8815",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:24 (p. 56)": {
+    "8HevXIIgr 56:19:24": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 56,
@@ -453,7 +453,7 @@
       "source_hash": "6679e1e6f845c7cb0d36684ae863a7e6500b02949c7f98e0adbb484d300d7334",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:25 (p. 56)": {
+    "8HevXIIgr 56:19:25": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 56,
@@ -461,7 +461,7 @@
       "source_hash": "4889f02c356811996d2568c3b052291625f7a8a704eac163d56877a57aaacad8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:26 (p. 56)": {
+    "8HevXIIgr 56:19:26": {
       "en": "[no recoverable text]",
       "notes": "Insufficient context and fragmentary state prevent defensible translation.",
       "source_page": 56,
@@ -469,7 +469,7 @@
       "source_hash": "fc456014a57e2b26494fe5d36975347c2db2fb80475967701d1aa883e5e27b88",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:27 (p. 56)": {
+    "8HevXIIgr 56:19:27": {
       "en": "Eidos",
       "notes": "The string contains the word ΕΙΔΟΣ (meaning \"kind\" or \"species\"). The surrounding letters do not form identifiable Greek words.",
       "source_page": 56,
@@ -477,7 +477,7 @@
       "source_hash": "8f2732f9521b739aa55aaa86d600411283f249fa1b3e5cdbb63ac54090063d6c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:28 (p. 56)": {
+    "8HevXIIgr 56:19:28": {
       "en": "in some",
       "notes": "The letters ΕΝΤΙΝΑ can be read as the phrase ἐν τινα meaning \"in some.\" The remaining letters ΜΑΥΚΕΝ do not yield recognizable Greek words.",
       "source_page": 56,
@@ -485,7 +485,7 @@
       "source_hash": "7807bbc18d4e1d7ce5ceb5768b7bfbb9914d802c272a5ce411506b76fdaba092",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:29 (p. 56)": {
+    "8HevXIIgr 56:19:29": {
       "en": "Abyss",
       "notes": "ΑΒΥΣΣΟΣ is a complete Greek word meaning \"abyss.\"",
       "source_page": 56,
@@ -493,7 +493,7 @@
       "source_hash": "7059bc4a71fbf27b6a932c41b7cfc344e61e45077b1a0f348027b3397264640c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 19:30 (p. 56)": {
+    "8HevXIIgr 56:19:30": {
       "en": "[no recoverable text]",
       "notes": "No segment of ΣΙΣΥΤΟΥ corresponds to an independently defensible Greek word or phrase.",
       "source_page": 56,
@@ -501,7 +501,7 @@
       "source_hash": "d4b60baab8635e7ebd6480f2140549ab9401ff7504891acf413deecf0ef75dda",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 20:25 (p. 58)": {
+    "8HevXIIgr 58:20:25": {
       "en": "synagogue",
       "notes": "The word Συαγωγη (synagogue) is fully preserved and translatable.",
       "source_page": 58,
@@ -509,7 +509,7 @@
       "source_hash": "fb5b78069d4f16b5225937921ccf213a55d0388b6553f054f8cbe1cd9184dfaa",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 20:33 (p. 58)": {
+    "8HevXIIgr 58:20:33": {
       "en": "my hand upon him",
       "notes": "Recoverable phrase: Χειρα αμου επι ου (my hand upon him). All words are fully present.",
       "source_page": 58,
@@ -517,7 +517,7 @@
       "source_hash": "80938a91d21f620574ded573bc2f02458efe09184d377f8cec4ef35a4ca4d281",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 20:34 (p. 58)": {
+    "8HevXIIgr 58:20:34": {
       "en": "... dwelling in Zei...",
       "notes": "Recoverable words: Καιοιρουια (dwelling), ζει (Zei). The text is fragmentary before and after.",
       "source_page": 58,
@@ -525,7 +525,7 @@
       "source_hash": "80f17df27287f992d093e48ac49299ff245d489a05f1cd0211c3a41648cd5d51",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 20:36 (p. 58)": {
+    "8HevXIIgr 58:20:36": {
       "en": "... beyond ... the name",
       "notes": "Recoverable words: Υπερβαατου (beyond), Τοιγιατου (the name). The surrounding text is missing.",
       "source_page": 58,
@@ -533,7 +533,7 @@
       "source_hash": "4b6852ef5d9baea70dc401e7a024c114ed4acdf06e4404f63e3b74694e12b222",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:26 (p. 60)": {
+    "8HevXIIgr 60:21:26": {
       "en": "your vineyards",
       "notes": "Recoverable phrase: Τουσ ιαμιβωγια (your vineyards). Both words are fully present.",
       "source_page": 60,
@@ -541,7 +541,7 @@
       "source_hash": "5a1fe8dfba51bde6a38ea589b38d701956bab77a8da2474ad8cf51a2006fdc6b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:27 (p. 60)": {
+    "8HevXIIgr 60:21:27": {
       "en": "their wine clothed",
       "notes": "Recoverable phrase: Πξιδου αυτου ειυσετε (their wine clothed). All words are fully preserved.",
       "source_page": 60,
@@ -549,7 +549,7 @@
       "source_hash": "495359ba8b584d1bd09181177612241289e8de0cea84e361e2c4e943c83fe904",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:28 (p. 60)": {
+    "8HevXIIgr 60:21:28": {
       "en": "[no recoverable text]",
       "notes": "The text is too fragmented to identify any defensible Greek words.",
       "source_page": 60,
@@ -557,7 +557,7 @@
       "source_hash": "cc3f0c3d5c768e3084bd345bd0a06c21e01de66b44f8f1f73236258e55ffdb1d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:30 (p. 60)": {
+    "8HevXIIgr 60:21:30": {
       "en": "day of wrath",
       "notes": "Recoverable phrase: Τξιγια τξιγια αξιγια (day of wrath). Both words are fully present.",
       "source_page": 60,
@@ -565,7 +565,7 @@
       "source_hash": "58684a1d8b9c9227be2debaeeb34f6d8f0105537c3e17458e5f4c894a5f75049",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:31 (p. 60)": {
+    "8HevXIIgr 60:21:31": {
       "en": "... in the village ... the day of the city",
       "notes": "Recoverable words: ειυτε (in), Τξιγια (the day), Τξιγια (the city). The text is fragmentary and uncertain.",
       "source_page": 60,
@@ -573,7 +573,7 @@
       "source_hash": "4dd33357e5149cb31a7145606c6a37a78386262ededaa831589a279bf042c439",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 21:32 (p. 60)": {
+    "8HevXIIgr 60:21:32": {
       "en": "[no recoverable text]",
       "notes": "The text is too fragmented to identify any defensible Greek words.",
       "source_page": 60,
@@ -581,7 +581,7 @@
       "source_hash": "020363b576638e4994e1e746d1ded58edb999bbf6383e6b0084552698f960799",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 22:30 (p. 62)": {
+    "8HevXIIgr 62:22:30": {
       "en": "[no recoverable text]",
       "notes": "ΠΟΛΑΑΟΥ does not contain recognizable Greek words or fragments.",
       "source_page": 62,
@@ -589,7 +589,7 @@
       "source_hash": "f2775894a23397828859ef822be5decfa7464a5fc246941abcbe7a84b4ce500f",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 22:31 (p. 62)": {
+    "8HevXIIgr 62:22:31": {
       "en": "This they",
       "notes": "ΑΥΤΗΑΥΤΟΙ can be parsed as ΑΥΤΗ (\"this\") and ΑΥΤΟΙ (\"they\").",
       "source_page": 62,
@@ -597,7 +597,7 @@
       "source_hash": "721e84e43a155493bdd4190e594a9d78e19ab152715a76398a36ce590625be25",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 22:32 (p. 62)": {
+    "8HevXIIgr 62:22:32": {
       "en": "of them... to them",
       "notes": "ΑΥΤΩΝ means \"of them.\" ΟΤΙΩΝ is uncertain, but ΕΙΑΙ can be read as a form of the dative plural pronoun \"to them.\"",
       "source_page": 62,
@@ -605,7 +605,7 @@
       "source_hash": "fa014e9c852889c381fd5b7315b23a1a2fbdb507bd94413d4f1ee6ace74a9b55",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 23:36 (p. 64)": {
+    "8HevXIIgr 64:23:36": {
       "en": "[no recoverable text]",
       "notes": "ΧΙΝΑΝΑ does not yield recognizable Greek words.",
       "source_page": 64,
@@ -613,7 +613,7 @@
       "source_hash": "b80ac03bdbd2983817f0120368becd1a622de0ead42843691c440bb9e082959d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 23:37 (p. 64)": {
+    "8HevXIIgr 64:23:37": {
       "en": "[no recoverable text]",
       "notes": "ΚΟΥΝΤΑΕΠΙ contains no identifiable Greek words.",
       "source_page": 64,
@@ -621,7 +621,7 @@
       "source_hash": "549fb0cfd84220ed6dcce5f1aba3be84447d5479659134b4576d5844f2d4c2a1",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 23:38 (p. 64)": {
+    "8HevXIIgr 64:23:38": {
       "en": "[no recoverable text]",
       "notes": "ΞΑΙΠΑΙΔΕΙΑΝ does not contain recognizable Greek words.",
       "source_page": 64,
@@ -629,7 +629,7 @@
       "source_hash": "fadc8176fc69d3de5080a56a1c34422c76ba1bc4a2bc592550e644914b2545d3",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:1 (p. 66)": {
+    "8HevXIIgr 66:28:1": {
       "en": "[no recoverable text]",
       "notes": "ΟΝΕΛΑΩ does not correspond to a defensible Greek word.",
       "source_page": 66,
@@ -637,7 +637,7 @@
       "source_hash": "556d781d5abc594fa62484d8ee86928a6cdd4e1c13075006876c3bae592ce39a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:4 (p. 66)": {
+    "8HevXIIgr 66:28:4": {
       "en": "them",
       "notes": "ΤΟΥΣ is a clear Greek word meaning \"them.\"",
       "source_page": 66,
@@ -645,7 +645,7 @@
       "source_hash": "2e00f0682c0e427e7f13b70bee354844f5ba97c1ad5f8d3e36bdafe8cc8f8257",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:5 (p. 66)": {
+    "8HevXIIgr 66:28:5": {
       "en": "[no recoverable text]",
       "notes": "ΥΝΑΜΕΩΝ does not contain recognizable Greek words.",
       "source_page": 66,
@@ -653,7 +653,7 @@
       "source_hash": "28dd3ae4ec57e5767a07f4b1e677f80d7f518c10365c465c75d7d2c71a4dae93",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:6 (p. 66)": {
+    "8HevXIIgr 66:28:6": {
       "en": "of the forces",
       "notes": "ΤΩΝ is \"of the.\" ΑΥΝΑΜΩΝ can be read as a variant of ἀνδρῶν (\"of men\") or as \"forces\" (δυνάμεις). The rendering \"forces\" is a defensible interpretation.",
       "source_page": 66,
@@ -661,7 +661,7 @@
       "source_hash": "d3d549865622e6ed70bc74ef13dee8ecc4a1df02e205624a71de1b19cdd89ae8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:7 (p. 66)": {
+    "8HevXIIgr 66:28:7": {
       "en": "[no recoverable text]",
       "notes": "ΗΖΟΜΑΤΜΡΟΣΥΜΑΖΕΤΝΕΝΥ contains no identifiable Greek words or fragments.",
       "source_page": 66,
@@ -669,7 +669,7 @@
       "source_hash": "225ae164b03d75dc18f30a232dff2c7b062587b838922b8e7b8d0d96cbe25438",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:8 (p. 66)": {
+    "8HevXIIgr 66:28:8": {
       "en": "[no recoverable text]",
       "notes": "ΝΑΜΕΩΝΜΗΤΕΙΝΕ: letters do not form a recognizable Greek word.",
       "source_page": 66,
@@ -677,7 +677,7 @@
       "source_hash": "772d25ca6d6e76421c5f0f01521d56bda2c87afd4a9d8c9e4c376f6363437f64",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 28:9 (p. 66)": {
+    "8HevXIIgr 66:28:9": {
       "en": "they called",
       "notes": "ΕΧΥΜΩΝΟΥΣΤΕΚΑΛΟΥΝΠΡΟΣΑ: contains ΚΑΛΟΥΝ = \"they call\" (3rd pl. present active indicative); surrounding letters uncertain.",
       "source_page": 66,
@@ -685,7 +685,7 @@
       "source_hash": "df77dcb0ed6de60036c9b6f3026b1ff78522af351a6072202f543e89a97c5988",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:37 (p. 68)": {
+    "8HevXIIgr 68:29:37": {
       "en": "to the",
       "notes": "ΤΩ: dative singular article meaning \"to the\".",
       "source_page": 68,
@@ -693,7 +693,7 @@
       "source_hash": "393db347c20f1dbfb47f84499a411fd5152c16077bd5a6fbaf29c3f94636726d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:38 (p. 68)": {
+    "8HevXIIgr 68:29:38": {
       "en": "[no recoverable text]",
       "notes": "ΑΤΑ: letters do not correspond to a known Greek word.",
       "source_page": 68,
@@ -701,7 +701,7 @@
       "source_hash": "1f62d88f3ddb5574174696aed5b10dead86cdf4322ffd4b87365dfd5d5464de1",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:39 (p. 68)": {
+    "8HevXIIgr 68:29:39": {
       "en": "toward",
       "notes": "ΠΡΟΣ: preposition meaning \"toward\" (or \"to\").",
       "source_page": 68,
@@ -709,7 +709,7 @@
       "source_hash": "fdfe1b024f437bf91d765eff2b107456f1293e2f5ac046764dd99a3bb782eb58",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:40 (p. 68)": {
+    "8HevXIIgr 68:29:40": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of the Greek letters ΤΕΑ, which do not form a recognizable word or phrase; insufficient evidence for translation.",
       "source_page": 68,
@@ -717,7 +717,7 @@
       "source_hash": "69fe87688dc97ad8ef26226f8ee596f5a79adc96662435d2040c1fccce3fa829",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:41 (p. 68)": {
+    "8HevXIIgr 68:29:41": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of the Greek letters ΘΑ, which do not form a recognizable word; insufficient for translation.",
       "source_page": 68,
@@ -725,7 +725,7 @@
       "source_hash": "4011601ce9fa7eb5229ae071ea6d06d2830af7b2719f590abf3fdcfbc121209f",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 29:42 (p. 68)": {
+    "8HevXIIgr 68:29:42": {
       "en": "you",
       "notes": "The fragment is the Greek word ΣΕ (σε), meaning \"you\" (accusative singular).",
       "source_page": 68,
@@ -733,7 +733,7 @@
       "source_hash": "d8e98f74d832a6439695028309e072d783e766a08b4c07a4bc5d7552d89e4dbf",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:10 (p. 30)": {
+    "8HevXIIgr 30:2:10": {
       "en": "Risse and ...",
       "notes": "ΡΙΣΣΕ is a proper name or term. ΚΑΙ Ω is a conjunction followed by an incomplete or abbreviated token Ω.",
       "source_page": 30,
@@ -741,7 +741,7 @@
       "source_hash": "ebbc786e5391f8bfd264fb39730eaf9900a9d77f3a4f385f23e41e94ab262e83",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:11 (p. 30)": {
+    "8HevXIIgr 30:2:11": {
       "en": "... sin and ...",
       "notes": "ΑΤΟΡΗΜΑΥ contains the root ΗΜΑ meaning \"sin.\" ΚΑΙΝ is a conjunction followed by an incomplete token. Only \"sin\" is recoverable.",
       "source_page": 30,
@@ -749,7 +749,7 @@
       "source_hash": "988cd523a4bd57d8eb106ad0e1cbfb701f1f1683d0da59f95d4b9633f8faee0c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:12 (p. 30)": {
+    "8HevXIIgr 30:2:12": {
       "en": "... three ...",
       "notes": "ΜΟΡΕΙΤΑΣΤΡΙΩ includes the root ΤΡΙΩ meaning \"three.\" The rest is uncertain.",
       "source_page": 30,
@@ -757,7 +757,7 @@
       "source_hash": "36abc26e71ba2474508091614a7a4dabbcb21b44aa0046c6a6a211d163a79ec6",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:13 (p. 30)": {
+    "8HevXIIgr 30:2:13": {
       "en": "... in Iorea ...",
       "notes": "ΑΤΕΙΣΤΗΝΙΙΟΡΕΑ contains ΕΙΣ (\"in\") and ΙΙΟΡΕΑ, a possible place name (Iorea). The remainder is uncertain.",
       "source_page": 30,
@@ -765,7 +765,7 @@
       "source_hash": "39fc521a06f3c6a0a6f7fed5c2c2d9c1dd7c899db32b7b8ac847c37158b03c9b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:15 (p. 30)": {
+    "8HevXIIgr 30:2:15": {
       "en": "you left ...",
       "notes": "ΑΦΗΣΕΤΕΥΣΑ is a verb meaning \"you left\" (second person plural aorist).",
       "source_page": 30,
@@ -773,7 +773,7 @@
       "source_hash": "8b22a91c5e1304cdbb44e9f262a7d19cfc0485cbf773a3331995a802f627754b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:24 (p. 28)": {
+    "8HevXIIgr 28:2:24": {
       "en": "Maatho...",
       "notes": "The letters ΜΑΑΘΩΩ are partially preserved; the reading is uncertain and the word is incomplete, likely a proper name.",
       "source_page": 28,
@@ -781,7 +781,7 @@
       "source_hash": "36869d0717eece5b1e00d3ad71e32c062ab736323157a753a5615977f7d4799d",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:24 (p. 30)": {
+    "8HevXIIgr 30:2:24": {
       "en": "[no recoverable text]",
       "notes": "ΜΟΤΚΑΤΑΚΤ does not contain any identifiable Greek lexical element; it appears to be a cryptic abbreviation or scribal doodle.",
       "source_page": 30,
@@ -789,7 +789,7 @@
       "source_hash": "8b39fb010fa77e89ea399d551b2d04f1ec8089fd2bfdf6debfbc83b3f8239dfe",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:25 (p. 30)": {
+    "8HevXIIgr 30:2:25": {
       "en": "[no recoverable text]",
       "notes": "ΘΩΣΑΝΜΗΔΕ lacks recognizable Greek words or roots; it cannot be safely translated.",
       "source_page": 30,
@@ -797,7 +797,7 @@
       "source_hash": "e975752ee2d79af53545dfda2c10dd357556359fc382143b12cb5cece9e26577",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:26 (p. 28)": {
+    "8HevXIIgr 28:2:26": {
       "en": "[no recoverable text]",
       "notes": "Only the fragments ΑΣ and Ι remain; insufficient evidence to identify a complete or meaningful Greek word.",
       "source_page": 28,
@@ -805,7 +805,7 @@
       "source_hash": "f38cfa1bf53314afcdd25e4b0e35f32ecd5db646bd92abe14cbba59f9503f65a",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:26 (p. 30)": {
+    "8HevXIIgr 30:2:26": {
       "en": "... and ...",
       "notes": "ΤΩΣΑΝ ΚΑΙΤΙΕ includes the conjunction ΚΑI (\"and\"). The surrounding tokens are fragmentary.",
       "source_page": 30,
@@ -813,7 +813,7 @@
       "source_hash": "948bcb46402cae16fc13d4b3cdd05cd22fd5ddf94f7ccf581aafdf0d8e818e87",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:27 (p. 28)": {
+    "8HevXIIgr 28:2:27": {
       "en": "fear as...",
       "notes": "ΦΟΒΗ likely means \"fear\" (noun/verb) and ΣΑΝ means \"as\"; the rest of the phrase is missing.",
       "source_page": 28,
@@ -821,7 +821,7 @@
       "source_hash": "fcb7f3f66ea84cf4e33e5f7a0a4205673a095c50e25a689f7a669cb44193db29",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:28 (p. 28)": {
+    "8HevXIIgr 28:2:28": {
       "en": "...and they sacrificed...",
       "notes": "The beginning is missing; \"και\" (and) and \"ἐθυσίασαν\" (they sacrificed) are recoverable; \"ΙΑΝ\" is uncertain and the rest is missing.",
       "source_page": 28,
@@ -829,7 +829,7 @@
       "source_hash": "0eae297c39e433f9d0367c905abee6dc9f30df3d9e409b2319f5669e95d2fe9a",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:28 (p. 30)": {
+    "8HevXIIgr 30:2:28": {
       "en": "... and in their hands from the law ...",
       "notes": "ΚΑΙΤΕΜΕΣΤΕΝΑ provides the conjunction ΚΑI (\"and\"). ΕΚΤΗΣΟΛΟΥΗΣΠΟ contains ΣΟΛΟΥΗΣ (possibly \"law\" from νόμος) and ΧΕΡΣΙΝ (\"hands\"). The rest is uncertain.",
       "source_page": 30,
@@ -837,7 +837,7 @@
       "source_hash": "4cf351332a08030c1123a8639383bfebdfb992ef8abe39690841a8020d183c1a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:29 (p. 30)": {
+    "8HevXIIgr 30:2:29": {
       "en": "... from their hands ...",
       "notes": "ΑΠΟΤΔΙΚΙΑΣΤΗΣΕΝΧΕΡΣΙΝΑΥΤΩΝ includes ΑΠΟ (\"from\") and ΧΕΡΣΙΝ ΑΥΤΩΝ (\"their hands\"). The preceding ΤΔΙΚΙΑΣΤΗΣΕΝ is uncertain.",
       "source_page": 30,
@@ -845,7 +845,7 @@
       "source_hash": "bf647e1bad7c1e9ffd36c6720b0c49f282156d0638021b61462b8506471e38dc",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:30 (p. 28)": {
+    "8HevXIIgr 28:2:30": {
       "en": "to drink...",
       "notes": "The word contains the recognizable Greek infinitive \"πιεῖν\" meaning \"to drink\"; the surrounding letters are unclear, so only this part can be translated.",
       "source_page": 28,
@@ -853,7 +853,7 @@
       "source_hash": "43fb9d83bd18676544b2170691fdf0555fa92821b38e0ab9e909cdf59e9aba98",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:31 (p. 28)": {
+    "8HevXIIgr 28:2:31": {
       "en": "...of the day and...",
       "notes": "\"ἡμέρας\" (genitive of \"day\") and \"καὶ\" (and) are identifiable; the preceding and following letters are uncertain.",
       "source_page": 28,
@@ -861,7 +861,7 @@
       "source_hash": "5b3de1ce21038b778ce07a260a3d87bfeb5a55e87cee0e4f0736c93d9ec3b10a",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:32 (p. 30)": {
+    "8HevXIIgr 30:2:32": {
       "en": "AND [...] [...]",
       "notes": "ΚΑΙ is certain; the surrounding letters are fragmentary and cannot be securely read or translated.",
       "source_page": 30,
@@ -869,7 +869,7 @@
       "source_hash": "3b7d41889461100315884817044e4d311350aa3b3c91518200dc827249694e3b",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:35 (p. 28)": {
+    "8HevXIIgr 28:2:35": {
       "en": "[...], Sabbath",
       "notes": "\"ΣΒΑΘ\" is an abbreviation for the Greek \"σάββατον\" (Sabbath); the preceding word ΠΕΡΡΕΙΨΑΣΜ is not identifiable.",
       "source_page": 28,
@@ -877,7 +877,7 @@
       "source_hash": "276af1c9e4ba40b8978769661354bac250c83dc25a6aea8be08d0d689bd455a7",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:36 (p. 28)": {
+    "8HevXIIgr 28:2:36": {
       "en": "Osperei kyklos N...",
       "notes": "The phrase begins with \"ΟΣΠΕΡΙΕΚΥΚΛΩΣ\" (likely \"of the circuit\" or similar) and ends with a single letter N; the rest is missing.",
       "source_page": 28,
@@ -885,7 +885,7 @@
       "source_hash": "dbd0d71d50469cdab6d7a99f37d8a6274b0189427a2e7e344d208fff4feb8e16",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:37 (p. 28)": {
+    "8HevXIIgr 28:2:37": {
       "en": "Kai ta kymata so pemedi...",
       "notes": "\"ΚΑΙ\" (and) and \"ΤΑΚΥΜΑΤΑ\" (the wounds) are identifiable; the remainder is fragmentary and uncertain.",
       "source_page": 28,
@@ -893,7 +893,7 @@
       "source_hash": "62d6000239175e327f1e768f42a6aadd56ad3a3af7a9bbf20108932d81fe1153",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 2:38 (p. 28)": {
+    "8HevXIIgr 28:2:38": {
       "en": "Osepaapos exenantias ophthal..., sou",
       "notes": "Fragments of several words: \"ΩΣΕΠΑΑΠΩΣ\" (possibly \"as a father\"), \"ΕΞΕΝΑΝΤΙΑΣΟΦΘΑΛΜΩΝΣΟΥ\" (related to \"eye\" and \"your\"); the text is heavily broken.",
       "source_page": 28,
@@ -901,7 +901,7 @@
       "source_hash": "1db727509e6972e8d6188fb32d3d6d655864e8af3a6617ef302a0529bdb01266",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:39 (p. 28)": {
+    "8HevXIIgr 28:2:39": {
       "en": "Thiso epiblepsa pro naona ion, sou",
       "notes": "Partial words: \"ΘΗΣΩ\" (possibly \"the\"), \"ΕΠΙΒΛΕΨΑ\" (looked upon), \"ΠΡΟ\" (before), \"ΝΑΟΝΑ\" (temple?), \"ΙΟΝΣΟΥ\" (your?); the sentence is incomplete.",
       "source_page": 28,
@@ -909,7 +909,7 @@
       "source_hash": "78f7b985fb8a49e2bfdc4c5350b9375b317b42af80c7f88f3be4c2621107e1dc",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:40 (p. 28)": {
+    "8HevXIIgr 28:2:40": {
       "en": "Meusata e..., psyches abyssos kykl...",
       "notes": "Fragments: \"ΜΕΥΣΑΤΑ\" (unknown), \"ΕΩΣΨΥΧΗΣ\" (to/for the soul), \"ΑΒΥΣΣΟΣΕΚΥΚΛΩ\" (abyss/circle); the text is broken.",
       "source_page": 28,
@@ -917,7 +917,7 @@
       "source_hash": "65902f2918899fb7c7da4952e3636266f5422502d8e8f3440fabaf31c2604ad2",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:41 (p. 28)": {
+    "8HevXIIgr 28:2:41": {
       "en": "T..., blos periesch nt..., kephalen mou",
       "notes": "Only isolated words are partially legible: \"ΤΗ\" (the), \"ΒΛΟΣΠΕΡΙΕΣΧ\" (word?), \"ΝΤΗΝΚΕΦΑΛΗΝΜΟΥ\" (my head); the rest is missing.",
       "source_page": 28,
@@ -925,7 +925,7 @@
       "source_hash": "019a00c089dbadabcc2c463e16d4f3a747abd7957f86b205f225e5cc3cc03c7a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:42 (p. 28)": {
+    "8HevXIIgr 28:2:42": {
       "en": "On kateb..., e taut..., katemoueis",
       "notes": "Fragmentary: \"ΩΝ\" (of whom), \"ΚΑΤΕΒΗΝΗ\" (came down?), \"Η\" (or), \"ΤΑΥΤΗΣΚΑΤΕΜΟΥΕΙΣ\" (your...); the text is highly incomplete.",
       "source_page": 28,
@@ -933,7 +933,7 @@
       "source_hash": "20110be0cf1ba1e35c6deead208e73324173a916d4af9cc74c6cb1dcf5eb4fed",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 2:9 (p. 30)": {
+    "8HevXIIgr 30:2:9": {
       "en": "Adik..., ryn",
       "notes": "The word begins with ΑΔΙΚΗΡΥΟΝ; only the start \"ΑΔΙΚΗ\" (possibly \"unjust\") and ending \"ΡΥΟΝ\" are partially legible; insufficient for a full translation.",
       "source_page": 30,
@@ -941,7 +941,7 @@
       "source_hash": "813b2ec715d4273679736f360cd8555520c1c1cf4418f9888cef0109085f29d0",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:13 (p. 70)": {
+    "8HevXIIgr 70:30:13": {
       "en": "David",
       "notes": "ΝΤΑΥΤ is a transliteration of the Hebrew name David.",
       "source_page": 70,
@@ -949,7 +949,7 @@
       "source_hash": "de2b8841ff7c1abe52642e76e16aa4b37a6fb4279aa9b4b17aab24d37e06bc48",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:14 (p. 70)": {
+    "8HevXIIgr 70:30:14": {
       "en": "[no recoverable text]",
       "notes": "ΤΑΑΙΚΜΗ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 70,
@@ -957,7 +957,7 @@
       "source_hash": "45e3379ea69726b440edf705dfea9f3472038f1d1feb33355c60be0c0307d5fd",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:15 (p. 70)": {
+    "8HevXIIgr 70:30:15": {
       "en": "temple",
       "notes": "ΙΕΡΟΥ is the genitive singular of ἱερός (temple).",
       "source_page": 70,
@@ -965,7 +965,7 @@
       "source_hash": "0004bfdb61a39c9dfccbc8451998535d416b8b8f656930c2346a45f86d10aa95",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:29 (p. 70)": {
+    "8HevXIIgr 70:30:29": {
       "en": "[no recoverable text]",
       "notes": "ΑΟΧΕΤΕ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 70,
@@ -973,7 +973,7 @@
       "source_hash": "9a4f832a6249deff632378230c8c3873d064f9466d2a0c6037d9ef3f9268a6cb",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:34 (p. 70)": {
+    "8HevXIIgr 70:30:34": {
       "en": "into",
       "notes": "ΕΙΣ is a preposition meaning \"into\".",
       "source_page": 70,
@@ -981,7 +981,7 @@
       "source_hash": "e4c3ca777d49df07be3f528067f3a2bb50032c5983dedee4daff8481d3981e1a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:40 (p. 70)": {
+    "8HevXIIgr 70:30:40": {
       "en": "[no recoverable text]",
       "notes": "ΑΤΟΙΚΤΑ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 70,
@@ -989,7 +989,7 @@
       "source_hash": "d2e686f9b3dbbfe0fa84f3639d870c57bcd6b0a923a5d55d1095b038a2015548",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:41 (p. 70)": {
+    "8HevXIIgr 70:30:41": {
       "en": "[no recoverable text]",
       "notes": "ΕΑΕΤΕ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 70,
@@ -997,7 +997,7 @@
       "source_hash": "e9f885d1375554af47ee488f31a0a8d5128506a3fbc516875546e756d3989c50",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 30:42 (p. 70)": {
+    "8HevXIIgr 70:30:42": {
       "en": "[no recoverable text]",
       "notes": "ΗΕΑΣΤΕΙΛΕΝ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 70,
@@ -1005,7 +1005,7 @@
       "source_hash": "1443bd4212514015d98ed0c27d14d455eb263a7e2e1b181bfe1bc35c8195145b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:16 (p. 72)": {
+    "8HevXIIgr 72:31:16": {
       "en": "[no recoverable text]",
       "notes": "ΣΑΡΞΑ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1013,7 +1013,7 @@
       "source_hash": "33fca7296a0bc6db661c9409e5bf9cfd8ac34a250e7721f73644f9063a9e89c1",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:21 (p. 72)": {
+    "8HevXIIgr 72:31:21": {
       "en": "[no recoverable text]",
       "notes": "ΑΕΙΠΕΝ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1021,7 +1021,7 @@
       "source_hash": "463eecc4ae9c467b7a41ceb53cbe802a924ac3c3a78dda0b4256395a704e5f29",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:28 (p. 72)": {
+    "8HevXIIgr 72:31:28": {
       "en": "[no recoverable text]",
       "notes": "ΑΕΒΙΠΕΝΠΡ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1029,7 +1029,7 @@
       "source_hash": "886627f49471f3fe9f367ae9cc4f4e8362f5407e77b8d7dca37abf53be95eee7",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:29 (p. 72)": {
+    "8HevXIIgr 72:31:29": {
       "en": "[no recoverable text]",
       "notes": "ΥΑΕΤΩΝΑ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1037,7 +1037,7 @@
       "source_hash": "5e99506a48e487500a65acfade041f53f5bbfa1db1423c3eb34e60210e13d1a8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:31 (p. 72)": {
+    "8HevXIIgr 72:31:31": {
       "en": "[no recoverable text]",
       "notes": "ΑΑΤΙΣΟΥ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1045,7 +1045,7 @@
       "source_hash": "7d756a6644022b2eba885bc669852af209edcda233b9e7d6c87410b2a66e5195",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:34 (p. 72)": {
+    "8HevXIIgr 72:31:34": {
       "en": "[no recoverable text]",
       "notes": "ΚΑΛΕΜΕΘΗΚΤΗΝΚΙΑ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1053,7 +1053,7 @@
       "source_hash": "a3c236bb803c5d50fcb45c00dc39fb3926eb26d5aa822e1c5daabea40192a836",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:39 (p. 72)": {
+    "8HevXIIgr 72:31:39": {
       "en": "[no recoverable text]",
       "notes": "ΤΑΤΣΟΛΙΣΜΟΥΝΟΡΕΥΘΗΣ does not correspond to any known Greek word or recognizable phrase.",
       "source_page": 72,
@@ -1061,7 +1061,7 @@
       "source_hash": "7bd0ced02a40332982844df898b19584a329639cfa10dd883c4485967bb81811",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:40 (p. 72)": {
+    "8HevXIIgr 72:31:40": {
       "en": "[no recoverable text]",
       "notes": "ΚΗΝΜΟΥΦΥΛΑΞΗΣΚΑΙΙΓΕΣΥ does not correspond to any known Greek word or defensible lexical unit.",
       "source_page": 72,
@@ -1069,7 +1069,7 @@
       "source_hash": "3bad8146b72c38a664120d2277c7d0fbebe540fc5a1e7c0acd76df2ad8a168a0",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 31:41 (p. 72)": {
+    "8HevXIIgr 72:31:41": {
       "en": "[no recoverable text]",
       "notes": "ΟΙΚΟΝΜΟΥΚΑΙΤΕΦΞΕΙΣΤ does not match any identifiable Greek word or root.",
       "source_page": 72,
@@ -1077,7 +1077,7 @@
       "source_hash": "ce8239b447bb06e17c9637ea76749443ce183b7c1ef62784e2df743f102bd93e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:27 (p. 32)": {
+    "8HevXIIgr 32:4:27": {
       "en": "[no recoverable text]",
       "notes": "The fragment ΛΟΤΟΛΥ is unidentified and the preceding missing text is unknown, providing no defensible English translation.",
       "source_page": 32,
@@ -1085,7 +1085,7 @@
       "source_hash": "dc5b4e47601c87dfc569c96c0df23d77ec7e9d88788a5ecb19c8a2821782eac6",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 4:28 (p. 32)": {
+    "8HevXIIgr 32:4:28": {
       "en": "[no recoverable text]",
       "notes": "ΜΩΡΑΖΟΕΙ ΕΝΗΜ are not recognizable Greek words and lack context for secure translation.",
       "source_page": 32,
@@ -1093,7 +1093,7 @@
       "source_hash": "444f81774b27a2f71afb7b3210d5b898e4fb869b7f5fcc04407b963a353380bc",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:29 (p. 32)": {
+    "8HevXIIgr 32:4:29": {
       "en": "OF THE KING OF JUDAH",
       "notes": "The letters read ΒΑΣΙΛΕΩΣΙΟΥΔΑ, which corresponds to βασιλέως Ἰούδα, a clear phrase meaning 'of the king of Judah'.",
       "source_page": 32,
@@ -1101,7 +1101,7 @@
       "source_hash": "3d1406b5bba72e9725568eb157af8871e214b834b5752fd70592f82bd687f4a7",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:31 (p. 32)": {
+    "8HevXIIgr 32:4:31": {
       "en": "AND THE",
       "notes": "Καὶ τόν is certain; ῬΩΜΑΛ is uncertain and cannot be securely identified, so only the definite part is translated.",
       "source_page": 32,
@@ -1109,7 +1109,7 @@
       "source_hash": "9749903c7b68b5f090d665b5fb621ca6f86918d612a388049ce9e971fce14613",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:32 (p. 32)": {
+    "8HevXIIgr 32:4:32": {
       "en": "in you into",
       "notes": "Source text \"ΕΝΥΜΕΙΝΕΙΣΜΑΡΤΥ\" can be segmented as \"ἐν ὑμῖν εἰς\" (in you into) followed by the unattested fragment \"ΜΑΡΤΥ\". The three words are independently defensible; the remaining letters are insufficient for translation.",
       "source_page": 32,
@@ -1117,7 +1117,7 @@
       "source_hash": "551a3e9c125c0fe0185e342c9b18d2d319f9a55f1aa4275c1505d6249b14123a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:34 (p. 32)": {
+    "8HevXIIgr 32:4:34": {
       "en": "will go down and",
       "notes": "\"ΚΑΤΑΒΗΣΕΤΑΙΚΑΙ\" clearly contains \"ΚΑΤΑΒΗΣΕΤΑΙ\" (will go down, third‑person singular future passive) and \"ΚΑΙ\" (and). Both are fully recoverable.",
       "source_page": 32,
@@ -1125,7 +1125,7 @@
       "source_hash": "77665b84ad5d4aaa67234ca629f00c47c9e4b7dbc875a35664ff71cc1f5286e3",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:36 (p. 32)": {
+    "8HevXIIgr 32:4:36": {
       "en": "of God...",
       "notes": "\"ΘΕΟΝΤΩΣΑ\" yields \"ΘΕΟΝ\" (God, accusative) followed by the uncertain suffix \"ΤΩΣΑ\". Only \"ΘΕΟΝ\" is a definite lexical unit; the remainder is indecipherable. Hence a partial translation focusing on the recoverable element.",
       "source_page": 32,
@@ -1133,7 +1133,7 @@
       "source_hash": "c4036b54e6f473074bdc4c8cb2802ab39a1854b16c5265fc33a0c2ef76b928e2",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:37 (p. 32)": {
+    "8HevXIIgr 32:4:37": {
       "en": "[no recoverable text]",
       "notes": "The surviving letters in \"ΚΑΤΑΦΟΜΕΝΟΤΑΒΑ\" do not correspond to any identifiable Greek words or word fragments.",
       "source_page": 32,
@@ -1141,7 +1141,7 @@
       "source_hash": "35ef818a48165aac014f8705eabe30f3e3096706a0055c55583048531842a506",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:38 (p. 32)": {
+    "8HevXIIgr 32:4:38": {
       "en": "all these and perfect",
       "notes": "\"ΠΑΝΤΑΤΥΤΑΚΑΙ\" provides \"ΠΑΝΤΑΤΥΤΑ\" (all these) and \"ΚΑΙ\" (and). \"ΑΡΤΙΑΝ\" is a clear form of \"ἄρτιος\" meaning \"perfect\". All three units are recoverable.",
       "source_page": 32,
@@ -1149,7 +1149,7 @@
       "source_hash": "e64f2aff082530cc12dd01e30992a0c444e7fe171f5dbe12f9ed8e99ac286107",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 4:42 (p. 32)": {
+    "8HevXIIgr 32:4:42": {
       "en": "and I will shatter in the ravine",
       "notes": "\"ΚΑΙΚΑΤΑΣΠΑΣΩΒΙΣΤΗΝΦΑΡΑΓΓΑ\" contains \"ΚΑΙ\" (and), \"ΚΑΤΑΣΠΑΣΩ\" (I will shatter, first‑person singular future active of \"κατασπάω\"), and \"ΦΑΡΑΓΓΑ\" (ravine). Each is independently identifiable.",
       "source_page": 32,
@@ -1157,7 +1157,7 @@
       "source_hash": "72a4e8010ee6cb5a59faf69f3a15d041191acdb07c73503e7c4ffccca2c6deaa",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:2 (p. 36)": {
+    "8HevXIIgr 36:6:2": {
       "en": "[no recoverable text]",
       "notes": "Fragmentary and incomplete; no identifiable Greek words or lexical content can be securely extracted.",
       "source_page": 36,
@@ -1165,7 +1165,7 @@
       "source_hash": "fb5807c283b58b0ede354afcb9417406b4a1df9dd822974beba7e278a8b3e2c5",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:3 (p. 36)": {
+    "8HevXIIgr 36:6:3": {
       "en": "in...not...and...in",
       "notes": "εν (in), ου (not), και (and) and a second εν (in) are recoverable as distinct words within ενουκαιενΤροσω; the sequence Τροσω is untranslatable and treated as gaps.",
       "source_page": 36,
@@ -1173,7 +1173,7 @@
       "source_hash": "90d4d440e8d4ecee2c4fbd5cd239dab4a5d59157c954199274afc89e0422c9a8",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:31 (p. 36)": {
+    "8HevXIIgr 36:6:31": {
       "en": "[no recoverable text]",
       "notes": "Fragmentary and incomplete; no identifiable Greek words or lexical content can be securely extracted.",
       "source_page": 36,
@@ -1181,7 +1181,7 @@
       "source_hash": "baf006cfa09e3c1de7f5d60407d53aae0533986ff6847762a376cd062705a966",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:35 (p. 36)": {
+    "8HevXIIgr 36:6:35": {
       "en": "to be heard",
       "notes": "αισκοτασθειν (αισκοτασθειν) is a recoverable verb phrase meaning \"to be heard\"; context is unknown.",
       "source_page": 36,
@@ -1189,7 +1189,7 @@
       "source_hash": "36fcf5cbe61c261217dd52d53dffe6b5d52c0ba824b8e1e3b782115f68e8dd4d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:36 (p. 36)": {
+    "8HevXIIgr 36:6:36": {
       "en": "... sun",
       "notes": "The sequence contains the recognizable Greek word ΗΛΙΟΣ meaning \"sun\". The preceding letters ΥΣΕΤΑΙΟ do not form any identifiable Greek words and are omitted. Recoverability is partial due to the single recoverable word.",
       "source_page": 36,
@@ -1197,7 +1197,7 @@
       "source_hash": "c5ff4768274b3fa4a72d70aa06de7e4efbffce126071ed353326ad34e345ba13",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:4 (p. 36)": {
+    "8HevXIIgr 36:6:4": {
       "en": "they stood",
       "notes": "Στησαν (sτησαν) is a recognizable verb form (aorist or imperfect of ιστωξ or ιστωήισι); the following καδενα is untranslatable and not a known word.",
       "source_page": 36,
@@ -1205,7 +1205,7 @@
       "source_hash": "b80e0c5c6867da6176abacba7a40cb4c7404a51838fc06f8bf92ee3740b64a85",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:5 (p. 36)": {
+    "8HevXIIgr 36:6:5": {
       "en": "[no recoverable text]",
       "notes": "Fragmentary and incomplete; no identifiable Greek words or lexical content can be securely extracted.",
       "source_page": 36,
@@ -1213,7 +1213,7 @@
       "source_hash": "2d5e072f0b82b5060ec664e5a9b487e45bda023e936906ab623790ba9565beda",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 6:6 (p. 36)": {
+    "8HevXIIgr 36:6:6": {
       "en": "upon...war",
       "notes": "Ταποβρξμος (δυναμις) is a recognizable noun meaning \"war\"; the preceding επι is a preposition meaning \"upon\" and is recoverable, but the text contains an additional unidentifiable element before the noun.",
       "source_page": 36,
@@ -1221,7 +1221,7 @@
       "source_hash": "89a77376d35735126df530dd0a6f00d69a9f1389a68e1375dec5341e99861f1c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:30 (p. 38)": {
+    "8HevXIIgr 38:7:30": {
       "en": "...all...",
       "notes": "The fragment \"ΟΛΑΩ\" follows a lacuna. \"ΟΛΑ\" can be read as the neuter plural nominative of the article \"ὁ\" meaning \"the\" or as the adverb \"ὅλα\" (all). The following \"Ω\" is ambiguous. The safest rendering is an ellipsis‑marked approximation of \"all\" without asserting a full word.",
       "source_page": 38,
@@ -1229,7 +1229,7 @@
       "source_hash": "ffb8a97a35e2a45c608e842536e5d0cc82d3a9de003aaf5c2f60ae544ce93753",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 7:31 (p. 38)": {
+    "8HevXIIgr 38:7:31": {
       "en": "mix and you will cut",
       "notes": "\"ΚΡΑΝΚΑΙΣΥΝΚΟΨΟΥ\" resolves into \"ΚΡΑΝ\" (mix, imperative of \"κρίνω\" in a specialized sense), \"ΚΑΙ\" (and), and \"ΣΥΝΚΟΨΟΥ\" (you will cut, second‑person singular future passive). All three are clear lexical units.",
       "source_page": 38,
@@ -1237,7 +1237,7 @@
       "source_hash": "d905b809183b7f6c5b34bd49574eaca0ea294ba52be9af04e0f843249d332c16",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:32 (p. 38)": {
+    "8HevXIIgr 38:7:32": {
       "en": "machines, plows, and...",
       "notes": "\"ΜΑΧΑΝΕΙΣΑΡΟΤΡΑΚΑΙΤΑΣ\" yields \"ΜΑΧΑΝΕΙΣ\" (machines), \"ΑΡΟΤΡΑ\" (plows), and \"ΚΑΙ\" (and). The trailing \"ΤΑΣ\" is too short for a definite word and is omitted.",
       "source_page": 38,
@@ -1245,7 +1245,7 @@
       "source_hash": "bba9602523b8b9c9ac5205def23e5ffa23e6bd4909e0c7a71f1c0ef2c50ef031",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:33 (p. 38)": {
+    "8HevXIIgr 38:7:33": {
       "en": "[no recoverable text]",
       "notes": "No recognizable Greek words or fragments appear in \"ΔΙΒΥΤΩΝΜΑΝΑΚΑΤΟΥΜΗΑΝΟΛ\".",
       "source_page": 38,
@@ -1253,7 +1253,7 @@
       "source_hash": "8c402aa82ccb10e6fea577a2207b1aed347fe5f5ae1aa257eea7ece8d8d20c0b",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:34 (p. 38)": {
+    "8HevXIIgr 38:7:34": {
       "en": "[no recoverable text]",
       "notes": "The string \"ΡΕΟΝΦΕΘΝΟΣΜΚΑΤΛΟΥΜΗΜΑ\" contains no identifiable lexical material.",
       "source_page": 38,
@@ -1261,7 +1261,7 @@
       "source_hash": "ba7efde5655b2daf0db37b4d4c443917976d5e56090c8f9499451ec7b83ef059",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:35 (p. 38)": {
+    "8HevXIIgr 38:7:35": {
       "en": "[no recoverable text]",
       "notes": "No Greek word or fragment can be extracted from \"ΟΛΤΙΝΕΤΙΜΝΟΛΕΜΕΙΟΝΤΑΙΤΑΝΗΡ\".",
       "source_page": 38,
@@ -1269,7 +1269,7 @@
       "source_hash": "cea1518e15735378d3946353cdc43396be6d5fb001367162669d1024fccbf1e5",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:36 (p. 38)": {
+    "8HevXIIgr 38:7:36": {
       "en": "below the vineyard of Lykis",
       "notes": "\"ΥΠΟΚΑΤΩΑΜΠΕΛΟΥΛΥΚΗΣ\" clearly contains \"ΥΠΟΚΑΤΩ\" (below), \"ΑΜΠΕΛΟΥ\" (vineyard, genitive singular), and \"ΛΥΚΗΣ\" (Lykis, genitive singular). All are fully recoverable.",
       "source_page": 38,
@@ -1277,7 +1277,7 @@
       "source_hash": "8fed509995234af099ebeea3cad3a7faad94f869af7077b2ce4eb5111af06f19",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:37 (p. 38)": {
+    "8HevXIIgr 38:7:37": {
       "en": "[no recoverable text]",
       "notes": "The letters in \"ΑΥΟΥΚΕΣΤΙΝΕΤΟΣΤΟΜΑ\" do not form any recognizable Greek word or fragment.",
       "source_page": 38,
@@ -1285,7 +1285,7 @@
       "source_hash": "d55f20b3b52f84f1a6cd5ea1ce4be02bb351022665610ced0856f356356745f7",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:38 (p. 38)": {
+    "8HevXIIgr 38:7:38": {
       "en": "such things as they see",
       "notes": "\"ΤΕΣΟΙΑΑΤΙΟΡΕΟΥΑΥΤΩΝ\" breaks into \"ΤΕΣΟΙΑ\" (such things), \"ΑΤΙΟΡΕΟΥ\" (as they see, from \"ἀπορρέω\" in a fragmentary form), and \"ΑΥΤΩΝ\" (their). Each component is independently identifiable.",
       "source_page": 38,
@@ -1293,7 +1293,7 @@
       "source_hash": "af4587c2b087f7bb92ee5b62b1b5420e298a80335d0b95a48ba04f8d908d9a94",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:39 (p. 38)": {
+    "8HevXIIgr 38:7:39": {
       "en": "we spoke of God",
       "notes": "ΤΩΤΩΡΩΣ (ημεις) \"we\"; ΤΩΤΩΡΩΣ (απξιτος) \"spoke\"; ΤΩΤΩΡΩΣ (θεος) \"God.\" All three words are clear.",
       "source_page": 38,
@@ -1301,7 +1301,7 @@
       "source_hash": "9c5190be9e6e68940f87e09504108bf5bb44b073c4c3143154529c4e4cf31b20",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:40 (p. 38)": {
+    "8HevXIIgr 38:7:40": {
       "en": "we to",
       "notes": "ΤΩΤΩΡΩΣ (ημεις) \"we\"; ΤΩΤΩΡΩΣ (τος) \"to.\" Only two words can be identified with certainty.",
       "source_page": 38,
@@ -1309,7 +1309,7 @@
       "source_hash": "302b390f9201eff5569384f28370cb2b446c4faa3fadcc95664c0141f387de00",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 7:41 (p. 38)": {
+    "8HevXIIgr 38:7:41": {
       "en": "[no recoverable text]",
       "notes": "No text is present.",
       "source_page": 38,
@@ -1317,7 +1317,7 @@
       "source_hash": "b94f345ea5affa7e142e643b8126fe247c9c63bd7242bdd33d9231123deede9b",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 8:32 (p. 40)": {
+    "8HevXIIgr 40:8:32": {
       "en": "and he of the city of oil to him",
       "notes": "ΤΩΤΩΡΩΣ (ημεις) \"and\"; ΤΩΤΩΡΩΣ (συ) \"he\"; ΤΩΤΩΡΩΣ (οικος) \"of the city\"; ΤΩΤΩΡΩΣ (φρΰΰΰ) \"oil\"; ΤΩΤΩΡΩΣ (ολιος) \"to\"; ΤΩΤΩΡΩΣ (τος) \"him.\" Six words are identifiable, though segmentation relies on plausible word boundaries.",
       "source_page": 40,
@@ -1325,7 +1325,7 @@
       "source_hash": "78c8193e7ff88879b6678d4556a42e82e29ffb5a7011fe216c5dac13f64cc6ca",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 8:37 (p. 40)": {
+    "8HevXIIgr 40:8:37": {
       "en": "he will be and",
       "notes": "ΤΩΤΩΡΩΣ (ση) \"he\"; ΤΩΤΩΡΩΣ (ετε) \"will be\"; ΤΩΤΩΡΩΣ (ετει) \"and.\" Three words are identifiable.",
       "source_page": 40,
@@ -1333,7 +1333,7 @@
       "source_hash": "0e9ea88876f9de2ae611b7ee286e5d9d58b670d180c2651ab6823f6fa28a6ccf",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 8:5 (p. 40)": {
+    "8HevXIIgr 40:8:5": {
       "en": "[no recoverable text]",
       "notes": "The sequence contains no recognizable Greek words or fragments.",
       "source_page": 40,
@@ -1341,7 +1341,7 @@
       "source_hash": "e881f72b8a1f0d2799589a2085f04cdef7097da38b60a2491cc8ac4acd081603",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 8:6 (p. 40)": {
+    "8HevXIIgr 40:8:6": {
       "en": "[…] he himself in the hour you see him",
       "notes": "ΤΩΤΩΡΩΣ (ημεις) \"we\" is not present; the translation reflects recoverable fragments: εζε (εζε) \"he\"; ΨΩΤΩΡΩΣ (ημεις) is not present; the translation is based on isolated letters: εζε (he), ΨΩΤΩΡΩΣ (himself), ΣΩΤΩΡΩΣ (ισχρος) \"you see\"; ΤΩΤΩΡΩΣ (τος) \"him.\" Only partial content can be recovered.",
       "source_page": 40,
@@ -1349,7 +1349,7 @@
       "source_hash": "760b14a663f798d8cfe180f979ad61d12d8d0243ffe5a17c655387b71025a17b",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr 8:7 (p. 40)": {
+    "8HevXIIgr 40:8:7": {
       "en": "so that of them",
       "notes": "ΦΩΣ (ωστος) \"so that\"; ΤΩΤΩΡΩΣ (τος) \"of\"; ΤΩΤΩΡΩΣ (ατος) \"them.\" Three words are identifiable.",
       "source_page": 40,
@@ -1357,7 +1357,7 @@
       "source_hash": "cd71d7266a90328930af127cb135854896941b3f188b2fdff401a6061ddc6a52",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 8:8 (p. 40)": {
+    "8HevXIIgr 40:8:8": {
       "en": "[no recoverable text]",
       "notes": "No recognizable Greek lexical units.",
       "source_page": 40,
@@ -1365,7 +1365,7 @@
       "source_hash": "8979534673c8c275f98120b4c4c760dcd59976c9ae73d50af65afbb11b44ea8f",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:2 (p. 42)": {
+    "8HevXIIgr 42:9:2": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΑΧΖΟΥΡΟΤΙΕΛΟΗΣ does not correspond to any known Greek lexical forms or recognizable word components.",
       "source_page": 42,
@@ -1373,7 +1373,7 @@
       "source_hash": "03fa2a8f6fc26bc3b6173804f70147edd3c3fc7b2e62330835fc509d2b7a51f9",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:3 (p. 42)": {
+    "8HevXIIgr 42:9:3": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΝΚΑΤΟΤΙΕΝΙΒΗΕΝΙΤΑΣΒΑΡ does not yield any identifiable Greek words or clear word boundaries.",
       "source_page": 42,
@@ -1381,7 +1381,7 @@
       "source_hash": "e05a54460e6fbc50c74324bf94585382b5f2a8c8d0b4d57226bdb03090f17ed4",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:4 (p. 42)": {
+    "8HevXIIgr 42:9:4": {
       "en": "of our ... the same ...",
       "notes": "ΕΜΕΤΕΡΟΥ is clearly the genitive of the first-person plural pronoun, translating to \"of our\". The substring ΤΑΥΤΟΝ is the neuter nominative/accusative singular of ΤΑΥΤΟΣ, meaning \"the same\". The surrounding elements ΜΕΝΕ and ΕΝΤΑΤΙ are uncertain and omitted. Recoverability is partial.",
       "source_page": 42,
@@ -1389,7 +1389,7 @@
       "source_hash": "ee10d7a197532aeb659b2b9f84d344e453bdb4bd6d8c4554f066a0520754864a",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:5 (p. 42)": {
+    "8HevXIIgr 42:9:5": {
       "en": "eight rulers ...",
       "notes": "ΟΚΤΩ is the cardinal number \"eight\". ΑΡΧΟΝΤΑΣ is the plural nominative of ΑΡΧΩΝ, meaning \"rulers\". The final segment ΑΝΔΡΩΠΙΩ is uncertain and cannot be securely translated. Recoverability is partial.",
       "source_page": 42,
@@ -1397,7 +1397,7 @@
       "source_hash": "63b17684d6962e3a95b5d6d184d5354a3d27106a567538bdb951b77b7b3342fd",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:6 (p. 42)": {
+    "8HevXIIgr 42:9:6": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΣΙΝΤΗΝΓΗΝΑΣΣΟΥΡΕΝΡ does not contain any recognizable Greek words or clear lexical segments.",
       "source_page": 42,
@@ -1405,7 +1405,7 @@
       "source_hash": "15869959c44ed2a3ad76c1db075bd4e1d9725612d80b499225aec5d4294cf5c2",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:7 (p. 42)": {
+    "8HevXIIgr 42:9:7": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΤΗΝΕΒΡΩΑΕΝΤΙΑΡΑΕ does not correspond to any known Greek lexical forms.",
       "source_page": 42,
@@ -1413,7 +1413,7 @@
       "source_hash": "4484019af79d0bbe65d4534394ad393dbf4006a7cd130eaccffc022df99dbe26",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:8 (p. 42)": {
+    "8HevXIIgr 42:9:8": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΑΧΖΟΥΡΟΤΙΕΛΟΗΣΤ does not yield any identifiable Greek words.",
       "source_page": 42,
@@ -1421,7 +1421,7 @@
       "source_hash": "f43a2e834ab2195712610d5b3b7537557b1d290dc3c34f19eb9beb01e2e5fa00",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr 9:9 (p. 42)": {
+    "8HevXIIgr 42:9:9": {
       "en": "[no recoverable text]",
       "notes": "The sequence ΕΜΙΒΗΕΙΣΤΑΟΡΙΑ does not form any recognizable Greek words.",
       "source_page": 42,
@@ -1429,7 +1429,7 @@
       "source_hash": "e90022eec048c4fa1d371bd392035d6a0925eb2bcac8303e37495890d9a221ca",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:14 (p. 74)": {
+    "8HevXIIgr 74:B1:14": {
       "en": "cities",
       "notes": "ΠΟΛΕΙΣ matches the noun πόλις (city) in nominative plural (\"cities\"). The trailing ΠΟΛ is unrecoverable and likely a scribal duplication or abbreviation.",
       "source_page": 74,
@@ -1437,7 +1437,7 @@
       "source_hash": "4632aa80b209dbbcac50440433485b28af6b49b5384c5e00294ad026ff4ffe7c",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:15 (p. 74)": {
+    "8HevXIIgr 74:B1:15": {
       "en": "[no recoverable text]",
       "notes": "ΣΟΝΤΑΙΚΑΤΟ does not correspond to any known Greek word or defensible lexical unit.",
       "source_page": 74,
@@ -1445,7 +1445,7 @@
       "source_hash": "92e13741ce7ea099e942e2aef1e4acf3a83dded24fe5585255d85e1246fc4a84",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:16 (p. 74)": {
+    "8HevXIIgr 74:B1:16": {
       "en": "[no recoverable text]",
       "notes": "ΣΜΙΑΝ does not match any identifiable Greek word or root.",
       "source_page": 74,
@@ -1453,7 +1453,7 @@
       "source_hash": "1218372213ceb9d0824313795d2d5f0da0188a04aa79c3e651a5ab70d7454e22",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:17 (p. 74)": {
+    "8HevXIIgr 74:B1:17": {
       "en": "Mentio",
       "notes": "Appears to be a proper name or unattested term; translated as a name.",
       "source_page": 74,
@@ -1461,7 +1461,7 @@
       "source_hash": "9b5705a659e29c955f92209d1c630b5e2cfc8b3f464ad4e5ec50378bcf1e04b5",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:28 (p. 74)": {
+    "8HevXIIgr 74:B1:28": {
       "en": "Aizekei",
       "notes": "Unattested in standard Greek; treated as a proper name.",
       "source_page": 74,
@@ -1469,7 +1469,7 @@
       "source_hash": "eccf5de04e9138279d10326a6476d97e9e86d32b534cf892620405de3da4cc09",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:29 (p. 74)": {
+    "8HevXIIgr 74:B1:29": {
       "en": "Ntatae",
       "notes": "Unattested; interpreted as a proper name.",
       "source_page": 74,
@@ -1477,7 +1477,7 @@
       "source_hash": "84c9b4d07850379cb361353ef0de056452ed8c681413ced7b9f46e52661ae0c3",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:30 (p. 74)": {
+    "8HevXIIgr 74:B1:30": {
       "en": "of those who are",
       "notes": "\"ωντων\" matches the genitive plural of \"ωντων\" (being); standard Greek.",
       "source_page": 74,
@@ -1485,7 +1485,7 @@
       "source_hash": "bf10934b3d7853e87cf95fbcb1965d57da305ac0ae215fe7c103a42f1699401e",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B1:31 (p. 74)": {
+    "8HevXIIgr 74:B1:31": {
       "en": "... and",
       "notes": "Contains the conjunction \"και\" (kai, \"and\"). The preceding \"ΨΩΣ\" is not a recognizable Greek word, so only \"and\" is recoverable.",
       "source_page": 74,
@@ -1493,7 +1493,7 @@
       "source_hash": "5c010c473171b83e81a25de401a5e956fb6eb17608f91882493cf96049607fb3",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:1 (p. 76)": {
+    "8HevXIIgr 76:B2:1": {
       "en": "flow ...",
       "notes": "\"Ρευβσ\" matches the noun \"ρευβσ\" (flow). The remainder is not identifiable as Greek lexical content.",
       "source_page": 76,
@@ -1501,7 +1501,7 @@
       "source_hash": "1b3e3e043768ad33b5c55afe1eb1dca243b529d08dce2d25b9f794971330f927",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:10 (p. 76)": {
+    "8HevXIIgr 76:B2:10": {
       "en": "[no recoverable text]",
       "notes": "No identifiable Greek lexical content; appears to be an unattested or corrupted fragment.",
       "source_page": 76,
@@ -1509,7 +1509,7 @@
       "source_hash": "2f49099d69e393399770f5668fc3196b908af0fec945763440729011c474479d",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:11 (p. 76)": {
+    "8HevXIIgr 76:B2:11": {
       "en": "KAI EBOUNISENAR",
       "notes": "Recognizable conjunction \"και\" (kai, \"and\"). The remainder does not correspond to known Greek words.",
       "source_page": 76,
@@ -1517,7 +1517,7 @@
       "source_hash": "8cdc81e6df4aff55ad08880a27344fc4367061abde1691ec29729add6a622545",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:12 (p. 76)": {
+    "8HevXIIgr 76:B2:12": {
       "en": "CHOUNKAI CHRYSION",
       "notes": "Contains conjunction \"και\" (kai, \"and\") and \"χυσον\" (chrysion, \"gold\"). The preceding \"χουν\" is not a known Greek word; only \"and\" and \"gold\" are recoverable.",
       "source_page": 76,
@@ -1525,7 +1525,7 @@
       "source_hash": "29dd185b2a8b805e9bfa17db0bbea1542df440eba97980155f32ed419f20a009",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:14 (p. 76)": {
+    "8HevXIIgr 76:B2:14": {
       "en": "[no recoverable text]",
       "notes": "Fragmentary and incomplete; no identifiable Greek words or lexical content can be securely extracted.",
       "source_page": 76,
@@ -1533,7 +1533,7 @@
       "source_hash": "aa58b6fc0a35595761af931560a2045d6f0cfc62e7a9791ebbceba14a9a54184",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:15 (p. 76)": {
+    "8HevXIIgr 76:B2:15": {
       "en": "sea...power",
       "notes": "ΘΑΛΑΣΣΑ (sea) and ΔΥΝΑΜΙ (power, dative singular) are recoverable as contiguous sequences within θαλασσαντδυναμι; the intervening nu is untranslatable and treated as a gap.",
       "source_page": 76,
@@ -1541,7 +1541,7 @@
       "source_hash": "0e3a2def6f3bf997756ce5b8696b372672ddc81a0e324cd904f78de7db1a9617",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:16 (p. 76)": {
+    "8HevXIIgr 76:B2:16": {
       "en": "this in fire",
       "notes": "ΚυΤις (αυΤι) βραυσις (θις), εν (εν) and ΠυΡι (ΠυΡι) are clearly recoverable as separate words within αυΤιενΠυΡι; translation is complete.",
       "source_page": 76,
@@ -1549,7 +1549,7 @@
       "source_hash": "809d5ee065fe4d75dbc9771fceb9e8fe1446928121bc35e756070cef29619ba2",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:2 (p. 76)": {
+    "8HevXIIgr 76:B2:2": {
       "en": "... god ...",
       "notes": "\"Τεος\" (θεος) is the common noun \"god\". The surrounding letters do not form recognizable Greek words.",
       "source_page": 76,
@@ -1557,7 +1557,7 @@
       "source_hash": "94550a31389f0f4095e1f52b9d63b3147ace424962d2c491a233ff3364ec6f78",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:3 (p. 76)": {
+    "8HevXIIgr 76:B2:3": {
       "en": "lemma of the word",
       "notes": "The string splits into \"ληήμμα\" (lηήμμα, lemma) and \"λξγου\" (lξγου, of the word). Both are standard Greek words.",
       "source_page": 76,
@@ -1565,7 +1565,7 @@
       "source_hash": "d33d7480ecc3eb1e2a67dcec71bdb167939d6b31214f3f7187abfe8284ee5c27",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:4 (p. 76)": {
+    "8HevXIIgr 76:B2:4": {
       "en": "[no recoverable text]",
       "notes": "No recognizable Greek words or proper name identified; treated as an unattested fragment.",
       "source_page": 76,
@@ -1573,7 +1573,7 @@
       "source_hash": "c557fd9304907e9d931a52fd362a343206db42b9c42af4bed255276dc464eeea",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:6 (p. 76)": {
+    "8HevXIIgr 76:B2:6": {
       "en": "THROPONKAI PASON",
       "notes": "Contains the conjunction \"και\" (kai, \"and\") and \"πασξν\" (pασξν, \"of all\"). The preceding \"θρωπον\" is not a known Greek word; only \"and\" and \"of all\" are recoverable.",
       "source_page": 76,
@@ -1581,7 +1581,7 @@
       "source_hash": "66e6baa85c950706b23eac43d61ee477aef24b34b7c6475459829e1f352e9b62",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:7 (p. 76)": {
+    "8HevXIIgr 76:B2:7": {
       "en": "ISRAELKAI GEEMATH",
       "notes": "Recognizable components: \"ισρξιηλ\" (Israel) and the conjunction \"και\" (kai, \"and\"). The trailing \"γεεμαθ\" is not a known Greek word.",
       "source_page": 76,
@@ -1589,7 +1589,7 @@
       "source_hash": "d5b13a42f442036a629da9d38712e0007fc679769f8b1fb7c59668c853dc9731",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr B2:9 (p. 76)": {
+    "8HevXIIgr 76:B2:9": {
       "en": "PHRONESENSPhODRA",
       "notes": "Contains \"φρονησεν\" (phronēsen, \"he considered\") and \"σφοδρα\" (sphodera, \"greatly\"). The combination is unusual and the exact meaning is unclear; partial translation reflects both components.",
       "source_page": 76,
@@ -1597,7 +1597,7 @@
       "source_hash": "82e14b5b73ce3dc05059ea139eb3e56dfdfb0848a2f86a17ab080d92a3c78c9f",
       "source_condition": "edition_attested_image_mapped"
     },
-    "8HevXIIgr unidentified-1:1 (p. 78)": {
+    "8HevXIIgr 78:unidentified-1:1": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of a single Greek letter ω, which is insufficient for translation.",
       "source_page": 78,
@@ -1605,7 +1605,7 @@
       "source_hash": "957ce7e0a3c2f2aabd56bca7430d45c70d54d50ff359e3e186574d6ca04a0cb5",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-2:1 (p. 78)": {
+    "8HevXIIgr 78:unidentified-2:1": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of a dash, which is insufficient for translation.",
       "source_page": 78,
@@ -1613,7 +1613,7 @@
       "source_hash": "01c584c3c6249b3e2089a5e8e511424b1800ce038c823516a7aa125bcbf1eb61",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-3:1 (p. 78)": {
+    "8HevXIIgr 78:unidentified-3:1": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of the Greek letters θη, which do not form a recognizable word; insufficient for translation.",
       "source_page": 78,
@@ -1621,7 +1621,7 @@
       "source_hash": "08a21857a4f5c95b99401b2193fc2531b0082849e0f27aee57761f9c84de5f95",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-4:1 (p. 78)": {
+    "8HevXIIgr 78:unidentified-4:1": {
       "en": "[no recoverable text]",
       "notes": "The fragment contains a missing preceding text (indicated by ]), the surviving letters ταν, which do not form a recognizable word, and an editorial supply τα translated as \"the\" (bracketed). No defensible English word can be recovered from the surviving text.",
       "source_page": 78,
@@ -1629,7 +1629,7 @@
       "source_hash": "7bc91dac561528c5f6a8cb21cb02c41916a8e59c2ee2b19f8a68da11b9f0864b",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-6:1 (p. 78)": {
+    "8HevXIIgr 78:unidentified-6:1": {
       "en": "[before the face of Zerubbabel …]",
       "notes": "The bracketed editorial text includes the Greek phrase \"πρὸ προσώπου Ζοροβαβελ\", translated as \"before the face of Zerubbabel\"; the trailing ellipsis indicates missing text.",
       "source_page": 78,
@@ -1637,7 +1637,7 @@
       "source_hash": "90dfbceaa3c019107031e4491bfca90112de53dc69bfeabc6950c1109ca14948",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-6:2 (p. 78)": {
+    "8HevXIIgr 78:unidentified-6:2": {
       "en": "[into … and brought out the …]",
       "notes": "The bracketed editorial text contains \"εἰς\" (into), a gap ([…]), \"καὶ ἐξήγαγεν τὸν\" (and brought out the), and another gap. Ellipses mark the gaps.",
       "source_page": 78,
@@ -1645,7 +1645,7 @@
       "source_hash": "b5dd45f86b232b1c82c1cde69e4a69bd6c246e0ddfc2fbb66c2f3cae7d7cb73e",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-6:3 (p. 78)": {
+    "8HevXIIgr 78:unidentified-6:3": {
       "en": "[stone the chief which …]",
       "notes": "The bracketed editorial text includes \"λίθον τὸν κεφάλαιον ὃ\" (stone the chief which) with a trailing gap indicated by […].",
       "source_page": 78,
@@ -1653,7 +1653,7 @@
       "source_hash": "4fb0922d4b0e94948b4a7fc1600ac6b88461d0a09c794b6e9d5b4356ef04b9a9",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-6:4 (p. 78)": {
+    "8HevXIIgr 78:unidentified-6:4": {
       "en": "[grace grace to her. and] e-",
       "notes": "The fragment includes the Greek phrase \"χάρις χάρις αὐτῇ. καὶ] ἐ-\" with an editorial bracket. The recoverable parts \"grace grace to her. and\" are translated and bracketed; the trailing \"e-\" is incomplete and cannot be rendered as a word.",
       "source_page": 78,
@@ -1661,7 +1661,7 @@
       "source_hash": "a517ed3040bdb188ed998afa24e73c2ed3b9421b71105eff7187c7953c2b9c12",
       "source_condition": "fragmentary_uncertain"
     },
-    "8HevXIIgr unidentified-6:5 (p. 78)": {
+    "8HevXIIgr 78:unidentified-6:5": {
       "en": "[no recoverable text]",
       "notes": "The fragment consists of the bracketed editorial supply \"γένετο\", which is translated but not part of the surviving text; therefore no recoverable text.",
       "source_page": 78,

@@ -12,10 +12,53 @@ deliberately not included.
   and the translation-status queue.
 * `data/manuscripts.json` — catalog metadata and per-manuscript provenance.
 * `data/search-metadata.json` — public browse/search metadata.
+* `offline/opendeadsea-offline.zip` — offline HTML explorer for the whole
+  corpus (see below).
 
 Each manuscript record identifies its source and links to the appropriate
 upstream record where available. JSON is UTF-8 and is ready to use without a
 site build.
+
+## Offline HTML Explorer (no server required)
+
+Download: [`offline/opendeadsea-offline.zip`](https://github.com/apocalypse-press/opendeadsea-mss/raw/main/offline/opendeadsea-offline.zip)
+(12.73 MB, 12,731,790 bytes)
+
+A single zip that lets you explore the whole Dead Sea Scrolls corpus in your
+web browser with no installation, no local server, and no internet
+connection. It contains:
+
+* all 1,027 manuscripts in Hebrew, Aramaic, and Greek,
+* their English translations,
+* the 17 discovery sites (caves and sites),
+* 36 biblical books,
+* community texts,
+* instant offline full-text search,
+* the word lexicon (click or tap any word), and
+* all 7,339 syntax diagrams.
+
+How to use it:
+
+1. Download the zip from the link above and unzip it. Keep the
+   `opendeadsea-offline` folder together: `index.html` needs the `data`
+   folder beside it.
+2. Double-click `opendeadsea-offline/index.html` (or open it from your
+   browser with File > Open File).
+
+It works offline in any modern browser (Chrome, Edge, Firefox, Safari).
+Because browsers block `fetch()` on `file://` pages, the JSON data is packed
+into small JavaScript files that load on demand, so nothing else is needed.
+
+SHA-256 checksum of `opendeadsea-offline.zip`:
+
+    a0dcc9099c421b0788b0e6dae279f4dee91d9213f3b155354538c4534209c841
+
+To verify a download: `sha256sum opendeadsea-offline.zip` (macOS:
+`shasum -a 256 opendeadsea-offline.zip`).
+
+The zip is a packaged reading tool for offline use; the dataset files under
+`data/` remain the source data described above. The same license and
+attribution apply (see below).
 
 ## Citation and provenance
 

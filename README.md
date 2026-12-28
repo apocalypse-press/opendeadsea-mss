@@ -22,7 +22,7 @@ site build.
 ## Offline HTML Explorer (no server required)
 
 Download: [`offline/opendeadsea-offline.zip`](https://github.com/apocalypse-press/opendeadsea-mss/raw/main/offline/opendeadsea-offline.zip)
-(12.74 MB, 12,738,226 bytes)
+(12.74 MB, 12,740,559 bytes)
 
 A single zip that lets you explore the whole Dead Sea Scrolls corpus in your
 web browser with no installation, no local server, and no internet
@@ -49,9 +49,11 @@ It works offline in any modern browser (Chrome, Edge, Firefox, Safari).
 Because browsers block `fetch()` on `file://` pages, the JSON data is packed
 into small JavaScript files that load on demand, so nothing else is needed.
 
+Last build: Dec 28, 2026, 2:13 PM EST.
+
 SHA-256 checksum of `opendeadsea-offline.zip`:
 
-    92f0ae67f1f506a308cc0ab459a42c9b7157534faee12f07eed15e9ffc4cda1c
+    9a40a452b91d7dee318455f64aa3cb0a939b947f6e52426f8c81a0c755251a18
 
 To verify a download: `sha256sum opendeadsea-offline.zip` (macOS:
 `shasum -a 256 opendeadsea-offline.zip`).

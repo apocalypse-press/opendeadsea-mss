@@ -37,6 +37,10 @@ connection. It contains:
 * the word lexicon (click or tap any word), and
 * all 7,339 syntax diagrams.
 
+![Open Dead Sea offline explorer showing search results for Isaiah, including the book of Isaiah, Pesher Isaiah, and a list of Isaiah manuscripts](docs/explorer-screenshot.png)
+
+*The offline explorer running from a downloaded folder, no internet needed.*
+
 How to use it:
 
 1. Download the zip from the link above and unzip it. Keep the

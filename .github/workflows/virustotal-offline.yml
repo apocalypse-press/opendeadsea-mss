@@ -1,11 +1,17 @@
 # Scan the offline Open Dead Sea explorer zip on VirusTotal whenever it
-# changes on main, and on demand. Fails if any engine rates the zip
-# malicious or suspicious, or if the scan cannot run (missing VT_API_KEY).
+# changes on main, on related pull requests, and on demand. Fails if any engine
+# rates the zip malicious or suspicious, or if the scan cannot run (missing VT_API_KEY).
 # The public report is https://www.virustotal.com/gui/file/<sha256>.
 name: VirusTotal offline zip
 
 on:
   push:
+    branches: [main]
+    paths:
+      - offline/opendeadsea-offline.zip
+      - .github/workflows/virustotal-offline.yml
+      - .github/scripts/virustotal_offline.sh
+  pull_request:
     branches: [main]
     paths:
       - offline/opendeadsea-offline.zip
@@ -24,6 +30,8 @@ jobs:
   virustotal:
     name: VirusTotal offline zip
     runs-on: ubuntu-24.04
+    # Fork pull requests cannot access repository secrets.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     permissions:
       contents: read
     steps:

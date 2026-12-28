@@ -58,6 +58,8 @@ SHA-256 checksum of `opendeadsea-offline.zip`:
 To verify a download: `sha256sum opendeadsea-offline.zip` (macOS:
 `shasum -a 256 opendeadsea-offline.zip`).
 
+Scanned by VirusTotal on Dec 28, 2026, 5:34 PM EST: 0 of 43 engines that returned a result flagged this zip (22 timed out and 9 do not support this file type). [View the VirusTotal report](https://www.virustotal.com/gui/file/9a40a452b91d7dee318455f64aa3cb0a939b947f6e52426f8c81a0c755251a18).
+
 The zip is a packaged reading tool for offline use; the dataset files under
 `data/` remain the source data described above. The same license and
 attribution apply (see below).
